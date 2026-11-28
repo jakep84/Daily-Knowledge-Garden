@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-11-28
 
 ## 🧭 Daily Summary
-Global coverage includes Hundreds of thousands still without power a day after US slammed with Thanksgiving storms; How gamers are using AI and leaked files to clone Grand Theft Auto 6; Black Friday shoppers undeterred by inflation and bad weather - AP News. Local coverage includes Nor’easter leaves thousands without power across Northern Virginia, floods Alexandria streets - DC News Now; From Lights to Nutcrackers: Holiday Cheer in Northern Virginia - InsideNoVa.
+Global coverage includes Argentina's bid to stop Falklands oil drilling rejected; MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters; More than 1,100 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - AP News. Local coverage includes Two Northern Virginia Restaurants Among Top 12 Korean Barbecue Restaurants in the Country - The MoCo Show -; Northern Virginia hospitals earn ‘A’ grades for patient safe... - InsideNoVa.
 
 ## 🌍 Global News (cross-source)
-- [Hundreds of thousands still without power a day after US slammed with Thanksgiving storms](https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss) — BBC — Science
-- [How gamers are using AI and leaked files to clone Grand Theft Auto 6](https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [Black Friday shoppers undeterred by inflation and bad weather - AP News](https://news.google.com/rss/articles/CBMiowFBVV95cUxNQS1feGtndkRIT3NUc2hNSFhEX2pNWXZOR0JBSkdpT196Zk5sdlFqc0NpNUVnRmtnQ2xDUjNNcXF2VnF3a05oejFCZHZzODZ5NXN5NFNOZUVMQmRWdEg4dC05dHFTcHBiZVpjUFRpT2xCaGtXcm54eXRwWTNYOXp3R2NDV2VqSFVURVJZMG9wUElMaWdxamVEOTJCcTNNMDM1WlYw?oc=5) — AP — Politics (Google News)
-- [China's premium puffer jacket push meets consumer resistance - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlExbWltNnJEdUNzdzVrMGN1M29qbkc5d3l4MnVFd01fOXBiZFAwS2dVRHB1NmdHb3FLLWVwOV9BUEpwWndDc2lwdGt5T05HdDYwVC1pRllMMk93cGRyM3ZMSUxHM2owcUFRRjZmVzhVdWp3NEJmbFNoQndxNWhJQmdVYk03SkwtN29vT2dMekY5SjBVNlZibWFtVkkyUHBqdXBNd09WQnJiQnRBQTVLQWNRR1FNUUNvdUd4UQ?oc=5) — Reuters — Business (Google News)
-- [Inspired Steelers move on from Rodgers’ exit with cathartic 27-5 win over sloppy Broncos - AP News](https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjhwUXphaGRTZ2pSbTVfM0k0VS1uXzNMY3hydUhEVVpRQW42Z2hwRUpvSC1LdWR4bWVEN0s2Zk9fQzhQMElfVkNXMmdDNTRCeVFYbjVUUkpaZkcwRnlZNUhDTkNXZWxhcW9aaDhXcGVLY3RkR3VXLXA2eEFZQlFacUtnUml4bnd2MlE?oc=5) — AP — Politics (Google News)
+- [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss) — BBC — World
+- [MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5) — Reuters — Headlines (Google News)
+- [More than 1,100 migrants reach the Greek islands of Crete and Gavdos in 2 days, with 2 reported dead - AP News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU9LVnpJZzNNaUw1bVdYSWdDVkJOSDZ5eFJGZlZlZXNqZVByS3UyS0NBY0p4Ym9kVVg0T0xFWUxtTUhmQnNHSmRXNFlPcWs3dG44YXBEbVA2WmJ0X2V4MW5Xd3RDRGRkYlloNHZBQkZGWFFBMERuNXA2WjdSc2VrV0dQSFllbVFKLXFWQlEzWm9WaU91SjBYa3JqTGdYdHdaYVQzR0hoQnhrVlE?oc=5) — AP — Headlines (Google News)
+- [Dozens killed in Myanmar military strikes on wedding venue and school](https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss) — BBC — World
+- ['Wait Wait' for November 28, 2026: Our Thanksgiving special!](https://www.npr.org/2026/11/28/g-s1-155521/wait-wait-for-november-28-2026-our-thanksgiving-special) — NPR — Science
 
 ## 🏙️ Local News
+- [Two Northern Virginia Restaurants Among Top 12 Korean Barbecue Restaurants in the Country - The MoCo Show -](https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWFKRV9hTEpnYnNvQlo0cmxSay1TaUlOTnZmdS1LVEs5MERNVXRneG4yWVFLVlNxS0JGcW84eEFfdkZxU2t4MWJvNVo2a1RnNlJacXlyTGU2NGdsWW9TeWlTU1kyc0MxSVJCSHFmajlGNHp2Zk5pLXFpYXlsTjE2M0swSE1uVzdVLW9yZ3hMQU5Ta0c5UDU1MW4zay14eG1qM0dBTUZnRjM3TnZkb2Uxc1JoZEN0WmZWUC10R1MtZw?oc=5) — Google News — Northern Virginia
+- [Northern Virginia hospitals earn ‘A’ grades for patient safe... - InsideNoVa](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWtjTURMX3llZ1N1WU4zdk9xRkVTRWc5UmZpLXFoVFhRTFU4MF9NTWU4bjZGUGFnSHBUWm5qWWxxbndWLW1UQTRVMzZRR3NKeWN4Nk5UeTR2aHBESzdaSFUtMFhFbno2bFpEN1NGc2t0QXpEdGpmVjA5UnFiREZSQUkwYkFGazZtdkhITi15blRvRF9rRmJ3MVhkNlVMMlNZUl9V?oc=5) — Google News — Northern Virginia
 - [Nor’easter leaves thousands without power across Northern Virginia, floods Alexandria streets - DC News Now](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVHBIMUpyV3FFaWVZdm42Snd3R2JlZnlUYWdBQkpxbWxvYU5RamxVS1NNLVV3OENpaTQ2a3ZSVnNINVJIT1BNWVBTTFhzNm44Y1VRd1I2OXcxR0NDZUhWd0FON0c0cnkwZlRteTlaV3ZxaDNmc2tsSFhQR2NBZ09kVWxacXJralNqTXBXRUo0bF9HXzVqYU9oNmRGUUdhcGxnamd3d1pyelNWWDQ5T3NFVm5JVEg1RjZpU0lBQjdHc1VmeW5vQWpJVDJ4MWdMZ1ZqSjFxZmVXbWJJQQ?oc=5) — Google News — Northern Virginia
+- [Power outages persist across DC, Maryland, and Virginia after Thanksgiving Day storm - WJLA](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWp2dFg4a0U3MzFSTkc3RE1kY0NhQTlBSENGSkxmTGtVTjFZb01rSEwtRUI3WDZScWNuVlR5eTVqWFFMWGdIdzRCZUtfZ3Y2a0pRTVE5RWpNT2FiUGZDVU0yMkg0clYxVjV0c09GYm5OcVVBX3ZpczgzMmgwdmtVRGpYamliTGxDSWVkckNB?oc=5) — Google News — Northern Virginia
 - [From Lights to Nutcrackers: Holiday Cheer in Northern Virginia - InsideNoVa](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjU4UVdtYmpDcWhZaXN5NjF5cXczT280TjhOU1VxWENvRU5nR0JkaXlsRjJ6eG9TdEZUdlRRSlEtTVgwVFJKMW9TQ0piLUdqalRxTXpWSW5tMDRUSzg1cEhnNDRCSm1qdjE2dDJ0d245b0k4ZTZvR3EtN3BPcklaRHZsY0pSenFvSFlkc3drb1ZLUmZrNzRqcldyTUc2S2tDSzBMQnBNRi1tdFZ1YXV1dTZMQV9Pdw?oc=5) — Google News — Northern Virginia
-- [Allen Will Obituary (2026) - Edinburg, VA - Northern Virginia Daily - Legacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzRzM3BaSVIzcEVmdWhweFh5eEdnYlR1MEhsSzBXdDNOd3J1ZFUyVzltcVl3NTBQSFRHZmVNTi0zS1l4R2hhZUY2Ul9ZaXVuZHpla1JjZDJXT19fYjJZZlRMdEFmbkJ3WFRaSW9jamg1MjVsQ3g3QWEzNk03ZmNPaXZsSUpXanlB?oc=5) — Google News — Northern Virginia
-- [Old Town Alexandria underwater as Thanksgiving storm floods Union Street - WUSA9](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX0wzWERoQmJnb2YyOS01enhyYzhWbzZJclNkMkRjeW9NVU9PcTNBblVqd3RvaFFMTkpDU1lRQTdHb2lyLWMyYnZfeVVwQzZna2dBRFRYWl94WW5tdjlWYnYzREl6Tzk5VndlellnVEdycUt5bm91THF2QnM2cXdNNDQxRDFCek5EVmNNZHlzNjFHTXk0R0dLNC1YUUpqVi1qQzhkN3VDbzJ1amVKeEcxb0xGQWplYjdMVEkxaTFrV3VmeGxDT1F6MUJkTGhVVERjWnVjbDZJbHR0X0F4VG04?oc=5) — Google News — Northern Virginia
-- [Mother, 54, and Daughter, 19, Found Dead Inside Northern Virginia Home, Police Say No Signs of Foul Play - People.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzNvMl84Y193V1FsMVR2RDRPanJNenpUeU1HYS16RDd3OE9jcXY1RHk2LWc5dktKS3VVR2pDdWZqUjQ1REpFTU5xS2xTSXRKNlg3eDk5V0g1bzJSWi1BMzNOT3FOVktUZWsxWEczSGU5ZlhiWDdXWU51VW0xUWRGbmtZOFRDejVKYWdydQ?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) — 445 points, 233 comments
@@ -34,12 +34,12 @@ Global coverage includes Hundreds of thousands still without power a day after U
 - **1991** — South Ossetia declares independence from Georgia.
 
 ## 🎲 Wikipedia — Random Article
-**Wild Animal Ethics**  
-Wild Animal Ethics: The Moral and Political Problem of Wild Animal Suffering is a 2020 book by philosopher Kyle Johannsen, published by Routledge. It examines the moral and political obligations humans may have to reduce wild animal suffering, including suffering caused by natural processes rather than human activities.
-https://en.wikipedia.org/wiki/Wild_Animal_Ethics
+**ICT University**  
+ICT University is an accredited private university located in Yaoundé, Cameroon. It aims to provide ICT and Managerial Human Capacity Development in developing countries.
+https://en.wikipedia.org/wiki/ICT_University
 
 ## 🌌 NASA APOD
-[The Moon Watchers](https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/)
+[Apollo 17 VIP Site Anaglyph](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Wild_Animal_Ethics
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
