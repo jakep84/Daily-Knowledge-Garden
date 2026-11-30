@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "last_updated_utc": "2026-11-30T02:34:09Z",
+  "last_updated_utc": "2026-11-30T22:15:25Z",
   "hn": {
     "items": [
       {
@@ -182,6 +182,186 @@
         "num_comments": 37,
         "created_at": "2026-11-29T23:54:57Z",
         "objectID": "50693812"
+      },
+      {
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "points": 728,
+        "author": "rreyes1979",
+        "num_comments": 378,
+        "created_at": "2026-11-30T12:24:47Z",
+        "objectID": "50698903"
+      },
+      {
+        "title": "Sudoku's Hidden Rule",
+        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+        "points": 448,
+        "author": "multifasciatus",
+        "num_comments": 205,
+        "created_at": "2026-11-30T03:49:48Z",
+        "objectID": "50695539"
+      },
+      {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "points": 448,
+        "author": "umjunsik132",
+        "num_comments": 145,
+        "created_at": "2026-11-30T13:00:19Z",
+        "objectID": "50699217"
+      },
+      {
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "points": 413,
+        "author": "aklein",
+        "num_comments": 550,
+        "created_at": "2026-11-30T15:41:36Z",
+        "objectID": "50701252"
+      },
+      {
+        "title": "Roc version 0.1.0, eight years in the making",
+        "url": "https://rtfeldman.com/roc-0.1.0",
+        "points": 408,
+        "author": "DrDeadCrash",
+        "num_comments": 103,
+        "created_at": "2026-11-30T12:15:41Z",
+        "objectID": "50698834"
+      },
+      {
+        "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+        "points": 272,
+        "author": "josefinaspidlen",
+        "num_comments": 27,
+        "created_at": "2026-11-30T13:15:32Z",
+        "objectID": "50699391"
+      },
+      {
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "points": 267,
+        "author": "denysvitali",
+        "num_comments": 490,
+        "created_at": "2026-11-30T13:35:52Z",
+        "objectID": "50699609"
+      },
+      {
+        "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "points": 261,
+        "author": "theanonymousone",
+        "num_comments": 83,
+        "created_at": "2026-11-30T19:15:22Z",
+        "objectID": "50704546"
+      },
+      {
+        "title": "A 5090 has more transistors than existed on the planet in 1972",
+        "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+        "points": 253,
+        "author": "piyh",
+        "num_comments": 109,
+        "created_at": "2026-11-30T18:28:15Z",
+        "objectID": "50703799"
+      },
+      {
+        "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+        "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+        "points": 229,
+        "author": "CGMthrowaway",
+        "num_comments": 140,
+        "created_at": "2026-11-30T15:30:16Z",
+        "objectID": "50701050"
+      },
+      {
+        "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+        "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+        "points": 175,
+        "author": "Eamarvac",
+        "num_comments": 26,
+        "created_at": "2026-11-30T12:41:57Z",
+        "objectID": "50699057"
+      },
+      {
+        "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+        "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+        "points": 152,
+        "author": "haunter",
+        "num_comments": 76,
+        "created_at": "2026-11-30T18:13:02Z",
+        "objectID": "50703573"
+      },
+      {
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "points": 148,
+        "author": "ersinesen",
+        "num_comments": 121,
+        "created_at": "2026-11-30T18:11:45Z",
+        "objectID": "50703563"
+      },
+      {
+        "title": "Behringer shuts down its German development center after 37 Years",
+        "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+        "points": 142,
+        "author": "mobilio",
+        "num_comments": 65,
+        "created_at": "2026-11-30T20:35:08Z",
+        "objectID": "50705876"
+      },
+      {
+        "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+        "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+        "points": 125,
+        "author": "lumpa",
+        "num_comments": 52,
+        "created_at": "2026-11-30T15:52:05Z",
+        "objectID": "50701430"
+      },
+      {
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "points": 121,
+        "author": "Vxtzq",
+        "num_comments": 48,
+        "created_at": "2026-11-30T19:48:01Z",
+        "objectID": "50705136"
+      },
+      {
+        "title": "iOS on iPod Nano",
+        "url": "https://github.com/nfzerox/iOSOniPodNano",
+        "points": 118,
+        "author": "msephton",
+        "num_comments": 38,
+        "created_at": "2026-11-28T14:54:24Z",
+        "objectID": "50678290"
+      },
+      {
+        "title": "A Visual Guide to Agent Harnesses",
+        "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "points": 111,
+        "author": "mariuz",
+        "num_comments": 17,
+        "created_at": "2026-11-30T16:45:17Z",
+        "objectID": "50702171"
+      },
+      {
+        "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+        "points": 93,
+        "author": "mfrw",
+        "num_comments": 62,
+        "created_at": "2026-11-30T18:56:37Z",
+        "objectID": "50704184"
+      },
+      {
+        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
+        "url": "https://github.com/0xSufi/fieldforge",
+        "points": 87,
+        "author": "binyu",
+        "num_comments": 14,
+        "created_at": "2026-11-30T12:05:44Z",
+        "objectID": "50698780"
       }
     ]
   },
@@ -274,11 +454,11 @@
       }
     ],
     "random": {
-      "title": "2005 Philadelphia Eagles season",
-      "extract": "The 2005 season was the Philadelphia Eagles' 73rd season in the National Football League, and their seventh under head coach Andy Reid. After making the playoffs every season since 2000 and winning the past four NFC East crowns, the Eagles failed to improve on their 13–3 record from 2004 and fell to 6–10, missing the playoffs and finished with a losing record for the first time since 1999. The main cause of this was due to injuries and contract disputes with players like Terrell Owens and Brian Westbrook, and as a result it caused chaos upon the Eagles' chances in their post-Super Bowl season. In the 2004 season, Philadelphia had swept its division rivals, but they became the first team to reverse that feat in its next season, going 0–6 against the NFC East in 2005.\nThe Eagles would not have another losing season until 2012.\nAfter the Super Bowl, the future looked bright for the team, but the onset of the Owens controversy in the summer began to cloud that outlook. The Eagles got out to a 3–1 record, but there were signs of trouble from the start. Contract disputes with Owens and Brian Westbrook created ugly distractions, and the team was criticized for not replacing departed defensive ends Derrick Burgess and Corey Simon. Around the middle of the season, the injuries began to take a devastating toll. Quarterback Donovan McNabb, running back Brian Westbrook, wide receiver Todd Pinkston, offensive tackle Tra Thomas, defensive end Jerome McDougle, center Hank Fraley, cornerback Lito Sheppard, and running back Correll Buckhalter were all at some point lost for the season. Moreover, kicker David Akers and punter Dirk Johnson also battled injuries and missed time during the year.\nThe Owens situation boiled to a head in early November, with the team essentially suspending the outspoken receiver for the rest of the season. The rash of injuries, meanwhile, revealed a disturbing lack of depth on the team, especially in the quarterback position and defensive line. The Eagles lost eight of their final ten games, led at quarterback by the athletic, but inept, Mike McMahon.\nIn the seven games he did play, Owens caught six touchdowns with 763 receiving yards. Rookie Reggie Brown showed promise after Owens' suspension, grabbing four touchdowns, as did rookie running back Ryan Moats, who had three late-season touchdowns. The team's two Pro Bowlers came from the defense – middle linebacker Jeremiah Trotter and safety Brian Dawkins. However, for the most part, the Eagles' pass defense suffered due to the poor pass rush.",
-      "content_urls": "https://en.wikipedia.org/wiki/2005_Philadelphia_Eagles_season"
+      "title": "Luge at the 2020 Winter Youth Olympics",
+      "extract": "Luge at the 2020 Winter Youth Olympics took place at the St. Moritz-Celerina Olympic Bobrun from 17 to 20 January 2020.",
+      "content_urls": "https://en.wikipedia.org/wiki/Luge_at_the_2020_Winter_Youth_Olympics"
     },
-    "fetched_at": "2026-11-30T02:33:57.120169+00:00",
+    "fetched_at": "2026-11-30T22:15:14.729600+00:00",
     "status": [
       {
         "source": "Wikipedia — On This Day",
@@ -293,13 +473,13 @@
     ]
   },
   "apod": {
-    "fetched_at": "2026-11-30T02:33:58.686643+00:00",
+    "fetched_at": "2026-11-30T22:15:16.005656+00:00",
     "entry": {
-      "title": "Barnard 68: Dark Molecular Cloud",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-      "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-      "summary": "<strong>Explanation:</strong> Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a dark <a href=\"https://en.wikipedia.org/wiki/Molecule\">molecular</a> cloud. Here, a high concentration of <a href=\"https://science.nasa.gov/image-article/apod-2003-july-6-fractal-interstellar-dust-up-close/\">dust</a> and <a href=\"https://science.nasa.gov/image-article/apod-1997-april-30-milky-way-molecule-map/\">molecular gas</a> absorbs practically all the <a href=\"https://science.nasa.gov/ems/09_visiblelight\">visible light</a> emitted from background stars. The eerily dark surroundings help make the interiors of <a href=\"https://youtu.be/YbdwTwB8jtc\">molecular clouds</a> some of the coldest and most <a href=\"https://lh5.ggpht.com/__zoKJ77EvEc/TUunWxcWVlI/AAAAAAAAKyc/JW7UNzSdeS4/house-ellidaey5%5B2%5D.jpg\">isolated place</a>s in the universe. One of the most notable of these <a href=\"https://en.wikipedia.org/wiki/Dark_nebula\">dark absorption nebulae</a> is a cloud toward the constellation of the Snake Carrier (<a href=\"https://en.wikipedia.org/wiki/Ophiuchus\">Ophiuchus</a>) known as <a href=\"https://en.wikipedia.org/wiki/Barnard_68\">Barnard 68</a>, <a href=\"https://www.eso.org/public/news/eso0102/\">pictured here</a>. That no stars are visible in the center indicates that <a href=\"https://en.wikipedia.org/wiki/Edward_Emerson_Barnard\">Barnard</a> 68 is relatively nearby, with measurements placing it about 500 light-years away and half a <a href=\"http://starchild.gsfc.nasa.gov/docs/StarChild/questions/question19.html\">light-year</a> across. It is <a href=\"https://i.ytimg.com/vi/9uuqXXT7VYo/hqdefault.jpg\">not known</a> exactly how <a href=\"https://en.wikipedia.org/wiki/Molecular_cloud\">molecular cloud</a>s like <a href=\"https://www.eso.org/public/videos/eso9934a/\">Barnard 68</a> form, but it is known that these clouds are themselves <a href=\"https://science.nasa.gov/image-article/apod-2024-october-22-m16-pillars-of-star-creation/\">likely places</a> for <a href=\"https://science.nasa.gov/universe/stars/\">new stars to form</a>. In fact, <a href=\"https://scixplorer.org/abs/2009ApJ...695.1308B/abstract\">Barnard 68</a> itself has <a href=\"http://www.universetoday.com/2009/06/09/astronomers-predict-birth-of-a-new-star/\">been found</a> likely to collapse and form a new star system. It is possible to <a href=\"http://www.eso.org/public/news/eso9934/\">look right through</a> the cloud in <a href=\"https://science.nasa.gov/ems/07_infraredwaves\">infrared</a> light.<br><br><strong>Tomorrow's Picture:</strong> open space",
-      "published": "2026-11-29",
+      "title": "Supermoon Before Star Cluster",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+      "summary": "<strong>Explanation:</strong> Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of <a href=\"https://science.nasa.gov/moon/\">our Moon</a> takes it nearly in front of the famous <a href=\"https://science.nasa.gov/image-article/apod-2026-february-23-pleiades-the-seven-sisters-star-cluster/\">Pleiades star cluster</a>, which is far in the distance. The technical term for the event is a <a href=\"https://en.wikipedia.org/wiki/Conjunction_(astronomy)\">conjunction</a>, and the Moon is famous for its passings <a href=\"https://science.nasa.gov/image-article/apod-2025-april-8-moon-visits-sister-stars/\">near</a> <a href=\"https://science.nasa.gov/image-article/apod-2026-november-10-saturn-behind-the-moon/\">all</a> <a href=\"https://science.nasa.gov/image-article/apod-2025-january-15-wolf-moon-engulfs-mars/\">planets</a> and several well-known <a href=\"https://science.nasa.gov/image-article/apod-2017-may-5-the-bulls-eye-and-the-young-moon/\">bright stars</a>. The Moon's tilted and <a href=\"https://en.wikipedia.org/wiki/Lunar_precession\">precessing orbit</a> makes occultations -- when it passes directly in front of part of the <a href=\"https://science.nasa.gov/image-article/apod-2024-september-29-seven-dusty-sisters/\">Seven Sisters star cluster</a> -- bunchy, with the current epoch <a href=\"https://skyandtelescope.org/astronomy-news/observing-news/watch-the-moon-occult-the-pleiades-spica-too/\">starting in 2023</a> and continuing monthly until 2029. After that, though, the next occultation <a href=\"https://media1.tenor.com/m/vB-w7iKKQsMAAAAC/ohno.gif\">won't occur</a> until 2042. Taken from <a href=\"https://youtu.be/41Pa82bjHR0\">Dhaka</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, last week, the <a href=\"https://www.instagram.com/p/DgNXfh7EumI/\">featured image</a> is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's <a href=\"https://science.nasa.gov/image-article/apod-2021-april-6-mars-and-the-pleiades-beyond-vinegar-hill/\">iconic blue glow</a>. The full Moon captured, known in some cultures as a <a href=\"https://www.mentalfloss.com/culture/folklore-mythology/spiritual-meaning-beaver-moon\">Beaver Moon</a>, was slightly closer than usual, causing its larger-than-usual appearance known as a <a href=\"https://science.nasa.gov/moon/supermoons/\">supermoon</a>.<br><br><strong>Tomorrow's picture:</strong> open space",
+      "published": "2026-11-30",
       "media_type": "image"
     },
     "status": [
@@ -1607,6 +1787,510 @@
         "link": "https://www.nature.com/articles/d41586-026-03721-9",
         "published": "Mon, 23 Nov 2026 00:00:00 +0000",
         "source": "Nature — Technology"
+      },
+      {
+        "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+        "published": "Mon, 30 Nov 2026 20:20:26 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "US issues advisory saying China is riskier for business - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+        "published": "Mon, 30 Nov 2026 21:09:05 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "US immigration judge rules pro-Palestinian scholar at Georgetown can be deported - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3dyTjdyTUNuSlZWNHJ2dkpzMGZYemU2MFFZSHlpVFE0aGNQX3VwV1UtcmFFOFZwVDFYcXFwR2QzbEU1aWhBMHBxUFNhdVV0UVNuTXQtQ3RmSmlpaUpjWFY2T05vQTFyQ2J6NGxVU0lSMmhuTGhpaDMyY0wxOVpjS29BVFAwSEswaERtRDU4SEdqaVlqTGptQkc2dnQ1QTlRNkl2NXZlcGJ0UXQ1amZLOUM1ajMxUzQtSkJXTzRZZjNBQUNhX24zYXZn?oc=5",
+        "published": "Mon, 30 Nov 2026 20:44:12 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Ukraine's Zelenskiy warns of new Russian attacks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
+        "published": "Mon, 30 Nov 2026 18:48:26 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030 - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOW9TT1l0VFZlTlRZb3JObWJrSXR4QlVLcDJleVBTMXJtSGJqekFVazlNSkdMR3ZpMjdaMWs2eWFwczF1TDBTb2dRM0xGV3gzbnpuYk0yV3o3REplVVVyWTZ0Zk9zV1BfdEZNWGZ5MWx5Yll1SXlCNExiU285ZTA1MW1BQ1VkY0txWV9UbXIwWVlLWnBVT0FuSWV3ZmY1OVVDTlVYa1hNV2UzenNQcHdFT01fSFVFVHpmbDNMalpMbjM?oc=5",
+        "published": "Mon, 30 Nov 2026 17:01:28 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+        "published": "Mon, 30 Nov 2026 20:26:23 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
+        "published": "Mon, 30 Nov 2026 15:17:08 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpKdXF0UjlFMzMtT1J6TTNqSHZfV3F1Y1BickJuSmlzZm91cWppSEhiN2VsdDkzcTJ1UTVyOV9qTERIVVNteTYwSHZMeFd6eDVRV3lpdkl3UmlPMEc2QU5JSFJNS01hdmx3QkpwQlh3dWU2RklQdVB3UklQcVhEa2NmZFJDbmw4TzNVc0poTm9iTDVwV1U3ZHNWbHNhWFRjS2ZGOExiNmMwVXlMdUN2TFhqSHVmY0oxVFdTWUZXODRncFlLbjN5T29BN2dqZw?oc=5",
+        "published": "Mon, 30 Nov 2026 16:16:28 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd1N5b2paTUc1SjRia2ZLRXpmbnJCZ1VqX1ppMy1lUkpIMC02YkJVdG9oMTdfVzF0NkVyNTRZMk1WMnB0bXNlSlNtQzduYnhiMVFGTV9wRUEyZXI0QU1CUEt4cWdSSUhWRlM5elRMaEhTbXZfSXdvTTRxZGYtY0JhSEZLY2V4TUxQZy1LZmx1N1BFc1JKMElTcDdabjJTVXU5VVBuek95TloyVXhnMExXbkhaSUU3QUZJYXFDOGxnSEtsWWc?oc=5",
+        "published": "Mon, 30 Nov 2026 17:25:04 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+        "published": "Mon, 30 Nov 2026 21:21:56 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Two Albanian men 'sorry' for burglary at Prince William and wife Kate's country home - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSU1DNGdoWnBSSnJBcGltSWNnbFB3RmY5am5XZkZGV2NmSXNjcnZnbFpKMllIbTRZc0R6cldlWXpNRXpLaXRiYTFtdjdWQ2ZyRmxlZ0tfSDBabmh5cnBnaGV1WE9OR21rV1BUX3YtdFY5Y3ZSWThkSEgxU0F4d2xpX2JBdFpXTnRnNndhaVhzV2NnV2FpeTBhYjF3NTJhREZQcGJvcGQ0SlktMWtTamdQV1ZB?oc=5",
+        "published": "Mon, 30 Nov 2026 14:37:00 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Trump to meet Board of Peace officials on Gaza plan, says source - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2dCdkh3Z1QtX3Z1VmE0dWdncFR2U2x5elNrSzNDaE5Cel94U2lSNXc5QVVldFozVmJJaXVMV3BBS0lYM21QNG5CcUp1c2NJLTBqNXNFb3UxRmxXcTZzWnVoa1paZjBrTi1FNFZla3JQTGxCaW1NSWhvRGJkbDVEazIzd2JfQmdqSnA3Mmw1RTU0MlREdERHLTktWXY?oc=5",
+        "published": "Mon, 30 Nov 2026 16:38:59 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Powerful quake hits southern Mexico, Pemex halts some refinery units - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdE1xMGthaVZlQkJLemxLMkVkYnBMQzZ0Q2VMbV9jV0JCa0VZZlBqOFhaTklnY3o3MUJxWTNEZWU5MUxCRmVHMUtzWS12RzZPM2FYb09qWEc0XzNPYlJuNnE2WFVldkVtVFdBT3pqV1hTSktzZUY1U3R1dzZBMnJvbjB6YUlJa3BEZHBFN05KUTNQWXFyQWdwNl9PcGExWjE0YUk3QmxTQjFQX0tDUUhPZTZHMGFvV2JIbGp3dU9iQnIzZVZua0V3Nw?oc=5",
+        "published": "Mon, 30 Nov 2026 19:30:29 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Polish president vetoes abortion bills, preserving near-total ban - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMjdodTRwWVF4dTVsckRwSDFQblljU3VpcUpXeTVqY2ZlUWVRUGkza0QyOURFVVN5V1pXUmNybk5MVDIzMVBfTTBuQkpSTUV1WlJtQ05DYkV1ZkZnS2VIZWxGYVVOb0E1U3B4X0JhbW5ZaW44MXlIVnUtVW9JUzN2alUtWVNNZ1pZaXg5TWZqQ2pqYzdvSW9ZdkZ1ZndxU05HTEFjbWJBaTRlUQ?oc=5",
+        "published": "Mon, 30 Nov 2026 16:49:45 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Paris appeals court sentences Sarkozy to five years in jail - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT0hMSlh5ZHFBMUhOQ20zUWpXcmFFSzdxV29oQldGYl9vSzJOenNJd0NpT2RLLUFhX3FvbHF5VXhaUFNaMUEzVTJkbzU0a0Ztak10WDFMNmphd3NQazNGRU8xUkpCa1BwbklaUnE4bE9mOVljVEhJNUtoNXRyZ0dmR21BR0Y5QnkzT2s3LVlpVGNlSTJ4dlROOEc4UDViTmt4NlNGbg?oc=5",
+        "published": "Mon, 30 Nov 2026 14:11:05 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "German police detain Jordanian student over threat to Trier Christmas market - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWlza1c5MV9aSng4VHd2ZkNzTE0xWmZmaWEyMm54eFdtX0xOYThEV1BIUGtaLVVyWWNjdTMwbUhyTzE0RVppTTM1akdHMDZNZzJnY2wyNWZnTnVVZmRNZUxMWnFvMlQ2VWpkRFBlNGdQallLRzJLbjkzSVVYTzR4b3ZrbjFJSHRGSm5WZ2hfN1dFMmVWN3ZRYXM3aHZnb1RGQndtNzVLLTkwcXdOdVh4OFJVRWlmUQ?oc=5",
+        "published": "Mon, 30 Nov 2026 18:09:43 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Families divided as Estonia shuts border with Russia - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+        "published": "Mon, 30 Nov 2026 17:38:12 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Sweden's PM stays in power, relying again on far right - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1oxOW1qcE14WjZVWi1ONjN2ak9Ldk0yNXpvYlR1S08wYVZ1b0RwaE1DUVpkUnl4Z1FhWDd4clJkaFI3aHY4VTdLdFFLRWZlcG5wUXh3TnFwYUNnT1RSZTFiRFAzYzVOWTFFTGotTlR3eERremxDQXpJVGVnRnl0U0p5YTZqTHlkbmVxa0U1MjdQd2hwV2pSbGVvaS1RNVlQY3ZGb0hnMmNlRV9TR0J0aGxMRlNpbE9fbGxYeVJmYlhRVkUycWk5SQ?oc=5",
+        "published": "Mon, 30 Nov 2026 14:45:23 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Wanted: Nvidia compliance officer willing to stand up to the boss - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
+        "published": "Mon, 30 Nov 2026 21:17:13 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Canada's third quarter GDP grows 2.2% led by government, business spending - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzEwUjNTWWZPVS0zd3VidlRrbWxjNHBadWRORVh4bzFOeG9zQUNUWG9BdnNFdlV0aE0zaXFLY2ZXdVFLTjZCMjQwQWNfb2YwUF9PR3ZuN0MtSndJeTdYVUZkakp4Mk00SEkwN0duZkdhalNheE9BZnpmb1FPT1RtZXVHTDdoOUlFMW1XQkdISzJIeXhZVnVRUUtTRWE5M3A4R0I0SnN3NnB2RW1CelNUbGVVdldwX1RDMDNpREpB?oc=5",
+        "published": "Mon, 30 Nov 2026 14:35:26 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
+        "published": "Mon, 30 Nov 2026 20:28:01 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+        "published": "Mon, 30 Nov 2026 21:57:04 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "STMicro to invest €9.7 billion in Italy by 2034, industry ministry says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXRZWGNldWtoMmdMMFl3MVdHVEZjSHkxbmJFS3ZNbzlJUmJhUEpmby1oS2p2RzBJXzZDeDQzZHZRNHc0OTNLczFFX1daUzdfTFpSamF1YUQzTnNUT0lzeHdtRkNFbS1GWVZFdE9GaG9kMW0zRjFYWHB1a1h6cUQ4akFjeDREel9SeXIxNGdMMFJoVXRNMmVhVi1vckdwR1pwTDRZckwwQ01rbjZPRmpQZWV6UVBsbllfU043bGIzTzQ?oc=5",
+        "published": "Mon, 30 Nov 2026 16:11:50 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUlRaEpmalQwR19BSUhlVlJXRzFSN1I2dERNNkRzQ1BKaGF4bGpkT09GMG9wRmJ5d2IyWlFKQVdTMld5UkFyOXdqVWxZRFNBaHFpTjFIRXF5WngtbnRVQ0doMElPZ3BIUThaWkVEdkt0VThORWdWQW9oYUpIRDJzS0xQa25fLU5kM1Exb29rRlNqaFl2eURITzZEWWhXU0J0RDlGRmptQ3BnRlF6M2ZHREZMcmszdw?oc=5",
+        "published": "Mon, 30 Nov 2026 17:53:11 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
+        "published": "Mon, 30 Nov 2026 17:30:18 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Tehran plans daily power cuts as Iran faces energy shortages - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5",
+        "published": "Mon, 30 Nov 2026 13:23:13 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
+        "published": "Mon, 30 Nov 2026 10:45:26 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Meta makes it easier to report illegal content, avoids EU tech fine - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5",
+        "published": "Mon, 30 Nov 2026 17:50:24 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Russia pledges to import more fuel as shortages worsen - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5",
+        "published": "Mon, 30 Nov 2026 12:16:30 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Toyflation? US holiday shoppers face rare price rises for playthings - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEt5LXZ6ZGdJZVdnbjZkanRLOVd6cGdjQlZuN3dLSEkyOFFCanNLZGhTX1Bwb3hKR1pYTklCdUxlNzM1ODFzbml1YkJ2dzN3aEpxT2hrMEVUVE93SkRlbEg2SERINjdNek8tcWdxQnBDR1oxdC1iZmNZZ0dScHNOT3liMlNwdm9PLV9pZmhPLXdFT2RIXzhIMmtWSm1nREJsRE5XN2FlQXRkX3hCOHlqektVbkVodjI3ckt0SGhpVk9NZw?oc=5",
+        "published": "Mon, 30 Nov 2026 18:56:07 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "EU to use 'every tool available' to stop Italy interfering in bank mergers - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNWZtMENnTWoyXzZKOGZYT1l4MFU5aU1CSFU3dUNNWk13RlV1SFlCZHdCdGcxODYwSEVWT1p6TE0zc3hNdUxvM3JaM3l2a3lLNHdmbmF4bTd4UlJ2VFFNeVJCaHp0Q3oyZ2VjUExLc2lTWDU2Vm1QN25vZjEwWko5ZEdHQVM4UHExYXhIQ19KckplUzFYczdnVkFFbGRRQmo2T2I4ZkE0QlZaNXMtcnFKNm0zb0FkVW8?oc=5",
+        "published": "Mon, 30 Nov 2026 16:20:00 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "VinFast gains Mexican foothold with $370 million plant deal in Latin America push - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV2RhVjdiMUhsOTFhd254LUplMlA5MHB2eFF1bGtMVlhCc244SENyNG9BWThJNEg5U3V0MTZzdUZwR05TWjA0bGJMOVJ1RWZLNkZlM2ltNmtvNHpLbWhfT0xkZ25pbXhMQmN6YWRkYk9UY0g5SVdJVUZwM0RVdmpDZFRWVlFIX29GaUZWVS1iWC0xZlhmdEZUS0ktOUNKUEc1dVdvNmM3UDhYVDgyWGh2TTlWRnN2dWx5VV94WHlLQThVOWlhTjcyYlhKRVM4UEhNRkZrZ1Z3aHQyOXM?oc=5",
+        "published": "Mon, 30 Nov 2026 15:15:50 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Amazon's AWS adds tools to Quick productivity software to rival Google, Microsoft - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTEwUlNhMzc5cXBFWnVXMGROaFE2WFhrUHhreDNuR0hfSnotY05ZUnVjNjh1LU9aWXUycDg1WmpDLS1ZanRHbHFUbDc3T1oyT0ZaeFk5cVdycU5nN281Y09aUkVtdklqMkpXWlBjMjhvZXJrLTJfdWxpaG5ra2RaRW84X0lGODdrTEpoLVg1U3pmT2pBN1cwM0Z6QVA0VEp1dXc4YzFHblRMWnFrR1FJaW0wOXNuN2Q4a0M2YXRnYXNxYXRXUGRYU1BvRENQYlk?oc=5",
+        "published": "Mon, 30 Nov 2026 08:05:32 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "UK defence firms wait as 1,000-day war-readiness clock ticks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZxRmFKbUZ3MzlQbkVBelZtN05pdlBHVjcxUXpBVTM5eEhGenkxbms4OGc0Q2l6ZGVnazRreU9idlRXWlVUVFRydDVLQXlGZnVOQlJJbTlBcXBrbTFoMXotaUQ2N2xPem9TenNPeG1uMV9YTElyd1VyRDltWUk3VGtoV0VJVFpQSDZ4eV9lRU55LURsLXQtOEZOSF9jTTR1enpnbV9idGF0ZWI5bFE?oc=5",
+        "published": "Mon, 30 Nov 2026 12:03:06 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 15:46:43 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "What Spain's election means for Europe",
+        "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 19:23:04 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 17:12:42 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Estonia's border shutdown with Russia poses dilemma for families",
+        "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 22:03:24 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 18:41:40 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+        "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 15:42:06 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+        "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 20:25:07 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 19:37:09 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 12:15:33 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Modi revives bill to dramatically redraw India's political map",
+        "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 10:07:27 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+        "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 10:37:42 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Kim Jong Un to visit China, says state media",
+        "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 22:11:04 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+        "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 06:29:34 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Russian tourist killed in South Africa hippo attack",
+        "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 12:09:09 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+        "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 12:45:13 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "DWP cyber attack likely carried out using AI, says Burnham",
+        "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 18:23:03 GMT",
+        "source": "BBC — Tech"
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 10:17:10 GMT",
+        "source": "BBC — Tech"
+      },
+      {
+        "title": "Should I fix my energy bill? Four things to consider as prices soar",
+        "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 10:13:20 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 15:11:54 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "East Midlands Railway to enter public ownership in May",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 18:28:22 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Are you paying too much tax? Here's how to check",
+        "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 09:33:20 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+        "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 00:02:13 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+        "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 18:40:42 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Some Scots in higher council tax bands to get £100 energy payment",
+        "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 16:04:08 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+        "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 06:07:45 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 09:30:36 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
+        "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 22:07:56 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 21:46:01 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+        "link": "https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 19:38:01 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "'Artificial light threatens bat populations'",
+        "link": "https://www.bbc.co.uk/news/articles/cmn0lrpgd5k9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 06:28:01 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "Scientist, 100, protects rare plant 70 years on",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2vw4mee9o?at_medium=RSS&at_campaign=rss",
+        "published": "Mon, 30 Nov 2026 06:09:29 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "NFL Scores, News & Stats | Latest Super Bowl News - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+        "published": "Mon, 30 Nov 2026 19:15:21 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+        "published": "Mon, 30 Nov 2026 19:49:25 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no immediate damage reported - AP News",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
+        "published": "Mon, 30 Nov 2026 18:24:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjlGSHppdjRVcWp5ckQwbVEwcTVCQVRMSkwyTzlQdmVUS04xTTYxVGxqU0NsOTVMT3hpUUNNcW9ONTJyNkQxUnliVGdtaVlyNU54bFdwSXdmUUZqUGFjMXh6amExRUUxcVJ6UFhJYmV0RmtZWWpEVWpNZ2sxTHhwak9nNGRnWWhrNXRNWWRsbG9lT1N2Yk5JVm9YUjItT2ZYemxNUDJSUQ?oc=5",
+        "published": "Sun, 29 Nov 2026 06:18:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "After election loss, Spanish prime minister resigns as leader of the Socialist Party - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
+        "published": "Mon, 30 Nov 2026 17:39:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "The ICC came up short in vetting judicial candidates, AP reporting finds - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNzU3QXNvY1NrZ21oaU1aU2J3dzVvSldyZlhtdFRzcnpQeTlQMjRZMU52emprM0J1QWgwazdiMW11b0hDU1ozLVRPWHFiRnNNeUI2YUUwUGJpQ3pCX29La2dQMFFGRVZIeS1ZdExnOW1NODN3TWhsbnJLdmpGY00ydlN5RGQwR21TLTBWSG1nekc?oc=5",
+        "published": "Sun, 29 Nov 2026 18:49:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Former Philippines President Duterte pleads not guilty to crimes against humanity at ICC - AP News",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lfR1V1UERoZVc5dWJrSmpwZmdwSjlDcXlYR2pTYnBLdG1HN1NVX0NraDVuczdZTW9XLTF5MFB6VFZYaE5ZVGxjRlR5eWF4c2NmU0J6Yl96Q1ZvZl9TUW40M0l4YnhqUWs3cTl2Ry15Qi1OQW1ZSWQ0YWN5Z2Z4ZjlSM05NZ05jT2lET1JTWlJSWFRCbWgzVnIyZ2xESkRTTXRBV0JKeVhMYzdfQ2xz?oc=5",
+        "published": "Mon, 30 Nov 2026 15:17:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff - AP News",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXBzOTJtWGpkVjJSZU9oc0JzNmtzcllfWG52RVNWbi1mQXV2MDJmWlY2ZUhtUzNvS1RYSTlIY2lNa1kwQ1AxaUR1M1dUTVBzdTFRRndOUjd6YWp6T3pNQVBDZGpPa2tLZ1B1Q2szeVREd1d1LS1TWHdjRldHUnFSeW9URQ?oc=5",
+        "published": "Mon, 30 Nov 2026 07:19:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
+        "published": "Mon, 30 Nov 2026 21:43:29 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Trump administration issues new warning to US companies about risks in China - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsaUI2a2M3eDlOWm9KTlBEdmF4c3ZzM0hFeGVoYU5HMW05N0RYV3ZsNUdCUTlORnNOOGh5bHFTQUtTaXM2OHNsZmtpdGZVeXpvUjIyc1dvR0RNM2FNUFY2WWt5QlpiSzVUTGRVOUV1?oc=5",
+        "published": "Mon, 30 Nov 2026 20:42:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "QB Faizon Brandon rejoined Tennessee for trip home after hospital visit with injured knee - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzZwbTd5dHJfNTBpbEdvUmdES1VWZjAzNFk2RENJTFRKX2NNbnpEZk5KYlROTmlRbzFjNFdaY0FHRDVyOEhCSGhUbmNIRmJhTm9VZ1Q2WjZ2c0FYMTdPVDZvRXBzT0dkMU5PQkFmQ3NFZVNtQ29LMS1KTnhJWWhIdDNMaURlZ013OGhYeFNmOXFWMGpnV055RkpR?oc=5",
+        "published": "Sun, 29 Nov 2026 07:00:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Somali American Uber driver attacked near Minneapolis has died - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGJ4bFJldTJmNHJNVlQxVExRaXFDMjA5REpuSHFRNGQ4RElfX0d5RUlHVGdNM29sSjQ3bWtwMGJZY0NrSTNOMVl0NUtwa1Q5NXVnTWhJWmtFVVd0LXI1SkptX2h2X05XcktGVzdBanFvT1NUMVVuamsyWmE5S3IzMk5xc0hXUWczZXMxV0RCRVVQMkE?oc=5",
+        "published": "Sun, 29 Nov 2026 04:11:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Voters agreed to pay more taxes to fund childcare. Can elected leaders deliver, too? - AP News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUIyZnNMUTYzcE5rWXJZbXhxZnFmTkVaOTdibTRtNjJtY25ZNVlRY28wUGk0WElmd0R4UmlZdk5XeEdzSVRROXJjak5JTjdNXzNGVzBqRkNoVFVNSFFKMWJoOTNVeHRYdGl2VF84WWd2NWhrdGVvNlJyU3FIajRPRXlmMERINmhPc2hlaG9iOVIzbFVtWUJGUk1YYlVuN2df?oc=5",
+        "published": "Mon, 30 Nov 2026 05:01:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5",
+        "published": "Sun, 29 Nov 2026 19:48:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "After helping Democrats win, left-wing creators consider how to champion and challenge them - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWE5eWlPb09venFXMWYyU0x5N2trcTFSYnJVdGtRdnY5c01fZW04cTNiNTVscExnYVBXV0FKYzZUd0JtOVFpenZDNll2REV3Q29zbTZDajVCM3BaZFlTZlFIRkFWanZOR2h1em8zV3pRUV92TXU4Sy0ybkhHMXVjNTYtZjR4REIydnlqS1A0YWZRZWU0WjVVMzhjd0xEbUZrNnZTU3RFUHRZdkRXT0VjYmc2RQ?oc=5",
+        "published": "Sun, 29 Nov 2026 13:02:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Sweden’s parliament hands Kristersson a new term after the Center Party switches sides - AP News",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVZMNnpTUzNZZlRiRkdEWXBhTVVfNHh0dkhtYUxWZVhXRm1UM2JjX1lWc3d0X2RHMUl2MTVMWHdTMTFDZzhHNFg5VDlFbEw4RW96THFUS1RISHNwMUZ5aE5HZ2VBc1VQR28zN0pyMWhZSXpmRFlPQU4yazRLemRCWWM1dw?oc=5",
+        "published": "Mon, 30 Nov 2026 15:00:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Spain’s far right will play kingmaker to Alberto Núñez Feijóo. The only question is the price - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZPWFFub3pxOU05Z2lIOVE4dmlQR2ZmcnVjalpEcndaTGVEeXM1Xzd3REtmbXpMOVNqVmlwM0hOb25oM1MzOG5LTS03RHIzQmVsSEpRRDZzekgtSXJ2bUh5d1FFb0UtNkRmS0s2TDZ3S2ZXcmJ0blJIVlVEVmdDanViUU1RcjFKaUswMjNfVDAxUHVpOVQ0VkwzdEp0YW93SGZtZW1CNFAwMFNqeVJndEFwTQ?oc=5",
+        "published": "Mon, 30 Nov 2026 20:25:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Critics slam UK media outlets for interviews with ex-BBC anchor convicted for child abuse images - AP News",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzNBUU1oaHdpczBscGRxVXB2QkJGbHRrVm5TSjJEaEp2VkpydVZad0Z0RVNuME9nTDh0V3NQeFU4aUVMM0FENVNETFcxbHVkNlVOb1ZqNTZNeXRvYllFX3FJc2M1UXcydEtKYnZVVUU1bTE4cU9vLTFRMkdXSlhHdHI5cUFfNlQxcEFLOVJwWXQ5QzhNc2RSSFFZcWxIV0tH?oc=5",
+        "published": "Mon, 30 Nov 2026 13:40:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "War-weary Iranians face cuts in electricity, heating gas and even bread - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzFfUWtQcEpJTFpwdG5yYjBDcE5FS0FUQXhKVVUyc2RqZTBCYVV3bEFpTS1JVkdKamNaMlRhbEd3YWUtT1F1cU1kMGFVbDhsOFRBWTJxSFJiTHdTeEZtVVVGYXZFR3FnNW5uM19FcFMybml1RGtLNzVBUXRGTjRIdEFEaFl5R0ZoN2MyY2lsVGtsTVQ4U3hnVFU2NA?oc=5",
+        "published": "Mon, 30 Nov 2026 05:01:00 GMT",
+        "source": "AP — Business (Google News)"
       }
     ],
     "local": [
@@ -1867,6 +2551,144 @@
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3ZZWEVUaUZpOTlTZWphelZlTWRaUDdld2VuLVFGUmFtQnBRTnZjR2h0UUR5NlJnLWdqUHo4a1FiQ2wtTE5RV21TNHdqeVVMVEZCdTBlZGRPbEs5OVNQaGFwR0c0NkJxcEFtV08xdTJYLW9NSUVnVU9Td0VhazZtbVRB?oc=5",
         "published": "Fri, 01 Apr 2022 07:00:00 GMT",
         "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "The 14 Best Asian Restaurants in Northern Virginia - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3hsYktMRFZhNWx6cWo3ZS1KV1cyb280emRuRlQzWkZzdDEwcV9odzdOQlN4NE9nR21rc1UtbmYxb3VnR0hQTHBWbzFYQ2g3OWE3TzdHOTRNOURoOGl4UlVOUmJYbk1nakdFNmEyQ2RtMExabXpQdkgxSDBWOWJLWkFGdmJpOHhJYmtzSGpjVExCWHJhYnNfcmVicHRQVHI4UUktYTJBMU8wV0J6ci1hVVdVTXBQTV9n?oc=5",
+        "published": "Mon, 30 Nov 2026 13:11:28 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Northern Virginia Jewish Funerals Welcomes Libby Sines, Funeral Director and Preneed Specialist - Washington Jewish Week",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1FEQ25QQ0pCUTJjOEpmbGNibFFyMjZxRzFINjFnN3ZKdV84bFlSWTJUanRmZ0p1dW0zdGg2T1dWTzJSNkZsbnI4NGRPcjMwSnZoWFk1TElzUEx5RDg1UEFLOGRfMWJCM29GYWkxSlA4ZW5JNl9MSVg4TGppM3hwdXNCeDBtZkhsdjBVZ3dqSkVVVmhmSVV4RGo0NVBMYkhfN2Nsa1lOWHlQMDZlekdhbk82b2FWVGg3ekdRNkJwOW05LXljV3pJ?oc=5",
+        "published": "Mon, 30 Nov 2026 18:19:13 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Albemarle schools to reopen following abrupt closure over child abuse screenings, more headlines - Virginia Mercury",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3FNenhpTzRMT3ZrdFZ2TGJFYmNta093eUZqWm9mUzdVQ1hkUm5ueGVSd3A4UEpUdnhsTkNwWncwQjFrTThtT29XMzBrMm5RaFhsMXM1TmJvRG1ZMUdOTlB4NUw2WXVhNGN2V0pCbjJxWXBVVFhseVJpa01pdnE3SmEzRzBXUE1TaHRTU0RkbnliZkFBSUdDZ1gzRm1Ld2hZTUh0OVBFVWdHQTlYZVM4blJsbHM5SUVWOHBxS1lhWUJrVktsNkRMVFluZ3ZZakU5?oc=5",
+        "published": "Mon, 30 Nov 2026 10:09:16 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Driver charged in Virginia police chase that left 16-year-old dead - The Washington Post",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU9WLUltNHYzLUxQMzVybnRfbXBZTXRlUTliOVBIMnowakdFY0s4ZThOanowQjlnaXRLNkJJNFhrYl9hb1R1MHpURnN4a1dTbzduc3AzdjBvYnljOTRYSGVNVlZLYVpoRE40X244TGpFN2I1dGtDVnRDM21jS0dsMWtUak1hdXViVzNqQ2tMVFYtTDdqX292MFFrN0NJc0VWQWdzVmpoa3BVUjBqdFMyVmVlb1Jvdw?oc=5",
+        "published": "Mon, 30 Nov 2026 21:45:39 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Award-Winning Northern Virginia Brewery to Close After Nearly 12 Years in Business - The MoCo Show -",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWFCQjQtTmNKY2FRdXNWV25BRVNKR1FtNjVraUtUQTg1NkRIRUhPeWZ4eGR4bzdoekYtU3dMVGlJY3VIZ0V5MUJDMHhrS2dSWHBlQi1XWWc3UTVidUpFckNfemt3eE9SX3hyTjhrV19rQm1MZng4U0M1UkpsN1ZZUzVWaFdXV0FrWFpnREFQODk2YTY5UUlNTXpQUkYzc1N6VlFJOFZPYllVR1EtODVQaVZfb1l6Zw?oc=5",
+        "published": "Mon, 30 Nov 2026 19:00:27 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "3 Mobile Bookstores Making the Rounds in Northern Virginia - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWNfWXgxWnRDMkpyR2JTenhjdnpfY25ZMTNQQjFLUkdxaUdNRkF2UUNNZWljdEFvZ3BoemdFa2NLRVJqS2c4VVpGaVJiOXp0cE1kMWltaFBNbUh6RFYzVEZxYUdLa215SGNIOVZkNktsVjUzX0NpLWNwUEd4OEtZRFg5c0h2c196T0tWLUQwY2xTeDN4SVZObjhGXzFrSEtpS1g0Um5RZm1OX2x2TmIzQVU2ZlFTXzFN?oc=5",
+        "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "The 16 Best December 2026 Events in Northern Virginia and Washington, DC - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGktamhYT3hrckpCT29GUVlZNUNxdUZsN0V1bmFWVDZfTGlTM2dKemQ1eXZ0WENRRlgzczRtTEtHQzJyUUNCM0J2eXpoT0dmalZoSlVUcWVORkJCVlZ1RFhpUzVoT1MtNmVVT1BNbUNiQUZGblhOMndPZnE4YjBQdUJlXzF1ZjEwQnRpM29YMGtuUDlsZVU2eTBtN0FZR1RSVkNyM2JGZ2hQR2pnV096aXlzS1piYXFja09peklQVVdNX3RzVGlJ?oc=5",
+        "published": "Mon, 30 Nov 2026 13:24:25 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Amazon Pledges to Cover Tuition for Some Northern Virginia Community College Courses - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOelZnN2drQ3ZuN013VVExM3FDT0toQjI1Qk9TY21TWmFPejVpZmtMLWlldmFRdXhmZXZtcThkTENRUHBiVEdOOVVORlB0VjFDUTZ3SzRVQXlPSnlDelV2LVlBVWtjblFVbmRpOFpCdThrTDFIQ1psVTN6NXRvVlk4QnFVbnBkVGFuY1VfVThpbDYzWVoyVGp2MTJKd2MySmpWT19MRkMyLXVKLW1GNTNZbWNIY0F0TmN1ODFCOFpmbE9PeEwtaEtvdEw5TDV4SmJwX2RjUFFrRzVxVFI1c2c?oc=5",
+        "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Sip and Celebrate at These Holiday Teas in Northern Virginia and DC - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHlsb2pHV0dFNmtoTmFlZ19ueng1NGtkd2FMOEc4dFFpTzdNZHhhbkdjLXdWTjlqVFlrb29FZEZUTDhsOExsZDZKSVNYX3AtR2dzd0hva3NrQzI4eDU5V2Z6ZmNkVVg5RzR0eUp1MXBqZ0lucEpwSkJ6dVU2UWE2S1dGX2Y3N010T0NhRmhiZDFwMnhlZjBEV1JaVzBPZnZ6OVNjOWxmeVg5dno5MGFiWFdZRUMwTVpr?oc=5",
+        "published": "Mon, 30 Nov 2026 13:20:40 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "9 Ways to Celebrate Hanukkah in Northern Virginia - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbDNIZmVYR1p1bGJaSnQ0YVUxbjd3MFNUZ2hIckUweGtHNnpsVDJQbkxqRUlxR2ZHWnI0bmdlYnZDRUZWTUVBQnBoczYyNzBNUXhPUVFSUjNYYldDeTZqLUNZRmI4SGxMNTQ0cmJXM1ZOQTlqUlM0enhKTDBaTWF4UF9rSEJZckxBdU9EX0RNcHQ4elNXX0pmLURzSDVWM21BbGFiMUNGaWlxUQ?oc=5",
+        "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Rolling Road daytime flagging operation and intermittent stoppages continue in West Springfield Oct. 2 & 5-8 - Virginia Department of Transportation (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRFZBTUdWcTNsbTBMWnZTZEFnczJlMTBpZS05aFpKLVN5WThnOERuQ0JqWGYyMjRyTzJhWVBHSXBJYUlfVWtzYVFCVUltVHhmN1lNQWtzaW12eTdDRVRxZWl1UjE4Q1lRU2JqUkpKNVA1QllIcjN2S2dON0s2T1ZXRlZlSjFNSl85NVhOYUc3WGFfRzdCRklFUFRhWVFUSk5NaEE0eUhobHp0X3dfdHpkS1VzdDF6cFA1NHI1NHNHRG1uTF85eUlfNzBZbWJNejNGYkt3LWNnRGN6YVJjSVR1LTlWRHRnYTZmYmxpV1R3aHZOSDlEU3EzbDVCNmNfcGwxVVpid3B3UFA0TXhH?oc=5",
+        "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "Thanksgiving storm to hit DC, Maryland and Virginia with up to 4 inches of rain, 45 mph gusts - FOX 5 DC",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazRPLTZZYXBIdkhpRV9qX1d3UUN0M3NtVmVtN0h0N1R4aEdEYnpQSHVyR3RhN21EZ0x3eFlsbHFEdDd4ZW1DbGxaZlh0eDVRYUVMbktIbDQ4SmdtS0RJaHpFM0pzcVNaWmFnSlBuX0R2d1lrclVTdjBsR2w2SDRQdW13blhnR185bDNjRlRiaGJJM3gxNEw1WmI3ZkI1OEpGZVN3?oc=5",
+        "published": "Wed, 25 Nov 2026 12:36:19 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Fast-moving storms take down trees, crush cars in Northern Virginia - NBC4 Washington",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWkpzelNwRFBnN2M5OEVJdXJTZTFrMmowU2ZyRWRpVlVmLTYyTnRvbjRIYXlyaDg5S2FlVVRZek1RZUVDRGc5bGdDZVlPMlVaRUNJZmFVekNpRVdxNjNtWUNEVkJKUWVsMUw1XzU3dkhnRWdrYWpoU2pkTmhuZVYzTkpHNNIBiwFBVV95cUxQNlllbmdGbGJuZ3hjOHlrdUdMTGo3NlJacDhVT3EzZVpBSHA5NHhLTW4zYXVlTjFsX184bk05X25uWWpnV1BuaVp3V3JwcEJjcnZzX0RrZjlJVjcwYnZyZDNocEhaTWI2MGRMNUFIR192Skt4czhjQzkxay13aGVGWHpnSTRPWXlfMWpR?oc=5",
+        "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Tornado warnings, watches issued for parts of the DMV - DC News Now",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0NvNm9Pc3lDMzZuLUs0NzdMc0xtZG8zQzdGTmhSTi1HNUszbkJadE0xUUprUzFBR0JJYVZ5LWRyanMwdEZ3Wjc4eFU1d0xIWl9fdXo2ZjliNjYzaWIybzVHNDE1VWc0UlcwdVB3NkswVElmSDVMdWJZM2FYOE5Ba283VUFnWWYwS1BsQtIBkgFBVV95cUxQbGM2aE1qa2VYd3AyN0YwRm02OGdKSTA5ajVjSENFTGNfVndUWElOWmtPTTl1czJQTHJEeVhqWlJfbkVlanlmMjA2X2pVTGV5Szg5a2RvZzlPTnFvc2JjcFVrcDNwNE8tRXMyV2M0UVU3SHRLbWwtdzQ3cGJ0WWtmZVI4eTFZOGVOUzVtN0F6NVA2UQ?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Tornado Warning Ends, Severe Storm Threat Continues Across NoVA - Patch",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY3ZNN0UzMlpGQXVqaG83cTVPejdzU0JuSERjX2RQUmxNaEFfZnhrckcteWROZzRwaUVjQ0FWLVoxejlxa2p1d19RMW9tWkZPTXBaVUUwR3lWbmRHOEZtNnYwQ0ZvQWRVTEFZT0x3MDdDS0tCVnlrNlBuMkpuQ090NjZwcWhtWVV6VUd0Q0Q3dUxyZkFMV1VxbWdxeTJLUFRNZU9R?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Winter weather alerts in effect for Sunday - WTVR.com",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oaEFXQ0pLQWhhSTl4VWRYQjQ3SUlsbF9pbkstVEdxLW1hcTRZYXNQQnA2Wm9SWkZGMnl1ZTBmektMdndFRmZzaDZpTFpEMWk1b21hYjJKM19mNFBmQVJrSTdPXzY1YWluUkcyMXdsamxzMWhBUy1MMVlSY1hBQkk?oc=5",
+        "published": "Sat, 21 Feb 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Severe storm threat on Tuesday | Less humid air returns late week - WXII",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd0FhZDZzNFJvRzg1Z2RVdXJWaXlHZVNLNmdpMTVqZlB2dlpmUTlWd1BJYk1rMkFXRnZaVi1jblREbFp0UmRrRUhTQml5YjFQTzFZeGtzcGxkMTgyT05rRFpENEIxTEZjVEhsR1VuM3dVYVhVZGc5d1djckdvZWxMajQtRUJnNmNaY2pRUS1hNTA?oc=5",
+        "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Dangerous Heat Arrives in Northern Virginia Ahead of July 4 Holiday - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazlwZUlZUl94bmJkSG16NUFDWEhYdlZzUDVsQnA4b1V1Yjk1ME1KTjllcUpkZ1NTVmIzUlQ1dVROdlRXWlp5UVBtdXpxaG9TUUUzOTRYb3YwSlI0WVNIMmsxUk10REVlRGZzRGlSRkNGQWgxeDNoWXZnV3dCY3dDT19hdTlMZnRib1BlU2NtTjlEYldzNXFtQWR1RXVMRVk?oc=5",
+        "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "From tornadoes to blizzards, severe weather batters parts of the US - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFUzbTVNRHlMRm5mN2hOVmJXM2hwNTN3YnE5RG9SSXpiMWU1amlMaTQxUUhjOEZWSFVaOFl2UVZoOGlUbmV4bDc2QTJoQ2JuT09RUElPOTc2QQ?oc=5",
+        "published": "Mon, 16 Mar 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "DMV weekend weather: Frost advisory issued across Northern Virginia ahead of sunny 60s - FOX 5 DC",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3Ujl6alhoMlBKU2ZaOTdrNWxkRnJSMlJWQjgwcmR4Zk1nVTFLYjVLbzlRM2pINEU4SFNtU0xubEx1QU0tMTJFQTNwMUFGT0lVenJzTzdOMktpVzFtVXfSAWNBVV95cUxOVUd3U2xSSEtjeUcyMHhsaEMtSmlhVU8yWUxMR1d3c0FsTi16TTJYTEdUQWpGSERjV2JNVjdWSm9ubDdQWXpRd3UyeXUycUZORTRFSjJpeUc3N0FfLXprYjJWbGc?oc=5",
+        "published": "Sat, 07 Nov 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "UPDATE: Severe Thunderstorm Warning issued for Arlington and parts of D.C. area - ARLnow",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0dLNURJSk94MzRrSXdfVTdQbU9OMEZ3eVl0SmU0dVhQNTBZTENJUHZTZnpIa0lrV0ExMWpCUEduakE2d2F4NEpPX1c1bUxPaXVLc01hTnV5Wnl5NEhuRFBnTFNiWUR0OXpDcjBmMmhFaXZtOGoxVFJTSWszTkFLb1JmZjQzaHBndlZYUWNCU3U2aEVfSzNPZFd6MzZPM2VzQ3poVTM5THpkSndJSWdJ?oc=5",
+        "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Storm Team4 Forecast: Severe storms bring tornado watch, warnings to DC area - NBC4 Washington",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMGNfdHVTY0Z5WGhkZ0U2djZZZnBieGFmMXBkYXFkT3lXS0xOemtDWVg3NHU5WHRqaHc1YmZrek80YUlzSG1GRmdISjhWanlzRFFhWElFTDY1ZHFlZ3JVczdQLWhfLTBncndWYnBzX3FHamwxV25kRWxfa2llS0NVT1Rva3VjMW9WWHpQSzF5TmhLNVZxa0J2NDB2cDRJTVlzc3pmeFpjTmFfOFRnZDZoa2JrLXJNZFlINUZjcWg1OFVOYmgxQnNmcmdIRnUwRy0tbVhGdThCYXBaZ0JYQ3fSAeYBQVVfeXFMT3g5enVBVVJwamZ6VEhwWWVwbjhCOVBpLXFOdGxkdlJnLV9zdVY1Zy1iSHdXMExuTEFzcmhza2lqRTJjZlNaOXJXd3AyVmE4MEpMc1hZN2RGMGwySUVQOXk5LUc4azBMQTZtcGoxNmVmOGZhaUJkeEdCc0QyOEhZeGRBemg5b0ZSYzVkY2hkT2xLb09LYTFYR3dqcGU5RnlHSFhhc0s5THpjS0NOX2xaWHhwNjZMbWktTWo2anZSS3IxSUs0cHFnRWhZVTdXZ1RIaVlwT2FBQ3NoTVBZdVpEWXZiUXZFV1E?oc=5",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Northern Virginia under heat advisory as temperatures and hu... - InsideNoVa",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOamFCYjVpNTFERDhNbzV6QlVxam9zZEpwYU9RNWViSGpwM3I1S0lhN2VXa2t2czJWS0toa04tZDhOMk9lTVlsb0xzVi1kb1VUVUZ2Vm5mb3QzTXByMENNblliakdmLWJEbVp4bUtZMnVvRlRNdkdCaGMxdjZHclZNSzNjRGFldWl3QW9TamRKQ1lqMkJGemRPRVlsTjRVN1pvMlVoZm54Q1l0T1o0Qm0tSW1NdWFlYTk3?oc=5",
+        "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
       }
     ]
   },
@@ -1876,147 +2698,147 @@
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:01.166205+00:00"
+      "checked_at_utc": "2026-11-30T22:15:18.495307+00:00"
     },
     {
       "source": "Reuters — World (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fworld+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:01.676339+00:00"
+      "checked_at_utc": "2026-11-30T22:15:19.089179+00:00"
     },
     {
       "source": "Reuters — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fbusiness+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:02.032699+00:00"
+      "checked_at_utc": "2026-11-30T22:15:19.534166+00:00"
     },
     {
       "source": "BBC — World",
       "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:02.337250+00:00"
+      "checked_at_utc": "2026-11-30T22:15:19.890732+00:00"
     },
     {
       "source": "BBC — Tech",
       "url": "http://feeds.bbci.co.uk/news/technology/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:02.692994+00:00"
+      "checked_at_utc": "2026-11-30T22:15:20.297604+00:00"
     },
     {
       "source": "BBC — Business",
       "url": "http://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:04.039149+00:00"
+      "checked_at_utc": "2026-11-30T22:15:20.701787+00:00"
     },
     {
       "source": "BBC — Science",
       "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:04.874363+00:00"
+      "checked_at_utc": "2026-11-30T22:15:21.052264+00:00"
     },
     {
       "source": "AP — Headlines (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:05.051796+00:00"
+      "checked_at_utc": "2026-11-30T22:15:21.399103+00:00"
     },
     {
       "source": "AP — Politics (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+politics+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:05.556629+00:00"
+      "checked_at_utc": "2026-11-30T22:15:21.990040+00:00"
     },
     {
       "source": "AP — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+business+economy+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:06.122308+00:00"
+      "checked_at_utc": "2026-11-30T22:15:22.630371+00:00"
     },
     {
       "source": "NPR — Top Stories",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-11-30T02:34:06.614612+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.198682+00:00"
     },
     {
       "source": "NPR — Politics",
       "url": "https://feeds.npr.org/1019/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-11-30T02:34:06.804196+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.279233+00:00"
     },
     {
       "source": "NPR — Business",
       "url": "https://feeds.npr.org/1007/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-11-30T02:34:06.876361+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.556865+00:00"
     },
     {
       "source": "NPR — Science",
       "url": "https://feeds.npr.org/1008/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-11-30T02:34:07.010992+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.624709+00:00"
     },
     {
       "source": "NPR — Technology",
       "url": "https://feeds.npr.org/1013/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-11-30T02:34:07.084667+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.689649+00:00"
     },
     {
       "source": "ScienceNews",
       "url": "https://www.sciencenews.org/feed",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:07.315744+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.722188+00:00"
     },
     {
       "source": "ScienceDaily — Top",
       "url": "https://www.sciencedaily.com/rss/top/science.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:07.445651+00:00"
+      "checked_at_utc": "2026-11-30T22:15:23.869091+00:00"
     },
     {
       "source": "Nature — Technology",
       "url": "https://www.nature.com/subjects/technology.rss",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:07.670979+00:00"
+      "checked_at_utc": "2026-11-30T22:15:24.078141+00:00"
     },
     {
       "source": "Google News — Northern Virginia",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:07.831605+00:00"
+      "checked_at_utc": "2026-11-30T22:15:24.178871+00:00"
     },
     {
       "source": "Google News — Northern Virginia traffic",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+traffic+OR+transit&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:08.267885+00:00"
+      "checked_at_utc": "2026-11-30T22:15:24.634092+00:00"
     },
     {
       "source": "Google News — Northern Virginia weather",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+weather+warning+OR+advisory&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-11-30T02:34:08.874940+00:00"
+      "checked_at_utc": "2026-11-30T22:15:25.190069+00:00"
     },
     {
       "source": "Wikipedia — On This Day",
@@ -2035,6 +2857,7 @@
     }
   ],
   "runs": [
-    "2026-11-30T02:34:09Z"
+    "2026-11-30T02:34:09Z",
+    "2026-11-30T22:15:25Z"
   ]
 }
