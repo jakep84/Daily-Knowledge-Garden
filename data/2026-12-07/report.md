@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-07
 
 ## 🧭 Daily Summary
-Global coverage includes Revenue at China military firms turns the corner after corruption crackdown - Reuters; Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters; Eisenkot says he's ready to form Israeli government. Local coverage includes Edgar Ambrose Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy obituary; Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice.
+Global coverage includes Seven key questions about the UK's social media ban for under-16s; UK social media ban for under-16s to start on 26 May; Vance says US told Nvidia's Jensen Huang he is not under investigation - Reuters. Local coverage includes Northern Virginia Mental Health Institute patient escapes Falls Church facility - WJLA; Inmate escapes Northern Virginia Mental Health Institute while on unescorted grounds pass - FOX 5 DC.
 
 ## 🌍 Global News (cross-source)
-- [Revenue at China military firms turns the corner after corruption crackdown - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5) — Reuters — Headlines (Google News)
-- [Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5) — Reuters — Headlines (Google News)
-- [Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss) — BBC — World
-- [US stock markets to launch overnight trading late Sunday - AP News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5) — AP — Business (Google News)
-- [Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Seven key questions about the UK's social media ban for under-16s](https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss) — BBC — Tech
+- [UK social media ban for under-16s to start on 26 May](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss) — BBC — Tech
+- [Vance says US told Nvidia's Jensen Huang he is not under investigation - Reuters](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5) — Reuters — Headlines (Google News)
+- [US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy - Reuters](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2EwSE1UdEwzOWFCb0lJZWk3dmY1RzgyWERLa1RmQ2s3RVZZMV9IaVVRVXVQVXBDdTkxN1huYkJzT2R3R3pCU3RiRFhaenBHN2tEeVMtU0l3bEJzb3NPczRqeHBHR1d0ZlU4aXg0S0tXaTFycEZWQkNNdXl2eTRLTUxpajhGTVRNemNIcjZmSmNfamtGSmJ5MWZfS2VXM2V4Yk0zSUR0YmpmZmxRM2FvY0ZSTUhHM09tRGVoNWtKcDhRYzBmeS1PVy1KRTBJdVo2ZmFnR1BuRQ?oc=5) — Reuters — Business (Google News)
+- [Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII - AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSEdIWHhxTENyaGFvcXQySWtBdEtXRUdVNER2ZzI3UXc0YWZNSHdyT0p2MDlrNmxLRFNfT0wtcmhZV3pOVWVsRFpGRUtLeW9DV3EtRWJQaWVvWG83anhCSHdfV0FZRXZTdDFPOU5IT0dQdlZVTWhFZ2lzelBwcDhMWHhYc2xmMS1ja1d4bzNnd0tGYzg?oc=5) — AP — Headlines (Google News)
 
 ## 🏙️ Local News
-- [Edgar Ambrose Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy obituary](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzdmdFcwVjkxbFVXSDdsY2lTNGR3VmplSnBhRjlGc3FFZ2FpbjJMRWs3ZTVvazh2aXljcExSeUN4TVZzam5QWlA1WXd6blgxYm9nWHc1b1hOaEVKQnBTTlZXWnF3QkNfZGFnbktiMGFweG5wbkFZcnN5dTF1aHFEcUdTRzhlTnFzaUVpZg?oc=5) — Google News — Northern Virginia
-- [Virginia Data Centers: 558 Facilities Across 43 Counties - Electric Choice](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBNDNMc01DVFRnNnh4R2ZYZ2I0LTliV25hQzA3bWZTLXF4V0d0amxDeGY4WjFJS05tQmpfSHBac3l6clpWRFJtdzhMaUNXcFdDUV9tVEhJN1hrbUVlZUNzSEtn?oc=5) — Google News — Northern Virginia
-- [Northwood Results at 2026 =PR= Northern Virginia Invitational - MileStat.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTHpyVWRwUk9FM3hGUDI2cTV0RGdvX1p2djgyYnh4ak5YRzRRbVhxelpYTXVrRkNWdENVcGhaR0RGNVN6SmdBc25WSWJ3bEw0d3dvUGhZODJPYkJEVUJiSlRDMjkxZEtTWnJZNkVJclNoQjRqR1VBRXd2MDJZaGtoTW1nRkMxVzdTSUFnV3lNUlhtWUg0RzlaeGY1bGhKNktFajZ2T2RR?oc=5) — Google News — Northern Virginia
-- [Centreville Results at 2025 =PR= Northern Virginia Invitational - MileStat.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlR3UmhfN09SQ3BOT2JwejdheGdHOHFnSlN2Y0xXNV9YbDYtalU0ZFdOMlFmWXBKbGFWaXp6anFYM1I4bGI4WUVvaFVtckZ1cGRXa005X244VlNhbXkzR01LUjZmM0JaV1RfYnNxUFZwOGxFeGw4ZkhaTC14YnJQUXBtd0VVYzNwa2dYQ1RhcEFjLThuZ1RPR2RBNHhVMzhpRlBzVg?oc=5) — Google News — Northern Virginia
-- [St. Paul VI Catholic High School Results at 2026 =PR= Northern Virginia Invitational - MileStat.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQWG1CUmpCbFZXc2wxU1ZoRi1YQ1JGTFNaRE41VS0zWllYd1ZoUURkYkg0c3ZLdlpqemdiRFB2WW91MjQzM2N3eVZVTVh4Zkcwc1FhaVdfLXc5QlJHNTB4WDh6QzAxSDlhQ21ZelVKZmVBNlluTl8zTlVrUmxtSmlKNFZIYWhmMlY5VTMwUnN4SlhVdE5PMGo0WmIzbDB6UHdyYlgw?oc=5) — Google News — Northern Virginia
+- [Northern Virginia Mental Health Institute patient escapes Falls Church facility - WJLA](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR2RyM1ptdkdyaFVVVTBTY2ZGR2R2YmtXVl90X3U0a25zYll4anI1N3E4R3lZU0M0b3h5Z0tMRFU5Qm9oeWMxOGttVVZBeGRvQ1FoenRxSlFpNHRtV1hEaC0wc2ZiODFzZU5reVJ1eVNncjVWWFdIZl9TT1paRFFQaldZUjY1eTFBTWVXRXRMQkREQXhnVG5HN2tzRmJfZmJadUtqbjVTSGJlbFRZSkx5VWRaOWk3ZV9qbWcwMGJFMmVwQzJsMWFtTFY3b1dVLWdaeFFHbzhnRG1DZUFHMXVjbURGVGlpV0tuOUtOem5UNW8yRTFaM0pFeF9fcEc?oc=5) — Google News — Northern Virginia
+- [Inmate escapes Northern Virginia Mental Health Institute while on unescorted grounds pass - FOX 5 DC](https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDUweEo1VlpWNWU0djBGX1lVMXVPLW9Fd3NaYWFLT3c0ZXB5TmY0ZGMzRS1odi1ZUFpxSzI3dWxQSldjcmI0Qk5tSHBKdEtDSVM0LWl1aENnUDN6bUZ5Z0ZXU1YyTVEwcHJXRmFSaGFTZmpFYVBIeEhIbzQ1Vkt0a0Z4WDQwZVQxR041dtIBkgFBVV95cUxPRVdTUFV4cUtCdHRxajBzaVAtMUlLRHZpYzgxejdiVzhEZnFHM1hIMFBpZVY2a0hZVTExN3dIbG13dHNNTXB0cUY0bzA1LUhVWkFVSzVxNDcyNzlzZWYxSFBZU2JKUkxDcVJBdlctR3dZS0E4OHdOb3ptdi1mblI0ZTB6dFZfWlJZLWRNb2R4eWQ5QQ?oc=5) — Google News — Northern Virginia
+- [Metro unveils two new Northern Virginia bus routes launching Dec. 14 - DC News Now](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmNfRXo1d1habTRoLUZMdW5nX25SNlNpVzlrUjdfQ3RjOGpPbUV5RHBsdlJGSGRYaktpRGR3bWc3RkVJbzNkNUFHR0djdUhlUzlQeno2VEs0R09fVGpfMlRRbWRFN0piMWVzMk1LcXhVS1Z5OENhaGFBeVNJSFo4X0prS0NlWGlEMWNsem5KTXREREZ5aGktOGFnMjFWamQ4bFpjY1FZTWpEc3BvdEpaV2ZZRWN2MG9HZDU00gHAAUFVX3lxTFBaTy1tRW9QUVcyZXVZSkllOFk2UXlVTFAyRHdZM3NoNzdYNlRUNVZXVjlKejZtVTBkTjVDOEFaMlNVaF9Lc0hUV1JPVWFENk5sVG5rb2FvelI0NmRtLVFVRG9rRU5DVEVoaV9wc2Z5c3FRVmszSkFfUWxmbUxtU3BjRF9iNkNMWTJtRzkyZTVaV01UMlBka1Y3Q21teTZ0UmxYYjQzbl91dHNKLV9NcFN4V3Fkd0VQVEt3WVRZRXh1Zg?oc=5) — Google News — Northern Virginia
+- [Employment across Fairfax dropped in mid-2026 year-over-year, but wages rose - FFXnow](https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEhPZ0ZTSFBRaFlYQS16RGdTOTBydzY3UnIwNmlaWlVzWE5yUTBRaFo0TTk4ZzN4amVzbFVuTVRkTVNmYU50Ui1sNTFXWW9fZDRlZDlqcGJrZlRfOVdISjV2UWFDbXRRSlN3MVZ4SHJfV285bnRUYUJMSUdhSkwxS1lGX0MwX2NKdmtEWkV2TjdMbElRYlFUT24zQ1h2MEhQdzFyUDMxMXJJcUllUUFV?oc=5) — Google News — Northern Virginia
+- [Judge considers motion to declare mistrial in Virginia double murder case - NBC4 Washington](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWE5aZEtCWGJiMWx2Uk9sc2VZMm9RQ21IY0VnWFZKWFUzYkR6YnVUSmM0RzE0WWVoczV6UjhxVGpXUFJJNzF3c0tqZkZtNkgyTU1oY1A2cjFoaFc5R0VjcDJUbzFfbmJIMGZJOWVxNXNjSmt4SW1Gbm5PelVONmVualk4WlJXS1RqcVZlYnFvSHh6WndWOGZuTVZyWTA1NzBLXzgxR1FRWHJLWk16ZWhnam9WUnpTNmpBSkY2dGJiTVJnVEQyVHVlRTZpLW96TFp2QjJpOVNFN2RLZndIOElmN9IB6AFBVV95cUxPM0xUdkVkZXg5MWFXVE1sT0hodXBSdzY5SUo3TE5Jb2M0bTdMVUJDT1ZrQmhFYWhST2NjelJxU1hZUDVfUWZacWhWbHJwZktLVEJScEk4ODcyQ2VFM01tVUpiX3ZrVEMwZVpuTklrMGcxNHA5ZmpBMm5mMUxJR1M1cEhHS2haQVJseDVnTDZoVGJGSnV0eWVrNHpPNlNmSmEzWWM0NjlhS2dDSXI1R3NMTlVvOW1POWR3cjBwRE9wNHVkNW9VaVBjdnJMVDMyM24yQlRKMFp0SVd2R1A0d3YzRmtCbWg3S04y?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — 789 points, 289 comments
@@ -34,16 +34,12 @@ Global coverage includes Revenue at China military firms turns the corner after 
 - **2016** — Pakistan International Airlines Flight 661, a domestic passenger flight from Chitral to Islamabad, operated by an ATR-42-500 crashes near Havelian, killing all 47 on board.
 
 ## 🎲 Wikipedia — Random Article
-**Excise**  
-Excises are typically imposed in addition to an indirect tax such as a sales tax or value-added tax (VAT). Typically, an excise is distinguished from a sales tax or VAT in three ways:
-
-an excise is typically a per unit tax, costing a specific amount for a volume or unit of the item purchased, whereas a sales tax or value-added tax is an ad valorem tax and proportional to the price of the goods,
-an excise typically applies to a narrow range of products, and
-an excise is typically heavier, accounting for a higher fraction of the retail price of the targeted products.
-https://en.wikipedia.org/wiki/Excise
+**Aleksander Waszkiewicz**  
+He served in the Red Army as commander of the 793rd Rifle Regiment during 1942–1944 and later as Deputy Commander of the 116th Rifle Division in 1944. Transferred to Polish LWP in 1944 and assigned as commander of the 5th Infantry Division of the LWP.
+https://en.wikipedia.org/wiki/Aleksander_Waszkiewicz
 
 ## 🌌 NASA APOD
-[Parker: Sounds of the Solar Wind](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
+[Deep Andromeda](https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -71,4 +67,4 @@ https://en.wikipedia.org/wiki/Excise
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
