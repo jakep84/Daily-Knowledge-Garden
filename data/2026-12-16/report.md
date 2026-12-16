@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-16
 
 ## 🧭 Daily Summary
-Global coverage includes An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis - AP News; Trump administration extends Obamacare enrollment period - Reuters; G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters. Local coverage includes Northern Virginia family outrages after child returned from daycare with hair missing - FOX 5 DC; Constance Yew Obituary (2026) - Woodstock, VA - Northern Virginia Daily - Legacy | Obituary.
+Global coverage includes Incoming Democrats could shake up state support for Trump’s mass deportation push - AP News; EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters; US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI. Local coverage includes Sentara Northern Virginia Medical Center Earns National Recognition for Maternity Care Access - Prince William Living; A Long-Time Bakery Is Closing at Tysons Galleria - Northern Virginia Magazine.
 
 ## 🌍 Global News (cross-source)
-- [An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis - AP News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5) — AP — Headlines (Google News)
-- [Trump administration extends Obamacare enrollment period - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXBvTTRUdWVBSVg2TzB2VHNOZXdZMzZyQTduMGxwQWxZaUE1Z3RGZ1ZaeTNXeDM0R2xHeXpxeGdRZm1nbHhtOFJKaEpiX3FmYXJubjVjTjRuSEpqX2lDQUlkcUZoNDVGclYzbEdZakxmQkNEZEp2c0gwdEExcWVuWWVJdnotTnNOdEY4NERPUWZFVWwtVXN3VXhsT0xpRHNrYmRBUXpEMzhZdGdrVmh4czlkMnRMejA?oc=5) — Reuters — Headlines (Google News)
-- [G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters](https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5) — Reuters — Headlines (Google News)
-- [Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal](https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss) — BBC — Business
-- [Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation - AP News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5) — AP — Politics (Google News)
+- [Incoming Democrats could shake up state support for Trump’s mass deportation push - AP News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQODM2UGFicXpkR0Mzbkx3ZjJac0NjLUdSbXZFZ2NqS3RoclhxQlZuRm51bzUtSnNLTE1LNWpGSG5PU2xwcllTOUpHOGUtQVQwV1RrbS0taDZnV2NTMmFEMklsR2xJcDU0akdWXzdGTElkbWU2dmJER09TQkQ2RVhVeml5Sy1DSnpsOWcwUW80R1lZdGN6b1lCOUNRaU56MWtERzFvVHBubEFTQQ?oc=5) — AP — Politics (Google News)
+- [EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5) — Reuters — Headlines (Google News)
+- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss) — BBC — Tech
+- [US immigration agent charged over death of Alex Pretti still being sought](https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss) — BBC — World
+- [A blue 5-gallon bucket went viral over the weekend. Yep, a bucket](https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail) — NPR — Top Stories
 
 ## 🏙️ Local News
+- [Sentara Northern Virginia Medical Center Earns National Recognition for Maternity Care Access - Prince William Living](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTdqcnRXSGtJTkM3dnF6M1JfRjdnb0J1dTg5T2VGTWlUNFRhNVJuZ3ZSbkZhX2xfdDA5RFZTUDRiazVNUXppODhYVU1nYWw4SjZ3eDZMa1NxRnJfeDl2QXpmSDl6YTZTazBNWV94eF83LWE1Uk05TF9BTG9OdVBRZ3JsY1hxcmxvR1NLNXRhbFRjcnU2dGliSkZ1MWlXTVJ2YzAzRFh6azUwV1dCeGVqOE13R1VBN0xHQnFyaXo1RFBIZlZH?oc=5) — Google News — Northern Virginia
+- [A Long-Time Bakery Is Closing at Tysons Galleria - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3UtYzFzaFI2c29ZQ0gxN2lScHlJUDRjSUdoaWdRZjYwdmUxVmlrLWFkLUw3QmtjTE5LRXotd3N4ek1pcG5HUlVjWHVWZ0U2RjFKQUlSbEpPdHV3ZFNLejJ6a0N4a3NrVExORmhHTEE1TDFuRm9TOEdxTFV5M2hjR3B3MXNNVjdDSS1VaWVJc09oQ3lrOWJnRWU4Q3ZJanRMZ19vZDJ6Z2FhM1NURHdwNFVvcTcweGhh?oc=5) — Google News — Northern Virginia
+- [Kitty Hines Obituary (2026) - Edinburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDdqZXk3SUVvR1otX2JCSUdBVllrZFJHUGFSODNTNmVRNGFmQVZFZER5cTJlUjU5cW5XanNkV1NkNWxfUzIwUmUxV1FZQ3VIMFljT3U3SGozS19NMnBwREJNdGx0elJrS2Ztc3U5ejZwM2w3NjdzRnRfd2hENU9BWUJlTnY0clU2VUE?oc=5) — Google News — Northern Virginia
+- [Connected Logistics has a new home in Northern Virginia - OrangeSlices AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxPakdNOVpBZEs1ZTJydV9jZDRDQnU0RFB5WWR2ck5BeXM4RWlRZTVEZDRMbllUZlVEZFBWMHNWMEtDLV9fSUxMTTQycm1DTFNaV09rek4wZEp1ZlJoQV9fTGFIUF91NU85UWpMVFJOYVBTWGdBdjE0TnoxUEc0aVVPRUp4d213aDA?oc=5) — Google News — Northern Virginia
 - [Northern Virginia family outrages after child returned from daycare with hair missing - FOX 5 DC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRkljQkE2X0kwRFJjOWF5SnFONlVuelJwX1c4VkJiUi1QWGR1NzFsclZERHk0Ukx1YlFrN1ZNN003MENXQzEzaTlBVjRvSzhEWEZhdE9WdmtWWUQ1c3fSAWNBVV95cUxOQkM1a0p4cXQwOHhzS2Y4X2dtb2YtTkpzRzJ1UkxqX3dudkJSOGRjSGZDcXZKRjZlWV9wZGVjeVJXRHJSNXY4RkZwSlJLaFpOWTNNbnRmZWYyQWlPNzFjMk9xVm8?oc=5) — Google News — Northern Virginia
-- [Constance Yew Obituary (2026) - Woodstock, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijAFBVV95cUxNTW5nMk9BZU1QR3FBblZQN2o3b2VJczF3S3h4VEdicS1xSDFtVnRadi1qbnY4em9vLTY5MFlDQzBLNjhGQTF0d05pamRUbGJyc0l0VnNRU1kzdGhncUVGRXNxUmg1d3JtZE5XRUNETElNRm9pSWxvWDhqYlNwTG1GZTJXckJ3dTNFUlFJTg?oc=5) — Google News — Northern Virginia
-- [2-year-old returns from Northern Virginia daycare with hair missing; family demands answers - FOX 5 DC](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTU1qNnMxNmYwc2w3dE5uNjJVb1JZOUoycXlZN1QydjB5Mjk4UDRFcU5OSE5GaHhuSU0yU1RwRGM2R2RycWd4OURJdkxuWTBveFlLNWQwczZpNjVGWXZSV0dQS1lnRlpDZmh1c0hDUW16SzdzdEtnS003R3lEeWFPSExISjJ4U0RjRjE2RGs2LU5tZ1o2VHRqRUVfR3gxQ0w4QUxSTDAwOW1rak5jMjJGUHFxTdIBuAFBVV95cUxNUVRhMXp4TFdmdU9semtaY3FPVTRmay1KZHNwNGlndWtrX0psZkc2X1hhV3l3a1o5eTJRclN0aHczYktxOE5yRDRJdHVwb1BRVlI0N1Blbk9GaEVJZ1piSV9LUHZUdU9jU2Itc1lzalVWTmkteGQzX2RGM1JOb0dGWTFtaThTd2t0TGxBUzJTY3NuTExobXdxMDZhR3FYbmtJdTFWNk1RMGRqX1BlVi12VGI3MTlqMXlF?oc=5) — Google News — Northern Virginia
-- [Eden Center: Northern Virginia’s Little Saigon - TysonsToday](https://news.google.com/rss/articles/CBMif0FVX3lxTFBrTGRacUxrVm9mVnpjbHcybElhbmlldGFLaVZlMUxWSW5IVnRHdDJNUTN5QUxMQ2Z6YU55SHNIZHRDbGVLZ1k3TVQ4Tk5zdzBpZFVnNE5kenVDczlFX01yYV8ySlJPWm4xejRENEU0ZWxWUnZsWU1BVzQzcUdoQWc?oc=5) — Google News — Northern Virginia
-- [Final Top 25 High School Football Rankings for D.C., Maryland, and Northern Virginia Released - The MoCo Show -](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdHdZcEx0MEp6TW92dTR5cDV1aEJRYUk1WnktV3BaVnl1ODZrazNkRDhxRTd1MUJQa0psSkpFSE4xWTB5ZlQxaFhnYkpEaG55Vlc1MU9tdHQ2NG1hbDhTSzAzWWFkUXpKZy1fbFl6MnNCeWNIS0dMam5WVGtXMDJtWlU3eTgyVGNDaWVLQUdSVERFdmo4RmdoTHpwekVJejJDRU9NNjlTdkN1TTFHcHp1Z1NDTHdjblBVb3NwQ3dmQkM?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) — 1900 points, 981 comments
@@ -34,12 +34,12 @@ Global coverage includes An immigration officer is charged with murder for shoot
 - **2011** — The Zhanaozen massacre occurs when violent protests by oil workers take place in Zhanaozen, Kazakhstan, resulting in security forces killing at least 14 and injuring 100 more.
 
 ## 🎲 Wikipedia — Random Article
-**Selim Aitkulov**  
-Selim Aitkulov (Tatar: Сәлим Айткулов; Kazakh: Сәлім Нығметұлы Айтқұлов; 10 January 1913 – 24 April 1975) was a Tatar soldier of the Red Army and Hero of the Soviet Union. Aitkulov was awarded the title Hero of the Soviet Union and the Order of Lenin for actions during the Battle of the Dnieper, in which he took command of his platoon after his platoon commander was wounded.
-https://en.wikipedia.org/wiki/Selim_Aitkulov
+**Walter H. Burkholder**  
+Walter Hagemeyer Burkholder (February 1, 1891 – January 31, 1983) was an American plant pathologist who helped establish the role of bacteria as plant pathogens. In 1950 he first described the bacteria, Pseudomonas cepacia, later Burkholderia spp., responsible for causing sour skin disease in onions and colonising the rhizosphere of many plant species.
+https://en.wikipedia.org/wiki/Walter_H._Burkholder
 
 ## 🌌 NASA APOD
-[Filaments on the Rotating Sun](https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/)
+[LBN 777: the Baby Eagle Nebula](https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Selim_Aitkulov
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
