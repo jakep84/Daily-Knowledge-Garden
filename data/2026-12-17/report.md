@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-17
 
 ## 🧭 Daily Summary
-Global coverage includes California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News; US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI; Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says. Local coverage includes Rise in mpox cases reported in Northern Virginia, health dept. says - NBC4 Washington; Mpox cases rising in Northern Virginia, health department says - WUSA9.
+Global coverage includes Interest rates held at 4% in knife-edge vote but February rise possible; S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters; EU adopts new Russia sanctions package targeting athletes and crypto - Reuters. Local coverage includes MPOX cases soaring in Northern Virginia - WUSA9; More than 3,100 jobs tied to new Apple-Micron partnership in Manassas - WJLA.
 
 ## 🌍 Global News (cross-source)
-- [California police chase uncovers more than $200M worth of stolen Nvidia chips - AP News](https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5) — AP — Headlines (Google News)
-- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says](https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5) — Reuters — Headlines (Google News)
-- [EU leaders show support for Zelenskiy after Trump's G20 criticism - Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE41c3FSNVptcC0xU1dnSFQydEZieWM1VTFiMEJCc2lwZW5CRlBRN2VRMmcxT1BxMFJWdVNHcFByQWY0MjhSY2twZXFLNHNqWmlUdndHN242bG5Vck5Nckdpc1k4Y2VmQUpNRFlHNU9lUEtfeWRzMElvWEFnWG5MS1JRSDRoN2twOUE0SFU4RjUxWW1yMGZCcV9lLWtLdGp3YVIyNQ?oc=5) — Reuters — Headlines (Google News)
+- [Interest rates held at 4% in knife-edge vote but February rise possible](https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss) — BBC — Business
+- [S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5) — Reuters — Business (Google News)
+- [EU adopts new Russia sanctions package targeting athletes and crypto - Reuters](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5) — Reuters — Headlines (Google News)
+- [Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted - AP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5) — AP — Headlines (Google News)
+- [Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss) — BBC — World
 
 ## 🏙️ Local News
-- [Rise in mpox cases reported in Northern Virginia, health dept. says - NBC4 Washington](https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHlESGhSVUFLSzQ5dEIwRmlqT2FvckIta0lOV3E1UEk5X1V0OHozS1VGSDI5c2cxWDhLbkdvbkJyNFhjSl81cEZhTmx3S2MzbWtHWExOa2puZTBzQWVKT0lhbzRxY2ROMFVrUWNsSG9mbDFVMUVwZUUta0JqT2J1UVlQOFJ1VFU4U0MwXzlUYzBfT0dYNmVRZHhhY2h4YzNTTDBVTGFSSnRfVmgtRUpjZlljQ1RFOVQ1UUZ5LU1CQW8zcV9fSUJsTk5XWjdEd9IB1gFBVV95cUxQbVpFLXRQTmdQMWR3Q3UzWnFqOWJ2MXJ1T1FQb19sRW0xenN5X2NrSmozQ1VsRy1wYlhmSy1VTlhabkFIbUZ6OXI2cFhrRGlkd1Z4ZUpqOUxZSG9tWkNRSUZSTUVWTFE5LWlrSFhYSUxnVExDdGxUNGJmNUdGRGl5dnhkaDFDa2xSYzJ0cGE4NTVEOHQ2OTlldHZrV2tlcEVHc05Za0NKbFlVY3dMYTJ0R0dqcnFXX25nT3FBdEJ0cGJiUU5YeWFNZjNqUHBUZnJ4d2MyWElB?oc=5) — Google News — Northern Virginia
-- [Mpox cases rising in Northern Virginia, health department says - WUSA9](https://news.google.com/rss/articles/CBMinAJBVV95cUxNbWJaelFxNlpwdHNBZHR4RnlnVFJfTFZfblNXMkJybXRZalRfaG1UQmZCT1N2WG95eEJ1RHZLYmd0V2NCeFdsOXhIOVh2QS1vOTIxS0Z5dkVTTjgtTXVtbEVLaGRmODJjTnh4TFMtZi11a3FScDJfaG1Cdmc3N0FWc0lIeE45UFExWjFCQlMtV1l1cEF5Q2VHT1Vpa0JqaU5kRXg3OHpnWnhKT3ozOWdCYmpKMTQ5eVdnY0l3UmZpWXZNcGh5TGNUM2YtZUJuYUJfd1NtSUF5THZJQlM0M3RRLUdUaXVoR0lKUW1ITGRyNXVpV1VUbENnc2t1UzJnZURiVm5GNHpGUmtURFZ1RmluWWNoLURDdE92SWhnSA?oc=5) — Google News — Northern Virginia
-- [Mpox cases are surging in Northern Virginia, health officials say - ARLnow](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHdtQkVkbFZqQkJQMm9ZbUtQSkd5N0NoZHVNWk9UY2YxUXJoS2tkX2l1VG9ocDR3VkVKSTV0X0l1ZUl5bmw3NW45YUM5ajRJZmtyVzRCWkxyRk1FaXJvSDF2R3NaWFVhLVNnWkhIWE1aY0FQTjVGRUc5ZlhEbkJRczZkTzY5dlNabHN6NHdmSmpPU3dORE00akFYX1JLZ1k2?oc=5) — Google News — Northern Virginia
-- [Northern Virginia Remodeler: Start 2027 Home Addition Plans This Winter - The National Law Review](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVVfTFB6bU9YdXBSaDh0aTlIRFpxQWppQkV2NmV0QnFUTkFJWFBwT2szUU00YlNWWHFOM2dpbWtSYlIta3pLSVVFQUZxYlltem5Ld0xhMEwzMGlwZEphMWVLMmZxRldTZWhuNmw4RjVLVlJKOWNEMzRjY3ZNYlJfOE95N0Z6UUJidE5tMEs2clhlMm5hWXVQUmRvRXBHMVpJYTZhZ0Q0RFA?oc=5) — Google News — Northern Virginia
-- [Sentara Northern Virginia Medical Center Earns National Recognition for Maternity Care Access - Prince William Living](https://news.google.com/rss/articles/CBMixAFBVV95cUxPMTdqcnRXSGtJTkM3dnF6M1JfRjdnb0J1dTg5T2VGTWlUNFRhNVJuZ3ZSbkZhX2xfdDA5RFZTUDRiazVNUXppODhYVU1nYWw4SjZ3eDZMa1NxRnJfeDl2QXpmSDl6YTZTazBNWV94eF83LWE1Uk05TF9BTG9OdVBRZ3JsY1hxcmxvR1NLNXRhbFRjcnU2dGliSkZ1MWlXTVJ2YzAzRFh6azUwV1dCeGVqOE13R1VBN0xHQnFyaXo1RFBIZlZH?oc=5) — Google News — Northern Virginia
+- [MPOX cases soaring in Northern Virginia - WUSA9](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzl6c2o1Nzdva2ZkbGo5alE0RlRyZ1NfdTZqLTVJOHBhS2JqLUZEVk8wTTgyUVVPM0w4cFdOREVPNldteEwwdTYtLWJYRXNlNnNVVHZjckRkZGFDTjRpYzhHQTBDYzBEQVByczBxdTU4TGtmMDQtQ3RJUlAwZU8zdng2YzY5RzBBemtEeFBycWdfcHhjZVhrd3ZkOHVQMGJNdlNIN3k3RUZ5X0NpVWpqWE1XcjloLWpkdEhn?oc=5) — Google News — Northern Virginia
+- [More than 3,100 jobs tied to new Apple-Micron partnership in Manassas - WJLA](https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3VKeUpqWEFnRTlXdmF3UnRxZ3JOMEYtLVBwRW1zdEd5U0stYVlzQW1pbmNQVlY0X1lma1l0aVBRaWtwZGRnOWtfZGJiVmNzcHJCYWFyYkdjQm9fTUx6ZUFRWnJrbTFyYzZ2WlkyQ3FtcE5PSGIwMm9vSTFheGVSeHJEUldOUDFWY2duWGhjNFZ5VmVkS0tNYjI5QWxvdldjSmhjTWFmZjROelc1UWhUZ2hhR2h5cUIwVm1sRGRjdWVLYlBuVXRoMkZBTW5TMGpqaUhOTmt6OFBtNDg1YkVtOHBCLVczYi1FUkNuZnBXdFIxbDk0d2p5cXR1Nm42UFc0YkxBR2ZpMA?oc=5) — Google News — Northern Virginia
+- [18 New Year’s Eve Meals and Celebrations Around Northern Virginia - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMivgFBVV95cUxOanA5TVZCdDFYMTdqaUdzSVY3YUxMdWpZQ18xcDBQUnJtdVQ3OTdyMzYtSjNHX0VUeHNOOWF6Z2Jub1VKVGQzVkNKZ0VxVnlZaXd5d1BKRW9UblFkRzRud1VRa3FrWkF1bEMtb2M2bWNKbWcxVDdNX1Q3bUFRb1Y2cldEYkV0MXRZNUNwOXlLbENKTmtYa05xVUl0bzhVeDBEX1ZHaVVremFrelF2TE5ra2dJeFRRcEd5ZnJnS3Zn?oc=5) — Google News — Northern Virginia
+- [Lumberjacks Refuse to Go Quietly Against No. 22/24 West Virginia - Northern Arizona University Athletics](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaUo2c0ZsbEZCQXVGdG5uNzRxbkdGMHRoTG5RNmVjNXFaTjg4WnlRVWtmcmRpcWFVYWdnRThMdGZzd2l5MkxOam1XZmZtWEk3amF4czZ6bjZkZ3FuM2prTVZsc1pGWTVpRmo1YnlnR3VvUEc2N1RGV09OZTZNSmhxTTJJRThneWNmRHgxbjVjOExTLTRqZ2ZMdjBRalBfR1htTE80dVl5cDcyV09hTkpkampYU0NjNnIwX0ExZWdwNU9sYk0?oc=5) — Google News — Northern Virginia
+- [Kenneth Fadeley Obituary (2026) - Edinburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSXRoaXNtYVNhTHVwZnZjY3hkNFhnbENaNmpMOS1jc1dEd0Fvcml1Z1Vtd0psUHhpU2lqN1o4SkQtcU4xN0FDOXZfR1ZZX0h1T2JRMkdEaEkyWVZPZlozWllUdzJRSEtZRkluMGdiOWRxRjdVWVgyVXlhMU01NXFVVXJ6VUhJZUREaE42RXI5Yw?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [The end of Anna's Archive](https://annas-archive.gl/) — 2325 points, 552 comments
@@ -34,12 +34,12 @@ Global coverage includes California police chase uncovers more than $200M worth 
 - **2005** — Jigme Singye Wangchuck abdicates the throne as King of Bhutan.
 
 ## 🎲 Wikipedia — Random Article
-**Ricky Easmon**  
-Charles Richard Easmon (born July 3, 1963) is an American former professional football player who was a cornerback in the National Football League (NFL) for the Dallas Cowboys and Tampa Bay Buccaneers. He played college football for the Florida Gators.
-https://en.wikipedia.org/wiki/Ricky_Easmon
+**Kotturpuram**  
+The neighbourhood is served by Kotturpuram MRTS railway station. Centuries old Hindu temples, such as Perumal Koil (around 1000 years) and Ponniamman Koil (around 400 years) are situated in Kottur.
+https://en.wikipedia.org/wiki/Kotturpuram
 
 ## 🌌 NASA APOD
-[LBN 777: the Baby Eagle Nebula](https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/)
+[Geminids Between Winter Walnut Trees](https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Ricky_Easmon
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
