@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-18
 
 ## 🧭 Daily Summary
-Global coverage includes Amazon versus Walmart – the race for faster delivery; Why some cyclists run red lights - and what could stop them; Analysis: Howard Lutnick shifts from brash New York financier to victim during Senate testimony - AP News. Local coverage includes Roof.net Introduces Winter Roof Replacement Readiness Guidance for Northern Virginia Homeowners - El Paso Times; 18-year-old accused of stabbing mother to death in Northern Virginia - FOX 5 DC.
+Global coverage includes ECB policymakers sparred over higher inflation projections, sources say - Reuters; In the fight over the Epstein files, Thomas Massie gets the last word over Trump; Meta loses legal challenge against Ofcom's Online Safety Act fines. Local coverage includes Mpox Cases Surge In Northern VA: What To Know - Patch; CBRE Arranges 26,011 SF Office Lease at Reston Town Center in Northern Virginia - REBusinessOnline.
 
 ## 🌍 Global News (cross-source)
-- [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [Why some cyclists run red lights - and what could stop them](https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss) — BBC — Business
-- [Analysis: Howard Lutnick shifts from brash New York financier to victim during Senate testimony - AP News](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdHRBMXNIbkZ3dkx5Tm9Gd2hfbEdKWEg4VlQyZEFpd0doeXBLaTFwc2N4S0l0ZEgwamFteElwd0FKTlJUQnZ6R2tKM0xDVUgwNEQ2YzdTSS1JZlJFWGI5OFhBZTNud3JwMDU0ZHpydm91Vi1xdTRHU0RfX1FrLXlaUWt1VHU0VUVIWnVzRjFuUzRkTXZNaDIyb1I1VWJhZ0xyMngtSjdLNmdneExub1Bj?oc=5) — AP — Politics (Google News)
-- [EU fines TikTok $2 billion for 'addictive' design](https://www.npr.org/2026/12/17/nx-s1-6082695/eu-fines-tiktok-2-billion-for-addictive-design) — NPR — Politics
-- [US House votes to approve Chinese car ban, sends to Trump - Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5) — Reuters — Headlines (Google News)
+- [ECB policymakers sparred over higher inflation projections, sources say - Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5) — Reuters — Business (Google News)
+- [In the fight over the Epstein files, Thomas Massie gets the last word over Trump](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override) — NPR — Top Stories
+- [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss) — BBC — Tech
+- [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Mangione due for sentencing in health insurance CEO killing case - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5) — Reuters — Headlines (Google News)
 
 ## 🏙️ Local News
-- [Roof.net Introduces Winter Roof Replacement Readiness Guidance for Northern Virginia Homeowners - El Paso Times](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ0Z0QWVPeUxhSW5UUmQzZFM1UXk0ZkRKaHNSem1jS2ZtbElmS3NlZmg4bzJFbUI1TnI5blFWVDRvMzlqM2pSYzJ4TGZmNkpicVAwZW82QUdmQmJnYUF2elczZHA0WEtDbU96cndlZTJlbVREbDR1bUg1QnhLekxod2NvdVdZalB3LW83Q0hrRWJpWHJVRW9FUUxnR3JUOFM4UVdBbGZndkNPcjhwel9XMGZvc2hndWJES1hSaWJnTFhGYzNRS3JreWNYQUJEV2R4cHVJUXU2c0ZuZFdNQmVmRmN1OW1OZw?oc=5) — Google News — Northern Virginia
-- [18-year-old accused of stabbing mother to death in Northern Virginia - FOX 5 DC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fM2w5RF9OeW41OVBFNmR1d2dYYzMzejB3cmJmNWh0ODVXeE01eVJKaFNfODVfeEZfODh2TXNLMTZDUFFQYktXY2Zmb2JDYk1fazdENzctUWdyZjNoRmfSAWNBVV95cUxOUk9tWmJNVk1nb01FMnhUTHo5ZkVYeXR5emx6X3dreFJ5eWdSNTZKUWFxVWdUcWJxSVR1MHpDTXNWLXpuUVQ5LXpFZmNHNWtsUVpzelpQTFp2VGVzMTFzcW5LYWs?oc=5) — Google News — Northern Virginia
-- [18-year-old accused of killing his mother in deadly Northern Virginia stabbing - FOX 5 DC](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2drbXYwZ24ydmRkQmw1R291VVBUZlFRSjREZWZyYXNSMDFOM0VUdXJLU0RzZE5yUnFfWEgtTXFHRlN1MVRmdUV0TVNfRDc3N2dOQU9HTzh3dnI4bWRPYVA1a3Z0UU04cjlDalg3Y0d1MTJqMzNCbUgzM3Uxd2hOaGpwNHhQUW44VlVzVEM5b0JaTEc5N1YyZXh4MVQtT0Z5OHfSAacBQVVfeXFMT0FuQ0xKQ1VRcjdpd0ZOemJmQng2VFpzWjctdkpaa1djY1BneUIxTktwQmlpcllNd1JYRE9qOHhNMWp4bDUtUl9SdFhvdjlfbG9lT09URUZHMWFwNFFUZ3FwYkpNbG1hRmdhLWN0dDV1dEVnZEJwRFBLS194VTIwcUJZSmNlVkJ6YWRydHFBTzFxSjJ2aS1vbVpyQ2ZnUWNiektqM0hJU2c?oc=5) — Google News — Northern Virginia
-- [Potential Post-Christmas Winter Storm Being Monitored for D.C., Maryland, and Northern Virginia - The MoCo Show -](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzhvaG1aZmlYaG1fdlpsejBWOVZ3RTYwa3l5bUo0N2YzRVJILWMxblJLMXJORGszaGFRVHRXcEM3VXRqeU94dkNDRG40ZDB0VmdfN2d4eFYwWDhYQzFWMG9HM0lpSy1uRmNlTVRXZlQxb2Z2Ymc1dmVpZHQtOFVDdjVXMmRaMlk4U01aSWVFRGF0RlU4eUctZG9yR1RBSDhQUUpybm5RT2pQS3E5ckFFVWFJVVNKekExY2dTQkVZbDJKdlk?oc=5) — Google News — Northern Virginia
-- [Northern Virginia Leaders Share Lessons on Building Consensus at RELI Luncheon - George Mason University](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdXliYl9BeGNVU2FRSnQ5REtKb3prWGZWQmk5M0JZejhPQ1hNZ1RLZXdRMHdJcWVyZTk5S1FxN1I0c2FmNHZ4ME9zbGhwWXNyUmUyWE4wS2pyWENfTmxrV1h5SGg3dHI4ZFo3eEtYZmZzN0dHZ1pTeE9wamFZSm5yNjhpZWN6dmNrNHFaaEIxR0ZoQUNlUkNYWnZVWjVaRlJUREpGekxTQTM?oc=5) — Google News — Northern Virginia
+- [Mpox Cases Surge In Northern VA: What To Know - Patch](https://news.google.com/rss/articles/CBMigAFBVV95cUxQWDlxd29fUDkwd1lLMk53Q1VNUzdCQTZ6RUFHN1RraXYxY2JIZlFKekg2VEhzOUhGelJiNzZVd0c0OTQ2U3BFREx3THQxY3dCMXE4dFVQb1dLT0lDNUIwZzBUa1FIbDNoT3JJMHROdGdOSmxmaUpIRndhV0dQb3ZxVdIBmgFBVV95cUxNLUJXcTJSQ0JpVVlIYnJFNDJ4dG1IUm1Wb0pFdjl6LXoxZnV0RW5MdXdiaG1LemJ0eE5NNDNfX1JZRUNKM1o2ZV9GUFhqZzlCUHU4OENSX0VEWFZhSk9NVE1Yc0JPaWZ3NkhHMzh1QTJtWS13b0JkWEc2TWx6NzVsRWNBTndvSi14cTdjYU5oZ0pYcTJYbXd3OUNR?oc=5) — Google News — Northern Virginia
+- [CBRE Arranges 26,011 SF Office Lease at Reston Town Center in Northern Virginia - REBusinessOnline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmdJWHh6NWxNS2dpSnVKQ0ROUllBbkRoTUFOSHNrVFMwTVRSSjJ5bk5Kd3hzaWU1SngxSTZucnotei1oVWlFQ0NodU9QSnRZVFZLTnZfTkY4a1RHZmhhNkd2c3p2Sk9jcUZ0eEFmc0ZDXzR5V2g1MF9ZQUZjTlhSMmdOLWR0U1BMblBnV0xFMTBtQ3F0TVRDdUpPQ1UtQkdfOVNlSnZUdFNkTkts?oc=5) — Google News — Northern Virginia
+- [Northern Virginia’s 10 Best New Restaurants of 2026 - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGZJS2U2YWxWb2JsUUtFY1dsR0Mydl9hQ0VzTFB6d3EtdG1IVlptS0dXUk5zUWE1aHM0aXljeVZER1Bkam52QmxCVFpmZlVDMUFoUWxPQ29ieFQxMXJUUzlKZjV0SUlJR0lmbTFEcWtIWlRiTG52eFNTa2xwN0c2OW1icm5zZ1VrV2FWNDNxT3lkWkRMNV9kVkFFdC1ZMUQ1SERsUmtrQkI4UnlOR3c?oc=5) — Google News — Northern Virginia
+- ['Northern Virginia is under siege!' | Neighbors sound alarm over ICE enforcement - WUSA9](https://news.google.com/rss/articles/CBMihwJBVV95cUxNenZ1bjdGRFF4NlpidHRQY3hUZGt4M3hLWk16TG5iaUVIdC1nTmF1d0MyM1FvVmpNUW0xXzkzQ0ZoRm5rVWo4alZTZEd0U0JYdFZKTEJlVlhtd2VPVFE2UkdwOEJkQWZLaTVvWW9rV3NfUGNDeVdKNVV2bjBmODZMVU1SSXlsei1sMERQLUZ4RUVIM0NpTklsYUdLSTl2UmpIWmsxUkljSnA4SzlCYm1lWEdBT0N5T3hhVGhTT2lrSkstZHMtdG4yTkxkRl9IWUZlYkdhTWZ0VndJTE1uNldfVURaS202bzFwSXVtdEhrUUUyZWZFNVQ4WGlxcGtSUHhGUzFZMkdYZw?oc=5) — Google News — Northern Virginia
+- [19-year-old Northern Virginia father arrested for abuse of his infant child - Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZmVteVBHWUJFYy04RDZFMFlTLS1tVG5EVHZibFE2Y3l5Z1Q0RnFNa2hFa1VSaXk5cG5iaTVXekNJX2J0WVByU2hMMmhUSmRmbXlaOTJncFFxclVoOHczQzBqYkdyLUZMMWpRWHpQNUYzaTdPSzVxM2JDQ2ZqWU5uLWlRMEJ6dG93ZHc?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Own Your Phone](https://www.ownyourphone.org/) — 1732 points, 498 comments
@@ -34,12 +34,12 @@ Global coverage includes Amazon versus Walmart – the race for faster delivery;
 - **2015** — Kellingley Colliery, the last deep coal mine in Great Britain, closes.
 
 ## 🎲 Wikipedia — Random Article
-**Aluminium–lithium alloys**  
-Aluminium–lithium alloys (American, Canadian, and Philippines English: aluminum–lithium alloys) (Al–Li alloys) are a set of alloys of aluminium and lithium, often also including copper and zirconium. Commercial Al–Li alloys contain up to 2.45% lithium by mass.
-https://en.wikipedia.org/wiki/Aluminium%E2%80%93lithium_alloys
+**Andrea Crespo (artist)**  
+Andrea Crespo (born 1993, Miami) is an American artist based in New York City. They earned their BFA from Pratt Institute in 2015.
+https://en.wikipedia.org/wiki/Andrea_Crespo_(artist)
 
 ## 🌌 NASA APOD
-[Geminids Between Winter Walnut Trees](https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/)
+[Candidate GRB Lens Pair](https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Aluminium%E2%80%93lithium_alloys
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
