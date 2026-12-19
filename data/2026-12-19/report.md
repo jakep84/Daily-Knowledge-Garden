@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-19
 
 ## 🧭 Daily Summary
-Global coverage includes Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters; Grief and anger mount as death toll rises to 50 in India mine blast - Reuters; Sydney to host William's environmental Earthshot Prize in 2027. Local coverage includes Looking for a tech job? Northern Virginia-based SteerBridge says it plans to hire 1,000 workers in 2027 - WTOP News; Rep. Don Beyer (D-VA08) Says He Will Be "demanding answers and more information from DHS"on Reports of Possibly "two different ICE-involved vehicular collisions in Northern Virginia today" - Blue Virginia.
+Global coverage includes Small crowds in France defy bans on cost of living protests as 70,000 police are deployed - AP News; Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters; Mexican waterways choked with waste from booming tequila industry - Reuters. Local coverage includes Northern Virginia ICE Arrests: Fairfax, Arlington Leaders Push Back - immigration-analytics.com; Looking for a tech job? Northern Virginia-based SteerBridge says it plans to hire 1,000 workers in 2027 - WTOP News.
 
 ## 🌍 Global News (cross-source)
-- [Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5) — Reuters — Headlines (Google News)
-- [Grief and anger mount as death toll rises to 50 in India mine blast - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5) — Reuters — World (Google News)
-- [Sydney to host William's environmental Earthshot Prize in 2027](https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Dune distributor apologises for costume designer's comments after China premiere cancelled](https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Trump’s border wall threatens cacti of spiritual importance for a Native American tribe - AP News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmdTeGJnZHJLcVhtNlBYSDRaS25LV2pIVjhWenZ1VHBBaUhtM0JpWTlyZHB3UHlSRXdQRGFrSTJVWDltSVhhZUdhSEw1RWJ5bUp3VzdUZWlzS05QOThHb0JIOUlOdFRZcHNGRU14cVlWbnc5MkdFcHZCS2s5aDZkcVNXTXppYk9rVWwyY05USnlzcnJ2RHF2cUlrbEdqS01xbFQ3dU9WWGpuNmZz?oc=5) — AP — Business (Google News)
+- [Small crowds in France defy bans on cost of living protests as 70,000 police are deployed - AP News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5) — AP — Headlines (Google News)
+- [Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5) — Reuters — Headlines (Google News)
+- [Mexican waterways choked with waste from booming tequila industry - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5) — Reuters — Headlines (Google News)
+- [Romania accuses Russia of attacking three cargo ships in Nato country's waters](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5) — AP — Business (Google News)
 
 ## 🏙️ Local News
+- [Northern Virginia ICE Arrests: Fairfax, Arlington Leaders Push Back - immigration-analytics.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTV1RWFzeTVLZ1ljcHZCUHQzYlBSeUluVlRlMlNiZXh5TWRhbnRKcThDWFphVURFb0JVVk9pOE16Tnl6S0swWUw2MGNzdFpwQlF5RHc1MnNpdFN4aFlNQXZwLWQ4S1ZHdWQ4UGIwOURfcXo1LWxUU3lhT3E2NVlqcA?oc=5) — Google News — Northern Virginia
 - [Looking for a tech job? Northern Virginia-based SteerBridge says it plans to hire 1,000 workers in 2027 - WTOP News](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOczl6LU1zTHQ3OTRMWURoOWh4Z2xETzhDNlZWVVVnU19EM0wwbEd3eHN3ZXNaR0hpOU1ralVHU3V1Q0FmaGpVNk1OOFl6czlDdURZeFpobHUzbERTcldib0NpVGVHU29NVXkzQW42NlhJcTcwNnpsRTNTRWxCQ19fYWYtTE4zVl85ZnVvTHZQUnkzNnlhdGQxZm1vdlIySmpWMkRmTFFEa3FzOWZLM2o1TEtqWlpvT0Z3T2pQRmF0bUFSQlpoTGMzSWNnckgzNkRoVTJsUVlISFRRZw?oc=5) — Google News — Northern Virginia
+- [‘So aggressive': Fears of increased ICE activity grow in Fairfax County - NBC4 Washington](https://news.google.com/rss/articles/CBMiowFBVV95cUxOandLYi00d0d5dnV2QVJRSGtoLXYxSVg1bDl0VkM2eTk1YS1jMWFkalhlNUJEWXNVRmwzN21JaFR3YTJuSWJXODlUZm9FSEhiSGhpeVQ5cU5ESkNhYUdLR0tSdUFkbllmdUJJbWZhVWQzMGJ2WGpkd2Y5OTc1akgwRVpHYVBLdUhXb2tXUktHQjVvelhaZFNpSVNvZkhqRXlnamNN0gGrAUFVX3lxTFBQbEw5X3l4OWdGQzRXckNDaEw1QjEyaTljbTZhY2F5UHl4LWZBYl9qcXd0Ym9KVUEyZjdoYTJUZ1Y0eFNhSUd4dDJ2bUdybDNhT3dZN2FVR0p1X2JzTmJ2WExSREpiZjB5aTRrV1drZTNraVdlVmpkVENrWkFPaTFiWGdRRFllcWdhaUNJY1VIOXZzb3p4Y2JGOEYwRHhaQnFNXy1nRDhCSG1NUQ?oc=5) — Google News — Northern Virginia
 - [Rep. Don Beyer (D-VA08) Says He Will Be "demanding answers and more information from DHS"on Reports of Possibly "two different ICE-involved vehicular collisions in Northern Virginia today" - Blue Virginia](https://news.google.com/rss/articles/CBMiugJBVV95cUxORnJwc1VURmg2dWlJWHhOdmlNLWItU0d4dlNDcGx1UGJSQ29kWjU2OXNYNk1KbmtOZXItZ2UwQ01YY25VN2xEVXVXT0NENTJSM1owMmFCc0Z3ZHFINEM4YkVXRG9zZzlOenlZTE9yTkhibjhudHZYYnI3VUNsMTFPUmV0alhMcXNlb2RicEU2aG02NEY4WXEwMGRPbUFNMnRyOG1KU3VjTjlTM0I3R0NvakhFeXlBYXQ1ZVhhUzN5N2dqbzBDVW8zY1VkTmJLTkdRUXJ6Skw3WEJtT0REaG4zSUN4SndKZmt2bHdhc2lrc25XUDRsZ3UzX0VLSWZIenBYZGlNWXlEMzI1ZlVQUWtwaEsyeXFyaHI4azhqNndSNHBleUV5U1hrRnJqSi1FOWFzb0FtcTZRSWduUQ?oc=5) — Google News — Northern Virginia
 - [More than 40 women sue Northern Virginia OB-GYN over alleged counterfeit birth control devices - DC News Now](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdmdjOXNIYTYxMWV0Wkh3MHhBWGJtY1pISGNDbFRmMWtEOWdVem5YbGlHSHdBajk5aDFIamNMS0RPZVF0WWVycUpHSVA1cmw5QlJXSDdzeXFMZlpCbFlPZFFuLVAxUGxVRWxrYU1QQU9hSnR0VDZJUmM0M1dzd01BbVhvd1M0ZEtYZkN6Si1Jcld1cXRVQXB2Z3NlYkFLQnVUMDR5QjFqNWJjbEMzMGMtcnFvc1FPelRra3dsLWFRcVZHRFNfR0hDdVVSNzFQaTlGYUlXWUVLcDBtNjhTMGxr0gHkAUFVX3lxTFBkT2pwOGM3bjhxZW9FRExsczZBQ1M4TTNXbEdiSkxrallsdVVEQ1FZTi0zWm1BWVNqNlREaDBiSnA3MUZfZ0liWmxReHZGMFlyaUVJS3hJdnlwZGtSWWdwcnQ4c254a3lkNkhVVk9XYy15V3BpdVBiMnpZVnlsakZ3b2dyclpnU2dwb3VvZVZ4dXZ4cDBWX1ZqSzdCaURLcHA4NnVuQi1hOV9nRUY4SkZYQ2pPMC1ROExDYi1JSmVrS2haYndHaHI0WnVfTjFLMy1JM0E3UHppbUtNdnRzdjFwdjVfcA?oc=5) — Google News — Northern Virginia
-- [No. 25 West Virginia Drops Dual to No. 18 Northern Iowa - West Virginia University Athletics](https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXAtcndZM3hiUndKTjhsaVRZdFBnU2V0TlRZMnhScTkzUU1kNFFma3FaMzlMYjd0amFTUk5YY3E0MzFQMFgwWHJhUG5qcGdURTNhTlBieF9ScHFyd1pxV0NBMlVQNkh1V1ByR2FsVDl3YU1WSDNSS2NrMEtxLVVpRUdZRXpwWmlQZG5YdmJrZlRZNkhaMnRIU3ktalRMWmZhOVQw?oc=5) — Google News — Northern Virginia
-- [Northern Virginia woman arrested for injuring child in Arlington stabbing - FOX 5 DC](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXh6a2c3Y3hiOXFseUhRNGtpaDlGUXZjcUFYdEdKNmhjbjBXbENsU0Joem14UHE5N29vZFJweE9Kc3VVMWZlSzk1SC1BTjhJZzNFM2xUS1VnbHhKZ1pNTjF3dXJoVkZXSm50UmExT0RpbGdIRmJjV1dwVFVCbDI0QnpoTzdjQUtKa2lYZFVyRkFodnBVT3dEb29R0gGfAUFVX3lxTE4tTEN5Um5zQjhVQmU2aFExZEtRZ1pCLWpGUGNaa3ZncWZzOVNaR2dNTHdXRW1KOW1oclNBZmVPZ0xHT3BEYlJFOHp5ZjFNOUlxRTExYktENmxmSGdVVW42N01GaHRGVjVIM1BHcHBJeHRuSUpXMGtQYXBNQWt5Yk5oZXQ2eDFtcVlDXzV2WVc2M0VoNzNDdTJ6MEFPQkVMSQ?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) — 1105 points, 299 comments
@@ -34,9 +34,9 @@ Global coverage includes Cigarette-smuggling balloons strike parked Ryanair jet 
 - **2012** — Park Geun-hye is elected the first female president of South Korea.
 
 ## 🎲 Wikipedia — Random Article
-**Club 69**  
-Club 69 is an American/Austrian house music group.
-https://en.wikipedia.org/wiki/Club_69
+**Mushroom Group**  
+Mushroom Group is the largest independent music and entertainment company in Australia. It comprises more than two dozen companies.
+https://en.wikipedia.org/wiki/Mushroom_Group
 
 ## 🌌 NASA APOD
 [Pinhole Panorama Solargraph](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Club_69
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 2</sub>
+<sub>Runs so far today: 3</sub>
