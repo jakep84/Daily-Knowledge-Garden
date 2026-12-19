@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "last_updated_utc": "2026-12-19T19:02:29Z",
+  "last_updated_utc": "2026-12-19T23:48:04Z",
   "hn": {
     "items": [
       {
@@ -371,6 +371,123 @@
         "num_comments": 16,
         "created_at": "2026-12-19T16:58:16Z",
         "objectID": "50967147"
+      },
+      {
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "url": null,
+        "points": 321,
+        "author": "neya",
+        "num_comments": 55,
+        "created_at": "2026-12-19T19:18:21Z",
+        "objectID": "50968901"
+      },
+      {
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "points": 225,
+        "author": "taubek",
+        "num_comments": 212,
+        "created_at": "2026-12-19T15:15:45Z",
+        "objectID": "50965782"
+      },
+      {
+        "title": "Don't Pay Claude API Rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "points": 177,
+        "author": "lukasschwab",
+        "num_comments": 61,
+        "created_at": "2026-12-19T22:47:07Z",
+        "objectID": "50971112"
+      },
+      {
+        "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+        "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+        "points": 168,
+        "author": "ivewonyoung",
+        "num_comments": 89,
+        "created_at": "2026-12-19T18:23:30Z",
+        "objectID": "50968279"
+      },
+      {
+        "title": "What code looks like when you're blind",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "points": 145,
+        "author": "mwcampbell",
+        "num_comments": 20,
+        "created_at": "2026-12-19T14:10:05Z",
+        "objectID": "50965110"
+      },
+      {
+        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+        "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "points": 133,
+        "author": "thunderbong",
+        "num_comments": 63,
+        "created_at": "2026-12-19T03:48:35Z",
+        "objectID": "50961166"
+      },
+      {
+        "title": "Brilliant computer chip Diné weaving",
+        "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "points": 118,
+        "author": "todsacerdoti",
+        "num_comments": 15,
+        "created_at": "2026-12-19T17:58:06Z",
+        "objectID": "50967977"
+      },
+      {
+        "title": "City Wikis could make the internet kinda fun again",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "points": 114,
+        "author": "cookmeplox",
+        "num_comments": 35,
+        "created_at": "2026-12-18T18:47:10Z",
+        "objectID": "50955613"
+      },
+      {
+        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+        "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+        "points": 111,
+        "author": "pilingual",
+        "num_comments": 26,
+        "created_at": "2026-12-19T19:26:41Z",
+        "objectID": "50969015"
+      },
+      {
+        "title": "Notes from atop the A.I. summit",
+        "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+        "points": 89,
+        "author": "jashkenas",
+        "num_comments": 36,
+        "created_at": "2026-12-18T13:52:39Z",
+        "objectID": "50951469"
+      },
+      {
+        "title": "FLAME: Modified LAME MP3 encoder",
+        "url": "https://github.com/marcoarment/flame",
+        "points": 85,
+        "author": "josephduffy",
+        "num_comments": 26,
+        "created_at": "2026-12-18T01:47:45Z",
+        "objectID": "50945868"
+      },
+      {
+        "title": "ADHD Simulator",
+        "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+        "points": 83,
+        "author": "chakintosh",
+        "num_comments": 42,
+        "created_at": "2026-12-16T11:46:09Z",
+        "objectID": "50918178"
+      },
+      {
+        "title": "The law of leaky abstractions (2002)",
+        "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+        "points": 76,
+        "author": "jxmorris12",
+        "num_comments": 21,
+        "created_at": "2026-12-15T18:30:12Z",
+        "objectID": "50908720"
       }
     ]
   },
@@ -472,11 +589,11 @@
       }
     ],
     "random": {
-      "title": "Mushroom Group",
-      "extract": "Mushroom Group is the largest independent music and entertainment company in Australia. It comprises more than two dozen companies. It has offices in Melbourne, Sydney, and Auckland with over 200 employees.\n\n",
-      "content_urls": "https://en.wikipedia.org/wiki/Mushroom_Group"
+      "title": "Crying Your Knife Away",
+      "extract": "Crying Your Knife Away is an unofficial live album by Guided by Voices, released in 1994.",
+      "content_urls": "https://en.wikipedia.org/wiki/Crying_Your_Knife_Away"
     },
-    "fetched_at": "2026-12-19T19:02:19.446008+00:00",
+    "fetched_at": "2026-12-19T23:47:57.261349+00:00",
     "status": [
       {
         "source": "Wikipedia — On This Day",
@@ -491,7 +608,7 @@
     ]
   },
   "apod": {
-    "fetched_at": "2026-12-19T19:02:21.623098+00:00",
+    "fetched_at": "2026-12-19T23:47:58.286977+00:00",
     "entry": {
       "title": "Pinhole Panorama Solargraph",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
@@ -2689,6 +2806,48 @@
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZDFxWTJMZ0N0eTZIRzhxeGRhQlZKVEFJMXNrN2c4bTNubTQ2c0J6YmZuSF91YkdqX0RPT0lNNGxOOG94OW1jUWpPeG9XUWU2VmhHZXowWWoxQUl2bHByaFJWWTRyOHd5MGp5OUxMdThSV29fTHdIY2lFR3RfbGo1cjRRSnItWkQzLW1CR3J3ZTAyS0NEa09aWnZ5dkg1SlA2MWNHWjVQUldZdlFURjBSbQ?oc=5",
         "published": "Thu, 26 Nov 2026 08:00:00 GMT",
         "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Fairfax County leaders express concern about reported ICE surge in N. Va. - FFXnow",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDZPTzVpV3VVWHgtNFBveEZOWHNMeHZMc2V3aFRfZ2plemp6dUlhdXRYUXo2SEJaR2s2clNyZ3htTkhieUQ3NEd2M2JfT242Tkc0b212Y2RqTGtaQWdIWEFqbnJ1MVktVXlsckhvR3NMal9KM2E2aU9JRXJiN2lObDc4STBObFN4ejFKSzRnaWhoYU0tU0thcVhBWXV3LTBfOWFEdEI2QnpLZw?oc=5",
+        "published": "Thu, 17 Dec 2026 20:45:52 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "McLean Teen Arrested for Fatally Stabbing Father Can Attend Funeral - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUh3ZGZmU1NJbGNxY1YxaEJRLXdwNzRuUm9ZYnpERnM2OGMtdXhiRFFERGphSlB5VTI0aWlWMWFXclg5RFdHblhJb256NWVNRWRkSDJxaDFVZDlDNWJPRVppbl9QeTlPTjZJb2NwalI0ZHE1ZDEtNzMzQXZmdHBlSmZVclRZa1Fqa3hjSnJwaC1zQ0Voa195ckNxWHM1TTQ3TWhnd2trYm0?oc=5",
+        "published": "Fri, 18 Dec 2026 16:11:33 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "VRE proposes higher fares, fewer commuter trains in Northern Virginia - WTOP News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRldWY1pudmZlc2RLbFQxSGhvaG14c2wwQ0pDaEpZWW11Vm1qWHRyclNfQjctZXU0MnNlbDdIMEhaWEM4R2ZKYnJ0UHZIbF9tNTh6d05ISlpXMk1FanlCZm41SnNTN09TcFRYSm9XdE5qQXlGaGFoMWNtZVlWSU1fRElTTDBRaC1uUlUxT21pQ0tfMEROa0hfWVBqSnAtQnd0SnY0QkVR?oc=5",
+        "published": "Sat, 19 Dec 2026 20:58:29 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Northern Virginia families concerned over spike in ICE activity and detention days before Christmas - WUSA9",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRXFGM0FhNjkxOGQtNFFpREpETkgycG5BWUlsREFQaGp3eUZZSGZXdkJ6X3l1dzhrS1hQTTB1QWlWOS10MV85QW9VZDAwam1Fa1ZURzFwOXE4U29QNVJ5aDdYaS1qVXN5RDFxM01kN3hid3c1WmJ6ZHg2cjFnMmhlTUpIUVRRUU9rY2ROT0NJQ1lrVnFNUnMxUXNFRGZiQ2YzTnNMNkR2RzBCNVZBQlNYV0ozWnR3VFotWko2a0ZrRkxDRUlseHdIaXlCWEVjajJQZGVEaFIwUW03V2dYQ2tsYVg3SUhEVm4xY19yZjBmRFlkWFV0ZE5ybG1yUjBMRFRGNEE?oc=5",
+        "published": "Sat, 19 Dec 2026 23:15:00 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Rolling Road daytime flagging operation and intermittent stoppages continue in West Springfield Oct. 2 & 5-8 - Virginia Department of Transportation (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRFZBTUdWcTNsbTBMWnZTZEFnczJlMTBpZS05aFpKLVN5WThnOERuQ0JqWGYyMjRyTzJhWVBHSXBJYUlfVWtzYVFCVUltVHhmN1lNQWtzaW12eTdDRVRxZWl1UjE4Q1lRU2JqUkpKNVA1QllIcjN2S2dON0s2T1ZXRlZlSjFNSl85NVhOYUc3WGFfRzdCRklFUFRhWVFUSk5NaEE0eUhobHp0X3dfdHpkS1VzdDF6cFA1NHI1NHNHRG1uTF85eUlfNzBZbWJNejNGYkt3LWNnRGN6YVJjSVR1LTlWRHRnYTZmYmxpV1R3aHZOSDlEU3EzbDVCNmNfcGwxVVpid3B3UFA0TXhH?oc=5",
+        "published": "Fri, 02 Oct 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "Winter weather alerts in effect for Sunday - WTVR.com",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oaEFXQ0pLQWhhSTl4VWRYQjQ3SUlsbF9pbkstVEdxLW1hcTRZYXNQQnA2Wm9SWkZGMnl1ZTBmektMdndFRmZzaDZpTFpEMWk1b21hYjJKM19mNFBmQVJrSTdPXzY1YWluUkcyMXdsamxzMWhBUy1MMVlSY1hBQkk?oc=5",
+        "published": "Sat, 21 Feb 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Storm Team4 Forecast: Severe storms bring tornado watch, warnings to DC area - NBC4 Washington",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMGNfdHVTY0Z5WGhkZ0U2djZZZnBieGFmMXBkYXFkT3lXS0xOemtDWVg3NHU5WHRqaHc1YmZrek80YUlzSG1GRmdISjhWanlzRFFhWElFTDY1ZHFlZ3JVczdQLWhfLTBncndWYnBzX3FHamwxV25kRWxfa2llS0NVT1Rva3VjMW9WWHpQSzF5TmhLNVZxa0J2NDB2cDRJTVlzc3pmeFpjTmFfOFRnZDZoa2JrLXJNZFlINUZjcWg1OFVOYmgxQnNmcmdIRnUwRy0tbVhGdThCYXBaZ0JYQ3fSAeYBQVVfeXFMT3g5enVBVVJwamZ6VEhwWWVwbjhCOVBpLXFOdGxkdlJnLV9zdVY1Zy1iSHdXMExuTEFzcmhza2lqRTJjZlNaOXJXd3AyVmE4MEpMc1hZN2RGMGwySUVQOXk5LUc4azBMQTZtcGoxNmVmOGZhaUJkeEdCc0QyOEhZeGRBemg5b0ZSYzVkY2hkT2xLb09LYTFYR3dqcGU5RnlHSFhhc0s5THpjS0NOX2xaWHhwNjZMbWktTWo2anZSS3IxSUs0cHFnRWhZVTdXZ1RIaVlwT2FBQ3NoTVBZdVpEWXZiUXZFV1E?oc=5",
+        "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
       }
     ]
   },
@@ -2698,147 +2857,147 @@
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:23.881207+00:00"
+      "checked_at_utc": "2026-12-19T23:47:59.236939+00:00"
     },
     {
       "source": "Reuters — World (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fworld+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:24.339716+00:00"
+      "checked_at_utc": "2026-12-19T23:47:59.307200+00:00"
     },
     {
       "source": "Reuters — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fbusiness+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:24.687753+00:00"
+      "checked_at_utc": "2026-12-19T23:47:59.637690+00:00"
     },
     {
       "source": "BBC — World",
       "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:25.020590+00:00"
+      "checked_at_utc": "2026-12-19T23:47:59.960013+00:00"
     },
     {
       "source": "BBC — Tech",
       "url": "http://feeds.bbci.co.uk/news/technology/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:25.181235+00:00"
+      "checked_at_utc": "2026-12-19T23:48:00.164450+00:00"
     },
     {
       "source": "BBC — Business",
       "url": "http://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:25.346365+00:00"
+      "checked_at_utc": "2026-12-19T23:48:00.541889+00:00"
     },
     {
       "source": "BBC — Science",
       "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:25.596240+00:00"
+      "checked_at_utc": "2026-12-19T23:48:00.701993+00:00"
     },
     {
       "source": "AP — Headlines (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:25.791466+00:00"
+      "checked_at_utc": "2026-12-19T23:48:01.162840+00:00"
     },
     {
       "source": "AP — Politics (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+politics+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:26.276118+00:00"
+      "checked_at_utc": "2026-12-19T23:48:01.613403+00:00"
     },
     {
       "source": "AP — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+business+economy+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:26.765174+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.075104+00:00"
     },
     {
       "source": "NPR — Top Stories",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-12-19T19:02:27.180293+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.475933+00:00"
     },
     {
       "source": "NPR — Politics",
       "url": "https://feeds.npr.org/1019/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-12-19T19:02:27.264306+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.553055+00:00"
     },
     {
       "source": "NPR — Business",
       "url": "https://feeds.npr.org/1007/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-12-19T19:02:27.343619+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.620302+00:00"
     },
     {
       "source": "NPR — Science",
       "url": "https://feeds.npr.org/1008/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-12-19T19:02:27.403310+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.684723+00:00"
     },
     {
       "source": "NPR — Technology",
       "url": "https://feeds.npr.org/1013/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2026-12-19T19:02:27.456275+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.726377+00:00"
     },
     {
       "source": "ScienceNews",
       "url": "https://www.sciencenews.org/feed",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:27.566526+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.778110+00:00"
     },
     {
       "source": "ScienceDaily — Top",
       "url": "https://www.sciencedaily.com/rss/top/science.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:27.688918+00:00"
+      "checked_at_utc": "2026-12-19T23:48:02.858336+00:00"
     },
     {
       "source": "Nature — Technology",
       "url": "https://www.nature.com/subjects/technology.rss",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:27.985106+00:00"
+      "checked_at_utc": "2026-12-19T23:48:03.039718+00:00"
     },
     {
       "source": "Google News — Northern Virginia",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:28.293180+00:00"
+      "checked_at_utc": "2026-12-19T23:48:03.360975+00:00"
     },
     {
       "source": "Google News — Northern Virginia traffic",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+traffic+OR+transit&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:28.725129+00:00"
+      "checked_at_utc": "2026-12-19T23:48:03.912909+00:00"
     },
     {
       "source": "Google News — Northern Virginia weather",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+weather+warning+OR+advisory&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2026-12-19T19:02:29.250181+00:00"
+      "checked_at_utc": "2026-12-19T23:48:04.443947+00:00"
     },
     {
       "source": "Wikipedia — On This Day",
@@ -2859,6 +3018,7 @@
   "runs": [
     "2026-12-19T00:12:53Z",
     "2026-12-19T14:55:44Z",
-    "2026-12-19T19:02:29Z"
+    "2026-12-19T19:02:29Z",
+    "2026-12-19T23:48:04Z"
   ]
 }
