@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-21
 
 ## 🧭 Daily Summary
-Global coverage includes Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them; US Senate passes export-control legislation amid Nvidia concerns - Reuters; Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says. Local coverage includes Profs & Pints Northern Virginia: Psychedelics and Creativity - ARLnow; Virginia officials comment on reports of 2 crashes involving ICE agents in Annandale, Arlington - WUSA9.
+Global coverage includes Winter storm threatens holiday travel in US; UK man in Pelicot-type rape case sentenced to at least 24 years in jail - Reuters; Thousands without power in northwest US as winter storm threatens Christmas travel. Local coverage includes Northern Virginia couple opens custom T-shirt shop in Chantilly - FFXnow; Pregnant woman, child die in Beltway crash in Virginia - NBC4 Washington.
 
 ## 🌍 Global News (cross-source)
-- [Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them](https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai) — NPR — Top Stories
-- [US Senate passes export-control legislation amid Nvidia concerns - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5) — Reuters — Headlines (Google News)
-- [Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss) — BBC — World
-- [SpaceX postpones Starship test flight over launchpad glitch - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5) — Reuters — Headlines (Google News)
-- [Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say - AP News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2dkaXBhMGhuQnVGMUctd1A2ZGQwdEFESjBFNGloY044UXkybVNIZm1QVl84bk9seTBRTV9kaEExQVNNWmZrNEdFdGROcVFwZDh3cjVhVWV5STJHWjZrQXYxeF9vZkxKSXlLZnB4Z19FTFVuaWI4Qm0wSFBKMkk5QnNDd0FvOTA5a0VVdzBTbHA1ZXRn?oc=5) — AP — Headlines (Google News)
+- [Winter storm threatens holiday travel in US](https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss) — BBC — Science
+- [UK man in Pelicot-type rape case sentenced to at least 24 years in jail - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5) — Reuters — Headlines (Google News)
+- [Thousands without power in northwest US as winter storm threatens Christmas travel](https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Lebanese judge issues long-awaited indictment over 2020 port blast - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0lkVmJpcjJpckRhZERVa2Z1QnZjVVFVVWJUSHlXcEZPZ2F4VXFWcnhWeUFyRmZtcGhKUmpxVWpETnU0eklhOXdWdjhabm16QlZ1aTVkM3lTNi0tWXpaek01bTJfWEZUYkprNWhtM0ZSVkc2YTJGQTFPUFlmeFlIMjhPMnpldUFxZVIyU1FWQUNaM082bmlRV2d0dFJCM3AwT0hiWmFJV0I4TDViRF9ZNklfSTRPalM3NkJIQ3p1TFN4VEJoU3d4VUtyMVlYQQ?oc=5) — Reuters — World (Google News)
+- [Following health tips can take up to 22 hours daily. Who has that?](https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily) — ScienceNews
 
 ## 🏙️ Local News
-- [Profs & Pints Northern Virginia: Psychedelics and Creativity - ARLnow](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVIzQ3BWX0Z6NkY3aktmaXFVYWgweWh0dkRuVXp5OXNQUF9uQldwLTN6OVlZYXdfMWdKMld6YU5FSFFzZnBMVTVkWEd0Y3NZQ0xfYnkwRVU1emk3UEk2eXozTXFXV083RC1JQmtzWUtMTG1Mc3BJbVZyd0lEbTVkd1ZXYmg3bnJneDBVdTA5VTA1U2Z1Q1FYSlROTQ?oc=5) — Google News — Northern Virginia
-- [Virginia officials comment on reports of 2 crashes involving ICE agents in Annandale, Arlington - WUSA9](https://news.google.com/rss/articles/CBMilAJBVV95cUxOVnVCeVNmRmVFR1owYWZLdFh0WVZTSzgwQm10RlJxMTdkdFk5M3FVbU5PRVRUZklacjBTaWxpSUk2YWxYX3ZaTXY4Yi1GU3BTekZ4SHZYdjlvVTdxUWRReW1PaUhWbVFPRTFQZnF0bmlrNG1vSTdadFFaY2xtOEFHc195RjM2TXE4QzRkbVpGVVBYb3JhRkJkRHRzbGN3X1dzcllqZkdmOHJWTWF5dzZ5TjhFeWFUb2tCV0E0RDFHMm52cERkeVdYc1FPMU5KVWJMMS1UaTV2Q3Fyc2dUMi1XeEhWanNyYk8wd3R6d2dxRkJoa1BOYXdaTHpwREVWOHNlbUlCMzc5a2VCSlY4amdpUzczRU8?oc=5) — Google News — Northern Virginia
-- [VRE proposes higher fares, fewer commuter trains in Northern Virginia - WTOP News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRldWY1pudmZlc2RLbFQxSGhvaG14c2wwQ0pDaEpZWW11Vm1qWHRyclNfQjctZXU0MnNlbDdIMEhaWEM4R2ZKYnJ0UHZIbF9tNTh6d05ISlpXMk1FanlCZm41SnNTN09TcFRYSm9XdE5qQXlGaGFoMWNtZVlWSU1fRElTTDBRaC1uUlUxT21pQ0tfMEROa0hfWVBqSnAtQnd0SnY0QkVR?oc=5) — Google News — Northern Virginia
-- [Over 50 million Americans bracing for severe winter storm conditions over the weekend - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHVEbEtEMXR3VEdEekp3NlZhX2lEeW03S1U3WkJMQndySERrYzc2Uk15OVd0RUItQkpNMkhmMk8wVG9tU3JXOS1ub1p5TTZfNzRBMWVmdHJXbFFsa3FxTUloZ2VNY2EzRFk1WTBJSW1BSlo4dDl0WXg1aEZZTFZ2eUtYWjlsYmFXdVNpS3dBWnM1NmczeDFNUmdPRlc4dXN5S3fSAacBQVVfeXFMTTlDUVZvRWM5NURaT1dOeXU1QmVLS3RlZFFmVnVESFBjN29WTlVsLVpjRFktcGpPMk9rMEZDQjJFYzRQMFJJRF8yWDVXd09pWjJVRjhTaHJpZUdvR1RHanZHQTVBVUFjUGlUd29ycFYydU1ROUhDbnduVmNsemVvSWZnXzVHVm5iNDRmVVQ1SnZDV3ZQa1kwMFpxSzZWc1ZjcjczdUowY3M?oc=5) — Google News — Northern Virginia weather
-- [More than 40 women sue Northern Virginia OB-GYN over alleged counterfeit birth control devices - DC News Now](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdmdjOXNIYTYxMWV0Wkh3MHhBWGJtY1pISGNDbFRmMWtEOWdVem5YbGlHSHdBajk5aDFIamNMS0RPZVF0WWVycUpHSVA1cmw5QlJXSDdzeXFMZlpCbFlPZFFuLVAxUGxVRWxrYU1QQU9hSnR0VDZJUmM0M1dzd01BbVhvd1M0ZEtYZkN6Si1Jcld1cXRVQXB2Z3NlYkFLQnVUMDR5QjFqNWJjbEMzMGMtcnFvc1FPelRra3dsLWFRcVZHRFNfR0hDdVVSNzFQaTlGYUlXWUVLcDBtNjhTMGxr0gHkAUFVX3lxTFBkT2pwOGM3bjhxZW9FRExsczZBQ1M4TTNXbEdiSkxrallsdVVEQ1FZTi0zWm1BWVNqNlREaDBiSnA3MUZfZ0liWmxReHZGMFlyaUVJS3hJdnlwZGtSWWdwcnQ4c254a3lkNkhVVk9XYy15V3BpdVBiMnpZVnlsakZ3b2dyclpnU2dwb3VvZVZ4dXZ4cDBWX1ZqSzdCaURLcHA4NnVuQi1hOV9nRUY4SkZYQ2pPMC1ROExDYi1JSmVrS2haYndHaHI0WnVfTjFLMy1JM0E3UHppbUtNdnRzdjFwdjVfcA?oc=5) — Google News — Northern Virginia
+- [Northern Virginia couple opens custom T-shirt shop in Chantilly - FFXnow](https://news.google.com/rss/articles/CBMinwFBVV95cUxNa0NOVmVjSy1FODN0LUJkREQxT0JyUG1uQ3EyNTBPYWNWaHh3UUNrQ1gxWVhuLXdaZm96WHlITExjVHhaWTdVd1RuTGhaWUJuNnc5M2ZBbDR5OHc5aFZmRF9fNjBEU2FIb3pzV2liX0d5RkEzejFXUHJOQlZpUjFWMzN1ME9XWFNpLW0yVTcxMXY2YmJWNFloZ3ZkT1p1OEU?oc=5) — Google News — Northern Virginia
+- [Pregnant woman, child die in Beltway crash in Virginia - NBC4 Washington](https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3FBcXVrUFN0RE9ubTRmREsxcFJTQTBDRGNpajFPX0JaY3JnNWtEd0RkRTBrRVBJV0MwUURDQlN3VVJZOHVnVDBHZ0VfMXlvUkZFbFVubHdxMGZ6RHV5YmkxYXptNEpoYUZNVjUzc2o5ZTJncjJWd3B6b2ZTVUh0NmdIZmIzVTFHVk5ZRlVNdjFVMTdncjYxY0NSRU5pdTNHcVBQSTJR0gGuAUFVX3lxTE9mTS0zdWhydGJLOXpQdHRpb0RjbGZzSV85RE1oOFZ3NFR2ZmZBZzZqX2ZVUXVPSUdUU3dHR1U4eHlfT2NnMk1lS2RJdDRJYXZIYWlhX0RUZFRtNWFJbXFQUzl0bGNMc0c2NUhGaFBiRVloMTIzVm84bkJKUlJwLUNQWnZWeTFFUVNpbzFlejdHQ3gyZFhJMlpWaml3NkRqNFlvYjNqbmVwNlMwSm1oQQ?oc=5) — Google News — Northern Virginia
+- [The 13 Best European Restaurants in Northern Virginia - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQlNYZGNNME9xaHY1X0JHTWgwTjRkdGlwYU5FMGZaN01wMWcxaERPQjhtZXR0NUNoTTNwSEkxRXhETWFKOHk1SGNmWUw2VFJqN2ZFMXJrZGVrSnFRb3lRU3ZxZlV5SUNZcnZnQmtrV2dUY1YyMnVMOXdscVF1X1RhdGFTVEw2TWxaZ1V6QTVGNm5fVE9fU2xxZ0JnODNLWUcwU0lxWDlvX1dVVzloR213LW1ULUxOWW51UWhSQw?oc=5) — Google News — Northern Virginia
+- [Northern Virginia residents sound the alarm on increased ICE activity in their neighborhoods - Yahoo](https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1oxcTEzWHZmblhYenRtQjJqUHNzMUI3ejJNaENQMTBtY0lyMW9NUUxRNTI3cURoWUhBNTAtYWp1Y0gwNS1ncDNMRVFJWWVhc2ZUbm9hbkZWVDZDTG1vdG8tcDlYeU0tYVU3bVdYR2JEM0oyYnllRVBKcjBnUG1wekVJSUZmMUFyUUhtMTljd1ZTUQ?oc=5) — Google News — Northern Virginia
+- [Immigration officials involved in car crash in Northern Virginia as ICE agents swarm the region - World Socialist Web Site](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wbzVOUTRBbmFLMnF2Q0pqdXdGV2lwN0pDcjFlckFLWEZiZ0pOVnRKYlp5Yk1Rd2V3d0hjQkJNSUczNWhfelVXRXpnYXhOMVBnaEVNcHNUaEJHVDdoSzJTVkp3cHhSNXJU?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) — 1819 points, 541 comments
@@ -34,12 +34,12 @@ Global coverage includes Many Americans balk at AI in a new poll; Timothée Chal
 - **2004** — Iraq War: A suicide bomber kills 22 at the forward operating base next to the main U.S. military airfield at Mosul, Iraq, the single deadliest suicide attack on American soldiers in Iraq.
 
 ## 🎲 Wikipedia — Random Article
-**2023–24 ISU Speed Skating World Cup – World Cup 6**  
-The sixth competition weekend of the 2023–24 ISU Speed Skating World Cup was held at the Centre de Glaces in Quebec City, Canada, from Friday, 2 February, until Sunday, 4 February 2024.
-https://en.wikipedia.org/wiki/2023%E2%80%9324_ISU_Speed_Skating_World_Cup_%E2%80%93_World_Cup_6
+**Lampetis fastuosa**  
+Lampetis fastuosa is a jewel beetle of the family Buprestidae.
+https://en.wikipedia.org/wiki/Lampetis_fastuosa
 
 ## 🌌 NASA APOD
-[Solstice: A Year of California Sunsets](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/)
+[NGC 1365: The Great Barred Spiral Galaxy](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -49,7 +49,7 @@ https://en.wikipedia.org/wiki/2023%E2%80%9324_ISU_Speed_Skating_World_Cup_%E2%80
 - **BBC — Tech**: ok (15 articles)
 - **BBC — Business**: ok (15 articles)
 - **BBC — Science**: ok (15 articles)
-- **AP — Headlines (Google News)**: ok (15 articles)
+- **AP — Headlines (Google News)**: error (0 articles) — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US:en
 - **AP — Politics (Google News)**: ok (15 articles)
 - **AP — Business (Google News)**: ok (15 articles)
 - **NPR — Top Stories**: ok (10 articles)
@@ -62,9 +62,9 @@ https://en.wikipedia.org/wiki/2023%E2%80%9324_ISU_Speed_Skating_World_Cup_%E2%80
 - **Nature — Technology**: ok (15 articles)
 - **Google News — Northern Virginia**: ok (15 articles)
 - **Google News — Northern Virginia traffic**: ok (15 articles)
-- **Google News — Northern Virginia weather**: ok (15 articles)
+- **Google News — Northern Virginia weather**: error (0 articles) — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Northern+Virginia+weather+warning+OR+advisory&hl=en-US&gl=US&ceid=US:en
 - **Wikipedia — On This Day**: ok (10 articles)
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
