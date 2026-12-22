@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-22
 
 ## 🧭 Daily Summary
-Global coverage includes US passes bill to ban prediction market bets on death and war; US Congress passes AI chip export restrictions in wake of Nvidia scandal; Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters. Local coverage includes Advocates protest ICE presence in Northern Virginia, call on Sen. Warner to reduce funding - WUSA9; Charges dropped against Northern Virginia parents over alleged underage house party - FOX 5 DC.
+Global coverage includes Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation; 'Artificial' screenwriter says he wants to combat public denial about AI; Six members of Maradona's medical team guilty of contributing to his death. Local coverage includes Savers thrift store opens new location in Prince William - InsideNoVa; 'ICE out of NOVA' protest to take place in Fairfax County - FOX 5 DC.
 
 ## 🌍 Global News (cross-source)
-- [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5) — Reuters — World (Google News)
-- [Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate - AP News](https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5) — AP — Politics (Google News)
-- [Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5) — Reuters — World (Google News)
+- [Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss) — BBC — World
+- ['Artificial' screenwriter says he wants to combat public denial about AI](https://www.npr.org/2026/12/22/nx-s1-6088768/artificial-simon-rich) — NPR — Science
+- [Six members of Maradona's medical team guilty of contributing to his death](https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss) — BBC — World
+- [OpenAI agents wrote poetry and organized a 'wedding'](https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding) — NPR — Top Stories
+- [This fish’s cells can be turned into tiny lasers](https://www.sciencenews.org/article/neon-tetra-fish-cells-lasers-light) — ScienceNews
 
 ## 🏙️ Local News
-- [Advocates protest ICE presence in Northern Virginia, call on Sen. Warner to reduce funding - WUSA9](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPeWlLTUdjQUtEY1NyN0tpUENTak1vMnNHZTI2ZTl5cVpjbFdncXVEZTlXeUZUX01BWmc3WjNsN0xMdGk0d0gybHduTDRqeXRGb2tSbTBpUDlPdVRCWlduWFdyc1hNc24xYlRDNGNpdlV2bXgwWWdIQXVUcVdDMGpPeXVpWjdiNU5vZUd5emdGbzQyVmxPbGVWcFVBbk90WFlTMlFQR056TGlaVDdBR0hmbTRYelNTMlFVR0V4dUgyUG5VTWNaV1FUYUk0V1VzQ2hNUVhxOENFdlNWZHNYYUM2NG1zU05nMVo4RVpNMDRZN2NHeGJGSE44MVFEdDcza2U2TWU3azV1aEFEdUZxU1BZWlkxNnctczQ0R2I1TWlfaWNkOTR5THk2ZTdyblR1Wkdaa01sTjhHNldBQTh1ZjUwcVF3?oc=5) — Google News — Northern Virginia
-- [Charges dropped against Northern Virginia parents over alleged underage house party - FOX 5 DC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uN1p1cmFXbVpJR0h5NFRjUkhPUU1MZG1tNDhueEhHRkR1Z0ZmY2xLQU9LRVdiQUkyWFBTSzViZXpiVTVWdFJfVU1yZVh0SlJ1X2lLN2N0b0pGOGNaZUHSAWNBVV95cUxNaE52Tk8ycFJHY3BvUUxsUS1nVDdYYmxfYU4xaGE1YzN2Um1VRm14bTlUN21JdUhOMW9pOGx1THFHazFjT1BqR0IxMWdCQ1YxSnpFQ0JUU21tMTV1Q19adF9pNjg?oc=5) — Google News — Northern Virginia
-- [People rally against ICE activity in Northern Virginia outside Sen. Mark Warner's office - Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWEJNa0tMdUctODMwekUzX3JTLWJ5U2MwMGlvb0F3UXZhRWNTY2xoXzhwS3dPNlhwX204cDVQXzc2d3hoNFdzdGI3Z2x2R2x2RWhRTDM4UEJObDF1MjVxaFFYNjB4UGIwRmNIcVRfem9PcjZ0cFA3Wk40aFdTSHFHbDNURXZGNlJrRkE?oc=5) — Google News — Northern Virginia
-- [Nancy Beeler Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaHZBY1l1YmlSZzhDWEdjc2I0bVQxX1RDSV9sbmc3Mld6S2tYeFF6Z1ZxdkdQREZ4Z0tUTDh3LWVVNER4UVF4Q21DemRPNUhiWjZhSE9tZWVuX2tfQjZ0Vm5IeVZUYkE4d2VfV3lRb3E5VXRQY2hXeEZKa3dQX1dBc3g1cnVocnoyTGlZ?oc=5) — Google News — Northern Virginia
-- [NoVA Daily: New Virginia Laws Going into Effect Jan. 1, Students Charged in Loudoun High School Fight - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTFFzSjBhQktucTNBVEpBUVZ3eW5mM3Q1ZW5XZnVBWDVSXzhKRVZrNWJMeC10M0dJMGVrRFpxUjZJRm5nVi1jOWNid2RSWk45SnlYYTFjZUFlb2pvWDF6OThTWFlHMmljR0JSM2lEa3U0c2l2Ul82d3dDbW5LM0RUZzNDcFA?oc=5) — Google News — Northern Virginia
+- [Savers thrift store opens new location in Prince William - InsideNoVa](https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTVJc3NER1o5Ml9FZUpNRFBlMDZsUE9kTUFWNEZGYzZhT2UzWFBfYjdrZ0dNeTVTSmpFOVZWbjJVUUdjV2lzT1J0TWk0NS1tRUFiWnVkZm9FNmlpRmZ4emFBZmx4NUpqZV9SNjJwWU03QXpiTDJ3dFNrWWlIc0VqbEtqc1M?oc=5) — Google News — Northern Virginia
+- ['ICE out of NOVA' protest to take place in Fairfax County - FOX 5 DC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE84SjFOM21oWkFvQ0hLclIySjhwMWR5NDFoWXNwMkItOVJEeHNDNFJjY2tWbmZpbmRNclFzV3hVY0kxQ2NUOXBRRHZIYWduWFFla1ZMa0wzUVZCNklyNnfSAWNBVV95cUxPZ1A5Wmd6aE82UUVzSVFWYUxGN201Z1J6QkFna3BCT3E4alhwb0x6eG1HLWZHRTEyYWlkMDhCUndDc0g3bkJHSHg5azhBVTRsakpMa203QkhuUFNxM3dNQnFYdnM?oc=5) — Google News — Northern Virginia
+- [Valor Fleet Services partners with Redman Fleet Services on Northern Virginia towing and recovery - Potomac Local News](https://news.google.com/rss/articles/CBMingFBVV95cUxQak9XdFVzclpZNC1LdjJFMkltMVNkNGhtLXp5dXFDTGZOTXYwZ1FlQ1pfaVRzUFhFU1IyXzZHOVlNN2R2NV9uVjN4RHRCbnROTURTdWFnZnBscXZ6dkEzUHo1S0stZEwweDF5RmcyM1lLaDBDZ29ZZThtRmp3eWdNRlBfNUthX1dvaHNUYWtIWW82NFE4QzUxdkFrYzRnQQ?oc=5) — Google News — Northern Virginia
+- [Commentary: Pact among Virginia, D.C. and Maryland would put teeth into traffic camera enforcement - Virginia Mercury](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPckpQSWpuYUtZYktWWjBPRHhGaDJrSnRFeUh2TXBBajFFZHJKbmg4b2gxRkR6RlJ2YVlfcEM5X25YZEpwUF8xT1pLUGpWclIxUzFpSWNFTHdrS0NlN2prNHdibjBCU0NsUDJ0Tndjb1gxUVFhTHhpUXEyYVJ4dDZFNkpaeVNXYzVEdnN3MzFLcXlpb05yQjVKbjFkTWVOb2cza0VBVkdvSUZfdVktdU5xSHRuTHlxSUJMVFN4T0hVWVEtdw?oc=5) — Google News — Northern Virginia traffic
+- [photographs of gray, windowless data center facades across northern virginia examine AI’s physical footprint - Designboom](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPT3NyWDhWSktKblphOHpYc3dXV0pxc3VZUGVhY0hmRFZnbWo1NmVnR0xVUkZib1k2eUZ0UjNGaFhnWGZoTkNNeEpHTVhNZDBJZTNoYXFlMnJTbG1qcmJJdlIwMk5yOTU0UHhiak9qbGRYS2dDNXJDaXpYTVBHX05aY29qbElIWlUzQ1BpQnlqMEw2RG5kS2VXek0yaWk4R0czc3B3Z3c1V0hENk91WndRNmU2bXlRdFJvNzJSMTVEVWVyYmQweGV4TDQ1MWlyZnoySzV5d1k5NjV1ZWYyZFFCNDVsY2xzZHVVYkNLeA?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — 1001 points, 1161 comments
@@ -34,15 +34,15 @@ Global coverage includes US passes bill to ban prediction market bets on death a
 - **2012** — Bashir Ahmad Bilour of Awami National Party and eight others are killed in a Pakistan Taliban bomber suicide attack in Dhaki Nalbandi area near Qissa Khwani Bazaar.
 
 ## 🎲 Wikipedia — Random Article
-**S. P. Lepcha**  
-Lepcha (15 May 1927 – 12 February 2018) was an  Indian academic and politician from West Bengal belonging to  Communist Party of India (Marxist). He was a member of the Rajya Sabha and Lok Sabha.
-https://en.wikipedia.org/wiki/S._P._Lepcha
+**Ana Duncan**  
+Major General Ana Duncan, , is a senior officer in the Australian Army who has served as Commander of Forces Command (Australia) since January 2025. She previously served as the inaugural Commander of Australian Cyber Command and as Commandant of the Royal Military College - Australia.
+https://en.wikipedia.org/wiki/Ana_Duncan
 
 ## 🌌 NASA APOD
-[NGC 1365: The Great Barred Spiral Galaxy](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/)
+[Stars Dance and Sing with Gaia](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/)
 
 ## Feed Health
-- **Reuters — Headlines (Google News)**: error (0 articles) — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-US&gl=US&ceid=US:en
+- **Reuters — Headlines (Google News)**: ok (15 articles)
 - **Reuters — World (Google News)**: ok (15 articles)
 - **Reuters — Business (Google News)**: ok (15 articles)
 - **BBC — World**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/S._P._Lepcha
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
