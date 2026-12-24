@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-24
 
 ## 🧭 Daily Summary
-Global coverage includes US-China trade truce extended by six months; US, China to extend trade truce for six months despite chip tensions - Reuters; Musk's SpaceX says it restricted Starlink in Ukraine over drone use. Local coverage includes Mary McDonald Obituary (2026) - Stephens City, VA - Northern Virginia Daily - Legacy | Obituary; Over 50 million Americans bracing for severe winter storm conditions over the weekend - ABC News - Breaking News, Latest News and Videos.
+Global coverage includes Pancreatic cancer research leapt forward in 2026; Meta ordered to halt sales of smart glasses in the Netherlands - Reuters; At least 19 people killed in suicide bombing at Pakistan funeral. Local coverage includes Northern Virginia could see an early -- and brief -- white Christmas - Fauquier Times; Year in Review: Here Are Northern Virginia’s Biggest Stories of 2026 - Northern Virginia Magazine.
 
 ## 🌍 Global News (cross-source)
-- [US-China trade truce extended by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss) — BBC — World
-- [US, China to extend trade truce for six months despite chip tensions - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5) — Reuters — Headlines (Google News)
-- [Musk's SpaceX says it restricted Starlink in Ukraine over drone use](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss) — BBC — World
-- [A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5) — AP — Politics (Google News)
-- [Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5) — Reuters — Headlines (Google News)
+- [Pancreatic cancer research leapt forward in 2026](https://www.sciencenews.org/article/pancreatic-cancer-research-vaccine-daraxonrasib) — ScienceNews
+- [Meta ordered to halt sales of smart glasses in the Netherlands - Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5) — Reuters — Headlines (Google News)
+- [At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns - AP News](https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5) — AP — Headlines (Google News)
+- [Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover](https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss) — BBC — Business
 
 ## 🏙️ Local News
-- [Mary McDonald Obituary (2026) - Stephens City, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHVnTTh5Y1Z5THg2dDg5RUp0bzVLa1BLMk9PSE5RckU0SVUteGVRQnEtY0pQSUM2Ul92U05Vdjd2a0ZSUVNhSlNHeGg2TEsyMklCbndXWHV1UU44UlJ1LTN3anJBR1hUV2NvY05LTWUweGVrNVg2X1Fpa1o2SlpXVl9WdlNCeURxQWFXMw?oc=5) — Google News — Northern Virginia
-- [Over 50 million Americans bracing for severe winter storm conditions over the weekend - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHVEbEtEMXR3VEdEekp3NlZhX2lEeW03S1U3WkJMQndySERrYzc2Uk15OVd0RUItQkpNMkhmMk8wVG9tU3JXOS1ub1p5TTZfNzRBMWVmdHJXbFFsa3FxTUloZ2VNY2EzRFk1WTBJSW1BSlo4dDl0WXg1aEZZTFZ2eUtYWjlsYmFXdVNpS3dBWnM1NmczeDFNUmdPRlc4dXN5S3fSAacBQVVfeXFMTTlDUVZvRWM5NURaT1dOeXU1QmVLS3RlZFFmVnVESFBjN29WTlVsLVpjRFktcGpPMk9rMEZDQjJFYzRQMFJJRF8yWDVXd09pWjJVRjhTaHJpZUdvR1RHanZHQTVBVUFjUGlUd29ycFYydU1ROUhDbnduVmNsemVvSWZnXzVHVm5iNDRmVVQ1SnZDV3ZQa1kwMFpxSzZWc1ZjcjczdUowY3M?oc=5) — Google News — Northern Virginia weather
-- [Loudoun County Residents File Class-Action Lawsuit Against Data Center Developer - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWZ6bHBtMDU4amVmanlBV3NLZzdVQTAwekRSOHk2RUd6VzQtMUk0VmFnQ3dady1fSWR6MUZfVnRIemhyU2hFT3dGeUFfalFwWmR5U1d0bG9JSHpCekRsZElmMXJoV284M29PaWZLdlVHOWtDMkJlcWloc0syQ1pSRW85TVJuN0J4X1prRGZUVmRqWkhzWkhHczg5RnQ4TWJ6OVU3Q3VFQmNxN241dHFHRGV6a3ROTzBsS2dFQksyS2MtckJxVXJ1Ng?oc=5) — Google News — Northern Virginia
-- [What’s the ‘sweet spot’ for retail marijuana stores in Northern Virginia? - WTOP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOajlBbEJTUkw3ei1VQ0txTFd5cllvRDNiTzg1QmVIUkRuMGVaamx0M2puT09OampuNUVQRk1QcGFrY1lCQl9mT3BLblFoUlZQNWNYQUFvckJ4TlJwQUE4YlBEcWg5RmZSM3hYeGxHbC1vclhsNUVNTGhEUWVZZVZlVjdkWEM3VFJYOGpYcm9PTmlWcURPUGtRRFVBWW5NZkdKaVdBcVVFRQ?oc=5) — Google News — Northern Virginia
-- [Brenda Click Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcDVpNFBzUllXSFVKRVFBS0RuRDhlcVFNT1pacXBtdmJhOW9WOEJZRG5ZRGhXUWJuMkh5N0FLb1FrSTZadTUwSE5iNm9LVV9BRzNMeDVfT05wdFE0LWliazk1REdfcm8taEktaEpkaFFMcTFIVmRIeW5tcWV6UGp3bTVRblJUbjJoQ2tF?oc=5) — Google News — Northern Virginia
+- [Northern Virginia could see an early -- and brief -- white Christmas - Fauquier Times](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2U5dHhiYWVUVTNRMVhMUnlKZENiWEtDb1ZPNGUyWUdEOWpVTHF6eXRxODBlQUxpSHJiS0Q0b3Z5MXlnWkpra083a2R4aE5Rb09oZExoNGxzOWxrZDFuQTBBT3lUYWZETENuRVVZQXRidFMteUh4ZURGZHQtZ0ZSZXF3Q0FSb3ZIZnBSNTJUNm5adnVXaElUZjJIb2JBemg3VGJnVE1KZ19oVk5iYWVQeUhwbFZIOS10NlRMVUpiVUY2dHl2Qk00eFB5V0tfcXY1TVNKZQ?oc=5) — Google News — Northern Virginia
+- [Year in Review: Here Are Northern Virginia’s Biggest Stories of 2026 - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3ZyLUlmU3VGYnlOZjJScmpja3dhOUQ2UlhMMkkzVXZ6R0RnaHlkSHYyMFFEQlVvTTFLMWdxenZvaFFvdHdxQ0p2eFI4NlF5a1ppYWJ6ckw5d1lmUlRHZ0Y5bnpkblFwOWlwUHJZaWtMbWUzNW5WR2RDQnBJNHJfclczTlgySTNscF85Ulh6T0daWHh6UzhLa1pDb1ZsOGtLTm4xYnJ2SVNCZXF1ZVB1TjBXd2J6UGRCR0E?oc=5) — Google News — Northern Virginia
+- [Occasional rain in Virginia through early Christmas morning - WTVR.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQnhzY0lONkU4Y1FuWnpQSjVRSFFHekluYVdTSzBNQVc1OUg3R0RqWHgtZTZjdWF1UzhPWHFxMFFfeVE1eEtmdkN6X0tZeDFoaEVfSmE5NVNFajBsRVh6NTlVdEVsR0thVUphZ3pMUjB2X19aOThzOXRISTBPOGtOQ1NjdXlQeFV2MDluRjNjTEs3ZW4zb0hKQ0JnOTVMYzZKQmtDQXdjbw?oc=5) — Google News — Northern Virginia
+- [Northern Virginia doctor shot outside Reston Hospital - FOX 5 DC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LMUtRUzdFRERDWENQcC1vOXBLRWRpbHhjdEZ4bl90eVlnWFBSV0xsUk40MWlwdU1rdDVMc0NOU0I3dXRZRFMzTXM2anZ0NnFUOFlfb09NRTEtRjlHZ0HSAWNBVV95cUxPbnNVUnhyc0Y3YzdDa0VQSERKUVphRE5rRU5WZlI0dXpIXzF6UHhpWGdUUWtESWZEVGQ2Vk1YUmc5TVF1YmZ6TUJwWWdMdDlwZDdTSi1Za2lMRXlYMGtFcUVReDg?oc=5) — Google News — Northern Virginia
+- [Physician shot at Reston Hospital Center parking lot - NBC4 Washington](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVk5OUG9RQUczdmlvYmpZREJoaWZhNHZwb0lHcVpwYVBscEp6NkMzbkl4NXJBSm8xWjlfVmlZNzF3cUtoTlZ1ZjI2NU1nbnBiazkzdkluSzBBYm9RNmg3Ukg2bl9Sdnh4MjRzS2h0NmJ5WXc1cERfQU9oalhjWHZxNlNyUDFndm1OcmdBcGhzcGUxc1phY3llZ1lma281Q1lCaUFIU2ZQdnVzQVJKT0NXd0dWR1lWNDhfZWdsUtIBxAFBVV95cUxQSEppY0thaG1KbzRHUXkzYjhaS05uZTVha1d3UUZRdm5ZMkV2bG8yNlYzM3N2YzZiV1MzT1VfSzdkYVhEaGQ4VFR5d0JLVnR1VExGZmRfMlVtYnAtWExNZ2k2RUxGOXlqVDQ1RFFuclRkVEVkWUZSempUeDd1cVZMS0JLd3pRSVo5cFJQSzZlbXE4bTV2NjhwVUs2ZC1sQlpJRjh1NHNkVnppSDd1a0tLNGtHT2lGNkxveVJpYlYxclE2LVM2?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Shellvetica](https://eieio.games/shellvetica/) — 921 points, 128 comments
@@ -34,12 +34,12 @@ Global coverage includes US-China trade truce extended by six months; US, China 
 - **2003** — The Spanish police thwart an attempt by ETA to detonate 50 kg of explosives at 3:55 p.m. inside Madrid's busy Chamartín Station.
 
 ## 🎲 Wikipedia — Random Article
-**Sedalce**  
-Sedalce is a settlement in Delnice, Croatia. In 2021, its population was 12.
-https://en.wikipedia.org/wiki/Sedalce
+**Marvi Mazhar**  
+Marvi Pir Mazhar (Sindhi: ماروي مظهر) was a member of Pakistan Peoples Party in Sindh Assembly from 2003 to 2008. She was elected from PS-74 Dadu-IV in Dadu, Sindh, Pakistan.
+https://en.wikipedia.org/wiki/Marvi_Mazhar
 
 ## 🌌 NASA APOD
-[The Missing Corpse in SNR G156.2+5.7](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/)
+[A Christmas Tree Star Cluster in X-Rays](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -59,12 +59,12 @@ https://en.wikipedia.org/wiki/Sedalce
 - **NPR — Technology**: ok (10 articles)
 - **ScienceNews**: ok (15 articles)
 - **ScienceDaily — Top**: ok (15 articles)
-- **Nature — Technology**: ok (15 articles)
+- **Nature — Technology**: error (0 articles) — HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/subjects/technology.rss
 - **Google News — Northern Virginia**: ok (15 articles)
-- **Google News — Northern Virginia traffic**: error (0 articles) — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Northern+Virginia+traffic+OR+transit&hl=en-US&gl=US&ceid=US:en
+- **Google News — Northern Virginia traffic**: ok (15 articles)
 - **Google News — Northern Virginia weather**: ok (15 articles)
 - **Wikipedia — On This Day**: ok (10 articles)
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
