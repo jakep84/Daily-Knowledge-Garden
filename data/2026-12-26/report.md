@@ -1,14 +1,14 @@
 # Daily Knowledge Garden — 2026-12-26
 
 ## 🧭 Daily Summary
-Global coverage includes The Army has been working on a quiet revolution in chow hall dining; A growing movement urges people to mend their clothes instead of buying new; Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters. Local coverage includes Preliminary study finds limited benefits to merging Northern Virginia bus systems - WTOP News; Northern Virginians have big ideas for the next Congress - WAMU.
+Global coverage includes Iraq puts nationwide security forces on highest alert after militia threat - Reuters; Boko Haram kills 56 Chad soldiers near Niger border, army says; US storm continues to disrupt holiday travel. Local coverage includes Preliminary study finds limited benefits to merging Northern Virginia bus systems - WTOP News; Northern Virginians have big ideas for the next Congress - WAMU.
 
 ## 🌍 Global News (cross-source)
-- [The Army has been working on a quiet revolution in chow hall dining](https://www.npr.org/2026/12/25/nx-s1-6090053/the-army-has-been-working-on-a-quiet-revolution-in-chow-hall-dining) — NPR — Science
-- [A growing movement urges people to mend their clothes instead of buying new](https://www.npr.org/2026/12/25/nx-s1-6085477/a-growing-movement-urges-people-to-mend-their-clothes-instead-of-buying-new) — NPR — Science
-- [Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5) — Reuters — Headlines (Google News)
-- [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [Russia launches missile attack on Kyiv after Christmas ceasefire expires](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Iraq puts nationwide security forces on highest alert after militia threat - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5) — Reuters — Headlines (Google News)
+- [Boko Haram kills 56 Chad soldiers near Niger border, army says](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss) — BBC — World
+- [US storm continues to disrupt holiday travel](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss) — BBC — World
+- [The stirring stories behind 12 of our favorite Global South photos from 2026](https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns) — NPR — Top Stories
+- [Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5) — Reuters — Headlines (Google News)
 
 ## 🏙️ Local News
 - [Preliminary study finds limited benefits to merging Northern Virginia bus systems - WTOP News](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTdFb0J6M0UtbjMyVlUyVlpOSnhrUVBLTW8tNXpiUjJhaEtORkJFU0pabkd1UnZJUWp0eHlsdUpnLWozMHU3WGxEQ21tc0xUOVRSeXl1TUJNYW9MY3hndVZfRWFmeDFjSXEzX05teUVHZERlc1FWSllqdUtQTzFYSTJURDhuUkE0TDhXSl9rQVVPQlpucHBJSFFya1UxZGRHRG5TNGZEZUhqVEp0cnN5dDY4SVR2Unc?oc=5) — Google News — Northern Virginia
@@ -34,12 +34,12 @@ Global coverage includes The Army has been working on a quiet revolution in chow
 - **2012** — China opens the world's longest high-speed rail route, which links Beijing and Guangzhou.
 
 ## 🎲 Wikipedia — Random Article
-**Seynabou Benga**  
-Seynabou Benga Samba (born 24 November 1996) is a Senegalese footballer who plays as a defender for TPS.
-https://en.wikipedia.org/wiki/Seynabou_Benga
+**Propeamussium**  
+Living representatives of the genus enjoy a global distribution. The Global Biodiversity Information Facility lists 50 accepted species.
+https://en.wikipedia.org/wiki/Propeamussium
 
 ## 🌌 NASA APOD
-[Star Forming Region S106: The Celestial Snow Angel](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/)
+[Starry Night by Jean-François Millet](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Seynabou_Benga
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
