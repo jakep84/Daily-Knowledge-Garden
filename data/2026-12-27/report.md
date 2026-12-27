@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-27
 
 ## 🧭 Daily Summary
-Global coverage includes Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured; Nor'easter could disrupt travel as millions head home after Christmas; Ohio - AP News. Local coverage includes Possible Bomb Cyclone Threatens VA With Flooding, Power Outages - Patch; Preliminary study finds limited benefits to merging Northern Virginia bus systems - Virginia Mercury.
+Global coverage includes More than 20 killed in crush at Cameroon stadium before Tiakola concert; Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News; Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters. Local coverage includes Winter storm will bring mostly rain to Fauquier, Prince William counties - Fauquier Times; Winter Storm Warning: Up to 16 Inches of Snow Forecast for New York, 3 to 7 Inches in Virginia - Around Prague.
 
 ## 🌍 Global News (cross-source)
-- [Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured](https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Nor'easter could disrupt travel as millions head home after Christmas](https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm) — NPR — Top Stories
-- [Ohio - AP News](https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5) — AP — Business (Google News)
-- [Beirut suspends all flights as protests block roads again after Christmas pause](https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Three children, one woman killed in Florida mass stabbing - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5) — Reuters — Headlines (Google News)
+- [More than 20 killed in crush at Cameroon stadium before Tiakola concert](https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news - AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5) — AP — Politics (Google News)
+- [Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5) — Reuters — Business (Google News)
+- [Record Himalayan snow and rain raises threat of avalanches and landslides](https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Israel kills Hezbollah military chief in major attack in Lebanon](https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon) — NPR — Top Stories
 
 ## 🏙️ Local News
-- [Possible Bomb Cyclone Threatens VA With Flooding, Power Outages - Patch](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZmVnWTNXbzdfNWx4czBpbHg1ZXA3RlJnb3hDSXFfUlQ1aHBfd0Z2QTlyTGp5UmJhakpPcXMxX2FuX0xxTkQ2djNESVNCM3ROVTBNenNCSUpWbzdrS3VkRHI2ZEp2MVdoanBPdHhoaWlHRnVSckpGZEtDZmM2STgxVEhUZDllLUVVUkt3c1JZZHdON3c5NldrS2d30gGyAUFVX3lxTE9aZHBlX0kxbG4yc21ZN2NjakNDTjlTSXpFSmJ3RTd4Sl9nVlU1aGhDTFBGdTF4SEY4WkVnQjFLSzFCanA3QWk5MEl4a1Z1a3JTUFM2M2ZrN0U0TG5QcVBCWDA2U1lFN2NNTUdxY0xDMWtzMnlSZnZLUmpwaVdnZVMwQl84ekhPd1VJTzVFLWo4bkprM3QzOUZXLTF1UExibUwzd040cHkwWFhqU0pkWTN2dkE?oc=5) — Google News — Northern Virginia
-- [Preliminary study finds limited benefits to merging Northern Virginia bus systems - Virginia Mercury](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNU95S241aERKOUREN0xSRnFfemRtXzhrazB1a0VfVzdxYzVUZS1vdXk0Z0NVT0wwWHhlVDZCSmhXRTQwY2h1NHhRYWZHZ214WC1xMGMzTEJaeENuUG1Ed0hNX2RGSnFMSE8wQk9nUy0tRWVxRGZ4OUY2MldJRERBWU1oUXhPbjV4LXdWNDhLcHpjbHVtR1NCZk1ocmhBcG9HWGJqS0ZXZHd6RnVUQ2NUcGUxdmtTbTZtdXkxMWR3?oc=5) — Google News — Northern Virginia
-- [White Christmas: Winter Weather Advisory After Midnight - Just In Weather](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdTJCU2owUTJndUc3OUo3bW8yZXlvS2c1dTZhb3pON1QtcWE5cGRsNmVQTkJZRVhtM3NZTjV5d0s1YlFiY2IxMDJvOUlSMDNhMXd1eVQ1cnV0QVd6aWs5UXoxWXpRN2FRb01nVmJvVG5xcWdZdm5ZZEw5UnpxTFAzbWtiT2pqRURxNG5TdzBlQkVESklHdkhV?oc=5) — Google News — Northern Virginia weather
-- [Winter Weather Advisory: Maryland, Northern Virginia could see first snow of the season Christmas morning - FOX 5 DC](https://news.google.com/rss/articles/CBMiogFBVV95cUxNeDBHRUs1aWNVTU5HWHlNY0RmRW9TWDZ0dXZkd214WmQxZXpocExZaTRydnZqLXlac2lETV9zOFd3bWlqcUJQMjczTGxkeDlFM0FUcHBjb1NKVDhzWGhETHpUOW9qOWswbUdaeEZxZ1JwQURjaE45S3I1RzhJNUhlc3BtQ3dCVnNuSWlGVzFfaW5tZVJnRFMzZXhhTTVwOVhjVEHSAacBQVVfeXFMTlJCRkhVSWxZYmtTSUhPM3c5Ri1KM2ltdUFjSGxIY3VfQm5uMEcyT2M2TTA5d1FucVRCcTY2QnVBMndOYTFPa2lOdFFIbXBtenpxNjMxVWJ4dHR1U0dBRWFHaHFqRnAxaVdtaDA4UUNycnJ6QTJFOUpKdnZBdU9mbnVGMXMxUmJDMFFNNjlPbFNWd0RmY2xlSmE1LW4tNlZ6V1hrTG55QU0?oc=5) — Google News — Northern Virginia
-- [DC Weather Alert: Winter weather advisory issued as Christmas Eve rain turns to snow - WJLA](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNekhUbFBiMmRWNlYtbm9kR3JZZTg2VHJndkMxbThMVGFrdkROcUE3bmRsR1lfa0NIa1h1bnI2enpNdWt0RUJ6QXNWelBiVlRTSkI2ZVJPSER3VVFYUFlHLUZxUzVLN2dOWEhhUmFUdy1sN0Z6LU5XREp2R09ZMndySUlaaG9GM1M1X3Y0ckRhQXhDazFrcFlJOXZBd3o5U1hUc3NzR3VIbHNxa0txSTUzLTZ6bzJ5ME1yN3RzLTUtUVZBSUxCMF9XR2hQR3lsdVZlVEozYmZn?oc=5) — Google News — Northern Virginia weather
+- [Winter storm will bring mostly rain to Fauquier, Prince William counties - Fauquier Times](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPM2Y2bEhCUzd6bENub0RwMXFaUnVzc3NCaFMxazgxRTRDMkpxYUdheGtTaGR2VnlYdi1tVjdYN0xFaVRiSTJBLVZWWWc3SXM0MWVkUzhIWGV5dm1KNTFjdWh5czhxWUVjOW1abkxoNzM2Vmo4YVhPTE94T3hzSEdSVzk5UUxSNDZlTkJRdDZma2ltM09qeElVYmZQdzNGQjQ5V18xUDVIWDZLUU1fVmJyWnl0VmxWVDV3YS14S1ZFR3JtVlR6WkFKVEVPZXpzSmVPaUU2QnRqUVhCVHg1U05icVVIUk92bC1tcVJveg?oc=5) — Google News — Northern Virginia
+- [Winter Storm Warning: Up to 16 Inches of Snow Forecast for New York, 3 to 7 Inches in Virginia - Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXhxTjN5YTR5WG9TUXVhNkZYbTV3amMzeGpXQWU5Y3AtWTRJQmVyQnJOSkUtampndlpYRnlIT2FGa1lwMGcwZ3FoMkhzX000Zjl0MEFuei1rbWRHejd1b19JRTdSdjdoQm5ScnJRMDF1bUZfVXc4aFlnNEFTRDJTeG9mN2ZBUWIxc1Zuc2pmeGtHSzYxYmdhUHBXVWxxbU5yOVBrZm9FZWlmNVh2?oc=5) — Google News — Northern Virginia weather
+- [Where are winter storm warnings today? Virginia's Blue Ridge and upstate New York, Sunday to Tuesday - Nacionale](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVk9La3ZETHpXNDZEWmtQUXNKQUUyT3pHLVk5T2pvVEZ0NWRRT19UQkF2VDU5VjA3aUIzTlN3c2JZZTZFR1ZVWkVtaFpYSWtDRTdYY0VERFVYb29UZnAzb1prSkZNY0Z5Zjdfa1E4VUt4U2thcHlqd2d6ekVXQncwRVBXTnMybVVETlJsVVlFZGhDdl82Z1Jza1JBOTVkSkV2VUlHWDlDWWg4ZXhSZmRNU0EyaGVoUW9aZkpCMUJydVN3UkFZNHkw?oc=5) — Google News — Northern Virginia weather
+- [Waymo begins mapping parts of Northern Virginia as struggle to get DC on board continues - WUSA9](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY005eHlGR1ZTUEk5V015VDJJM0E0UGhJaGpJcnpKZHFERW5QSE04Zi1uVlRRWHhLdnFXekIyaVNrcHYzTl8taHVXc3Jhc3dYaDU3Rm00X1dsaG9ZWW9JbVlnX0NMSDl2UTU3dWJqbEZjeWxveHNYRy1VVVVSY3VqR05JcWZBOWdWUldfVzdJam5lbjJoTVY0bTNJcm1jTXZ5Zi0tY0RsSmdtY2RFTGdYNi1fZ084TXMycllBUm5nUElaTGI1eDRiTVhoLTlGNHYyeDdLdVpLYkVHQU9rMjJSRkpUZ09qa3VhUXhhZWduTEJRTDg?oc=5) — Google News — Northern Virginia
+- [Five Maryland Restaurants Make Best Chinese Restaurants Around D.C., Maryland, and Northern Virginia List - The MoCo Show -](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZmJHOUptLWFMZUUtdXZlaGh5dmZhUnRsSVN2TC1aVmE3OXJCZDNsR2t1OFhUX3Nta2JBdFJfWEIydVNKVXNhU3lnaVVoX01McTNUVHdfWkdld0tzenFBTXFKZ3l0WkhRa3RocnRiSk5EY3YtX3BwbUdpQ19kMlRNNzY3R01XZzRIajFheE5CNEE4a3gtWlc3Zlg5dkExTXVTTHBVUkJRX2k0REVTUndzZmoxQ0JISDdadjdES283X2ROZ2pSUXBDOVJsckdBRmM1?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — 1216 points, 892 comments
@@ -34,24 +34,24 @@ Global coverage includes Pro-Netanyahu protesters clash with Israeli police leav
 - **2007** — Former Pakistani prime minister Benazir Bhutto is assassinated in a shooting incident.
 
 ## 🎲 Wikipedia — Random Article
-**Genocide of Serbs in the Independent State of Croatia**  
-During World War II, Serbs were subjected to systematic persecution and genocide by the fascist Ustaše regime in the Nazi German puppet state known as the Independent State of Croatia (NDH) between 1941 and 1945. Following the Axis invasion of Yugoslavia in April 1941, a German puppet state known as the Independent State of Croatia  was established, comprising most of modern-day Croatia and Bosnia and Herzegovina as well as parts of modern-day Serbia and Slovenia, ruled by the Ustaše.
-https://en.wikipedia.org/wiki/Genocide_of_Serbs_in_the_Independent_State_of_Croatia
+**Nick Grunzweig**  
+Nicholas John Grunzweig (July 21, 1918 – February 10, 2007) was an American professional basketball player. He played for the Buffalo Bisons (later Tri-Cities Blackhawks) in the National Basketball League during the 1946–47 season and averaged 2.8 points per game.
+https://en.wikipedia.org/wiki/Nick_Grunzweig
 
 ## 🌌 NASA APOD
-[Starry Night by Jean-François Millet](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
+[Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
 - **Reuters — World (Google News)**: ok (15 articles)
-- **Reuters — Business (Google News)**: ok (15 articles)
+- **Reuters — Business (Google News)**: ok (14 articles)
 - **BBC — World**: ok (15 articles)
 - **BBC — Tech**: ok (15 articles)
 - **BBC — Business**: ok (15 articles)
 - **BBC — Science**: ok (15 articles)
 - **AP — Headlines (Google News)**: ok (15 articles)
 - **AP — Politics (Google News)**: ok (15 articles)
-- **AP — Business (Google News)**: ok (15 articles)
+- **AP — Business (Google News)**: ok (12 articles)
 - **NPR — Top Stories**: ok (10 articles)
 - **NPR — Politics**: ok (10 articles)
 - **NPR — Business**: ok (10 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Genocide_of_Serbs_in_the_Independent_State_of_Croa
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
