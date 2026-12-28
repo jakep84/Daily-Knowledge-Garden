@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-28
 
 ## 🧭 Daily Summary
-Global coverage includes Trump won't sign China AI chip bill but will let it become law - Reuters; Indian courts have more than 50 million pending cases - can AI help?; US Democrats, some Republicans warn against Trump attack on Cuba - Reuters. Local coverage includes Nor’easter could bring 60 mph gusts, flooding to Northern Vi... - InsideNoVa; Winter storm warnings: Up to 15 inches of snow and 60 mph gusts threaten Virginia - AgroLatam.
+Global coverage includes US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News; Here’s what to know about the US military strikes on Cuba - AP News; Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history. Local coverage includes Analyst: ‘Resilient’ region battles back from federal downsizing - ALXnow; Nor’easter brings downed trees, power outages across Norther... - InsideNoVa.
 
 ## 🌍 Global News (cross-source)
-- [Trump won't sign China AI chip bill but will let it become law - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5) — Reuters — Headlines (Google News)
-- [Indian courts have more than 50 million pending cases - can AI help?](https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [US Democrats, some Republicans warn against Trump attack on Cuba - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5) — Reuters — Headlines (Google News)
-- [A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate - AP News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5) — AP — Headlines (Google News)
-- [What to know about rising tensions between the US and Cuba - AP News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5) — AP — Politics (Google News)
+- [US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News](https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5) — AP — Headlines (Google News)
+- [Here’s what to know about the US military strikes on Cuba - AP News](https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5) — AP — Headlines (Google News)
+- [Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history](https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine) — NPR — Top Stories
+- [Will strikes on Cuba pressure the new Congress to reassert its power over war?](https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war) — NPR — Top Stories
+- [US strikes, Cuban airspace bans raise fears of regional flight delays - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5) — Reuters — World (Google News)
 
 ## 🏙️ Local News
-- [Nor’easter could bring 60 mph gusts, flooding to Northern Vi... - InsideNoVa](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEMzbmJEbXZiZTl3R29QLXRWRWhUcXYxY0UyNUwxMzlRelpHWkFUbkp6YmJVbmx4R2xXNDU3Yy1yUzNrOTUxajU2YS10bk9xcFJ6UFN1T1hYdUp0R3ZFT3dsZ3ZZLWdKMDhIbFNGU3M3YXNnNGp1RjVFbnJtQWxIdUZDVlBhUUNtRU1QTjVEUXpxbVFhLTR2SmpyLVh4Y2NzamIxVXRlOVU?oc=5) — Google News — Northern Virginia
-- [Winter storm warnings: Up to 15 inches of snow and 60 mph gusts threaten Virginia - AgroLatam](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUNodS04T1BNaDdyeGdXN1FHS1lLX3NwZTJ4MVFmZjNxM0RwbjhfZTExU041Zm5XWEhWN2s4YWNmbU11X2hFOXJEVExjVkFDV193N2tveGtJbE1qQ1Nyc1Zfd1Zzd2gwU1B3MEhvQnhhOWs5VURQOVNGWUtpUW1FNFFLREZDTTRhUDRFMzdOSUZDdmg3anpWZm5fc0FtZGQyakhNQk5BQnVIRWFxRmt6NnNOdEF3eUpsSFg4?oc=5) — Google News — Northern Virginia weather
-- [Winter Storm Warning: Up to 16 Inches of Snow Forecast for New York, 3 to 7 Inches in Virginia - Around Prague](https://news.google.com/rss/articles/CBMirAFBVV95cUxQQXhxTjN5YTR5WG9TUXVhNkZYbTV3amMzeGpXQWU5Y3AtWTRJQmVyQnJOSkUtampndlpYRnlIT2FGa1lwMGcwZ3FoMkhzX000Zjl0MEFuei1rbWRHejd1b19JRTdSdjdoQm5ScnJRMDF1bUZfVXc4aFlnNEFTRDJTeG9mN2ZBUWIxc1Zuc2pmeGtHSzYxYmdhUHBXVWxxbU5yOVBrZm9FZWlmNVh2?oc=5) — Google News — Northern Virginia weather
-- [Where are winter storm warnings today? Virginia's Blue Ridge and upstate New York, Sunday to Tuesday - Nacionale](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVk9La3ZETHpXNDZEWmtQUXNKQUUyT3pHLVk5T2pvVEZ0NWRRT19UQkF2VDU5VjA3aUIzTlN3c2JZZTZFR1ZVWkVtaFpYSWtDRTdYY0VERFVYb29UZnAzb1prSkZNY0Z5Zjdfa1E4VUt4U2thcHlqd2d6ekVXQncwRVBXTnMybVVETlJsVVlFZGhDdl82Z1Jza1JBOTVkSkV2VUlHWDlDWWg4ZXhSZmRNU0EyaGVoUW9aZkpCMUJydVN3UkFZNHkw?oc=5) — Google News — Northern Virginia weather
-- [Waymo begins mapping parts of Northern Virginia as struggle to get DC on board continues - WUSA9](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY005eHlGR1ZTUEk5V015VDJJM0E0UGhJaGpJcnpKZHFERW5QSE04Zi1uVlRRWHhLdnFXekIyaVNrcHYzTl8taHVXc3Jhc3dYaDU3Rm00X1dsaG9ZWW9JbVlnX0NMSDl2UTU3dWJqbEZjeWxveHNYRy1VVVVSY3VqR05JcWZBOWdWUldfVzdJam5lbjJoTVY0bTNJcm1jTXZ5Zi0tY0RsSmdtY2RFTGdYNi1fZ084TXMycllBUm5nUElaTGI1eDRiTVhoLTlGNHYyeDdLdVpLYkVHQU9rMjJSRkpUZ09qa3VhUXhhZWduTEJRTDg?oc=5) — Google News — Northern Virginia
+- [Analyst: ‘Resilient’ region battles back from federal downsizing - ALXnow](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlMtdHFTMFRVWGRKaTVHS3RPcHlhczFRQmFDZzBFQ2pyZGlmaXhHNlJEbURuVnk5UHZaejhyeVVRbF90QzdTODBub1pQaVhUbUlxNm5oYVlBUHJWbFJuTldtdVJCMjRpRVdaTE5tb203VTZqV1p4TmhLVWdJaGhSY2RLc1pRNnEzQ3ZJajZpRjYycnRaRFRudFNFeXg?oc=5) — Google News — Northern Virginia
+- [Nor’easter brings downed trees, power outages across Norther... - InsideNoVa](https://news.google.com/rss/articles/CBMirgFBVV95cUxQS0hncnVWa05neDNZN3VzUExwSXluRXBNR2JpWHhwNU9XekdFSXNxUGF1RlRibEg3N0JlckRSNW9rZ21Rdmp3TU0tZk8weS0tYWx1ZWM3Q3pmM1h2MnRDRnJmNVA4ZmxXNnZ6clRya29LN1VCQUptaVVKVUlhUFNMblAyck4wbXFpYnplbGhpQWhtMDB2a1dpVUh1TE9tdWlGNzh6OW16TTRmM0JhLWc?oc=5) — Google News — Northern Virginia
+- [Drivers Stranded For Hours On I-81 As Snowstorm Slams Virginia: Reports - Patch](https://news.google.com/rss/articles/CBMingFBVV95cUxQV3ltZm1fdW1PRWZFaTlBSnF0ZE1KTENpNUM0MGxzLXRVYXVIU0ZLOU1lY3NqUTlZZEUzWnk0TGN0Qnp5ZVI1RUQ2YnNoRG83c2ZsWWltd3gyUGUwbnFDS2tSc2VnZ1FNM2xiMEFsMDllSWd2Sm9TbThfR0s4aDZZUUY2Z0VkZzJpUktaV3laTmxGV2JMdXkyMUZlTmE5QdIBvAFBVV95cUxNWmxwOFFCRTJQbXZhSlp6WldKTE1zd2pGdWxPSkxvMXhCU3lGNzJudUdUZHd3UjFVT0pXNnJpVExJTS1Xd2FXUEZYWmFnX2RCalE3RXR3S0lKaGhpTFQwSmhTN29NeG9UbWtNcXZTNWtYc3lVaFZLRjcyVzcwVW5PeGJqSk52Y1B3b2dPUDYxSk53NWF3NUNKUGxGU3NsX1JLd2JlZXVXRGIxTDhKTG1IbHg2QzJZUDNMS1RSQw?oc=5) — Google News — Northern Virginia traffic
+- [Coastal Storm Knocks Out Power for Thousands Across Northern Virginia, Maryland - Hoodline](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGx1bmlhRWV2bUltdnRjeEZWbGcyaWFJUnVPX0k5VWtma19TTDhpbEJKS0RIUnNSaVBwei1femt0bEMtMTdob0dXblpEaXB1UTVkanFoWThUX2swTHhDREt3c0YxTU5sQWVLVmoteFZRbHlaSnVXVnotdzJUVTJ4eThNV0pHU09Ld0pwRUowVTlFYm1rSFRuVTRqQVRlMW54WW9ZUkowZUxkOF95?oc=5) — Google News — Northern Virginia
+- [Flooding, Wind Gusts Near 60 MPH Threaten Northern Virginia - Patch](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaW9ab2pVY3NPUnE0elZlZHF4aTBDV1BCMnh4RFJWeTlvUkZZYW9leXVqUk5ka0NuVGF3WGs2c1pOcTJnbHlmNTBTSnBUQ2k5RTUyXzhCbE1QVThmS2xhcnRNMkdMaHdIRUhrdDZmT1BodnkzRmtXa0htRDJ0UWt2Yy0xdHVpMEFTWDlieFUtUTA2UDNuQndWNXhmMNIBrAFBVV95cUxQNnc2OU1DaUxkbnkzUnBBeTRZdW84NlRzN1oyWDBEdjlOVm5kUGtOcVJZS1FCNmgzWUkycm8tbXpERUVGX0dtSFNtazNOakdCTnFQZ2hKTE54OVQzdjlkWFVLcThmeWpmbTdQSGpBdVp0SFFRdHVhaGVzTjJOYmFueVN5RlZEallXby05LTVpRXc4Snh0aVdFQ2syMUZDWkhLVGNGYnpkeE9LWTRr?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — 948 points, 437 comments
@@ -34,12 +34,12 @@ Global coverage includes Trump won't sign China AI chip bill but will let it bec
 - **2014** — Nine people die and another 19 are reported missing, when the MS Norman Atlantic catches fire in the Strait of Otranto, in the Adriatic Sea, in Italian waters.
 
 ## 🎲 Wikipedia — Random Article
-**Mitch D'Arrigo**  
-He specializes in the men's 400 metre freestyle event, where he won two silver medals and one bronze medal representing Italy at the European Championships. D'Arrigo competed for Italy at the 2016 Summer Olympics in the men's 200 metre freestyle and men's 4×200 metre freestyle relay.
-https://en.wikipedia.org/wiki/Mitch_D%27Arrigo
+**The Ark of the Sun God**  
+Sopravvissuti della città morta (Survivors of the Dead City) or Ark of the Sun God is a 1984 Italian action film starring David Warbeck and directed by Antonio Margheriti. The film was partly filmed and produced in Turkey.
+https://en.wikipedia.org/wiki/The_Ark_of_the_Sun_God
 
 ## 🌌 NASA APOD
-[Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/)
+[Moon Corona, Halo, and Arcs over Manitoba](https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -51,7 +51,7 @@ https://en.wikipedia.org/wiki/Mitch_D%27Arrigo
 - **BBC — Science**: ok (15 articles)
 - **AP — Headlines (Google News)**: ok (15 articles)
 - **AP — Politics (Google News)**: ok (15 articles)
-- **AP — Business (Google News)**: ok (10 articles)
+- **AP — Business (Google News)**: ok (13 articles)
 - **NPR — Top Stories**: ok (10 articles)
 - **NPR — Politics**: ok (10 articles)
 - **NPR — Business**: ok (10 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Mitch_D%27Arrigo
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
