@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2026-12-29
 
 ## 🧭 Daily Summary
-Global coverage includes US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News; Wall Street ends lower as Cuba attack dampens risk appetite - Reuters; VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027. Local coverage includes Winter Weather Advisory for Watauga and Ashe Counties From 1 PM Tuesday Until 1 AM Wednesday, December 30, 2026 - WataugaOnline.com; Edgar Finfrock Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy | Obituary.
+Global coverage includes Short on time? Here are some enticing mini-masterpieces; FAA extends Cuba airspace ban for US airlines after military strikes - Reuters; German police suspect deliberate blast after deadly building collapse - Reuters. Local coverage includes Andy’s Pizza Is Opening Soon in Reston - Northern Virginia Magazine; Winter weather advisory issued ahead of more snow in North Carolina mountains - WBTV.
 
 ## 🌍 Global News (cross-source)
-- [US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News](https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5) — AP — Headlines (Google News)
-- [Wall Street ends lower as Cuba attack dampens risk appetite - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5) — Reuters — Business (Google News)
-- [VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027](https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss) — BBC — Tech
-- [Oil edges up as Hormuz attacks stoke supply concern - Reuters](https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5) — Reuters — Headlines (Google News)
-- [Glowing paper lanterns light up the Athens sky as crowds gather for the Night of Wishes - AP News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeGIyandYUUJSSFF5bS11YnRlcEYwWDFlR1Z1MHhiZHc3d3gzR2RkY2YwYzhxMkRwS2laYnpsemh5dTFwdWx0czZ0dHFDemdnMl9EUjFod1dkVjJkSDdlMEhWdllndllZU3Y4ODlGdVdpX01nR21lQmNkSG41OXJKYkF2VkY2QUhPUHpfMXJNOXp0WUZhMVQxbk1ndUxaZnY3T3BlTjBEbjU0eEVnWU55TEpFVHFvN24xcGlhZXpTb3FrejhiSjFLamg5OXprNnBXYml0V1N1RWQ3Wl9fb2c?oc=5) — AP — Business (Google News)
+- [Short on time? Here are some enticing mini-masterpieces](https://www.npr.org/2026/12/29/nx-s1-6088005/short-books-novellas) — NPR — Science
+- [FAA extends Cuba airspace ban for US airlines after military strikes - Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5) — Reuters — Headlines (Google News)
+- [German police suspect deliberate blast after deadly building collapse - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5) — Reuters — Business (Google News)
+- [Discount retailer Poundstretcher on brink of administration](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss) — BBC — Business
+- [Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household - AP News](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5) — AP — Headlines (Google News)
 
 ## 🏙️ Local News
-- [Winter Weather Advisory for Watauga and Ashe Counties From 1 PM Tuesday Until 1 AM Wednesday, December 30, 2026 - WataugaOnline.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ3dZTXJzX0lVRGFMYWhVcGJQN1hFcnJiT2pKQTdOZjNKSHhZM1ptMDVTaW5VaE14ZmJzUTZZMTBaX1pDT0duSzltcnlFZUVWT3BrVm0wZjV1RkVXN1EwUExJR2pqLVJxWnpjcmFUd000UmMtcHV6OU5CV3N3NW5qRzBBQlJXM2kzU21HX1JtV0RxSG14ajNHbE5pVlcxV2p5NlotLVp2SnhfczFPdFk5UWNKaTJhT29nSkNLNktzMWxJVXl2SC1BZHNTWG5NRmhzZ0E?oc=5) — Google News — Northern Virginia weather
-- [Edgar Finfrock Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWQ4QnNHcEhWR3lqSFR5OXFxY3lHY3h6RW00R0MxZW5KLW1VWUxSbU1HZmgzRi0wS0NtYnFpNlVZb1U1aWtPTFZ2bUViLTRqQkVCYzNOS1QxV0l0M2hJS05ZaVFfLWdjem1QaWNseFhlVDlzbkNpQ3BFMEhuaHQ3SktCYUNDOEZaUjBycDZn?oc=5) — Google News — Northern Virginia
-- [Driver crashes after shots fired from another vehicle in Northern Virginia - FOX 5 DC](https://news.google.com/rss/articles/CBMioAFBVV95cUxNenpERkVNZkZURDZEM1JFSVZubmo3MUl1ZmduMzBxVEktQkh5UUNzTHlyZG5IZTBueF9ZeTFHcUlvZmR4eU1lbFNLMms5blVhQWJsSmllS0UyVWN2SGs0WXpKMTN0ZTlzQnVENkdYMFI4V3UycEdGdVZKOXlxSXZLZzlPWnoxRFpwRXpXdFZOY1lEeHhCdFlDemczQXh0THpW0gGmAUFVX3lxTE1Ea1NRZVZsSC1fUjhha1lHbXhBUGZYZHY0N2Y2ai1yMWhGelAzX1JQWkVhMkZaSFFkalA0a2I2N0VzdE42aExFQU9laHlORWsyQi1XUHpHbTVqNEtfMkctWUs1eTAzU19lSVlwQWhfb3E2dWFDeFhsdUI3M3VHYzNiejZfNWVuc1BNbzUtckoyZXA1S1Y5VXE5TnplYlZMcDJuSXNKUEE?oc=5) — Google News — Northern Virginia
-- [Home sales, median prices likely to fall across Fairfax in coming year - FFXnow](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTFLZ21rYWVFak9fQzJoSkRYY3pLaDBqdG1KVW16aFV5cV9ibDRIdWdlRVFBd1ppekJQbHVibVByYmxTVm15czhlYWtPYlYzb19PenRrbEtHWTZfazNwVjdXcVlvWEN1c3NBWlpLdG9NRi1oWDNNYXRmTkptUVVyYVBMTjVpWXl6UWVZaGdraTUwbDdRUC1ZdU9IamtEZ3hxVVBzZ1JpWDVIeU0?oc=5) — Google News — Northern Virginia
-- [Analyst: ‘Resilient’ region battles back from federal downsizing - ALXnow](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlMtdHFTMFRVWGRKaTVHS3RPcHlhczFRQmFDZzBFQ2pyZGlmaXhHNlJEbURuVnk5UHZaejhyeVVRbF90QzdTODBub1pQaVhUbUlxNm5oYVlBUHJWbFJuTldtdVJCMjRpRVdaTE5tb203VTZqV1p4TmhLVWdJaGhSY2RLc1pRNnEzQ3ZJajZpRjYycnRaRFRudFNFeXg?oc=5) — Google News — Northern Virginia
+- [Andy’s Pizza Is Opening Soon in Reston - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTlFmUGMyLU50ZG4yY05VSTZjZjV0MDE3M2YwQjlOeFBlNGU5dnFQU21yaVZVcEJHZUFCVFV0TlBFbEh2UnpxUnNOdGNUamVKNnBIVFJic2hMemVjQWtyenMxWXNCbmZnRXh6YkxYaUVMbENTeWNxME14NTNPemdRaUZBOHFiM2VIdlhlMEN6a3BicTk1NTNNcGRSbWpQZ2g2TjRWY0JGRHZIUQ?oc=5) — Google News — Northern Virginia
+- [Winter weather advisory issued ahead of more snow in North Carolina mountains - WBTV](https://news.google.com/rss/articles/CBMipwFBVV95cUxObFdsWlA1UExuZlIwVVFQNnlOamJGU0hoZW1zZDdzYWhyM3FTd2FacDRBV1hTT0RkT0R5UElMejdrOEc0R0REV1B4SW1mMTM5NHZxZzVsVkF1eFpDUFRKWWhlUVdBSWhvajV5N0R1VkJlRU1GWUFISU9mYUE3MnRQNFJnSjJvUnJTUi1QX3VGWnI5Vl83MThaVWRpT1R6MnV0aHktTk0ydw?oc=5) — Google News — Northern Virginia weather
+- [DC-area business leaders predict what’s ahead for jobs, housing and AI in 2027 - WTOP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnEtMGZsbXFkcU1GVUdBSENCRktiaDdBdDdfZ3BZcktIaFkzQUJiZlJYckxaSmQ0N3ZhUEs2dWE5N0hqZi1hckthOE9hcGw1SERPYWFfX0d0VHdJMU4tOU9XazVhcnl2WjZsZi0yM1Z5aE5JNDZKUHQwd19DMzBBU19CSU4wcmdjZnoxRm1qWnVsR3ppTGhQTldNTDd4WFp5cjBSdFY2UmIyUTlHUTc4bHJzOA?oc=5) — Google News — Northern Virginia
+- [Clifford Clem Obituary (2026) - Strasburg, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlZWVFJxZ08xdnVUdGtNNFlqa2NXSVp1X0VHQTd1VkpVbTY3T0Q0TE1SSWs3YzBpVDZqcHVPZkk3ZWp2dm5NVGtfc2gwZVBHRVpKYmY1ZWYzSUhDNmR5YmN5Ul9PMlpfTmZGeEY3VGc2YjQ1SjdDbzdpRnlRM2hVMzg0TzgzZkRfVmpuSg?oc=5) — Google News — Northern Virginia
+- [Winter Weather Advisory Remains in Effect for Watauga and Ashe Counties From 1 PM Today Until 1 AM Wednesday, December 30, 2026 - WataugaOnline.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ3dZTXJzX0lVRGFMYWhVcGJQN1hFcnJiT2pKQTdOZjNKSHhZM1ptMDVTaW5VaE14ZmJzUTZZMTBaX1pDT0duSzltcnlFZUVWT3BrVm0wZjV1RkVXN1EwUExJR2pqLVJxWnpjcmFUd000UmMtcHV6OU5CV3N3NW5qRzBBQlJXM2kzU21HX1JtV0RxSG14ajNHbE5pVlcxV2p5NlotLVp2SnhfczFPdFk5UWNKaTJhT29nSkNLNktzMWxJVXl2SC1BZHNTWG5NRmhzZ0E?oc=5) — Google News — Northern Virginia weather
 
 ## 🚀 Hacker News (Top 5)
 - [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — 1881 points, 545 comments
@@ -34,12 +34,12 @@ Global coverage includes US strikes Cuba in a major escalation leading to a dipl
 - **2013** — Seven-time Formula One champion Michael Schumacher suffers a massive head injury while skiing in the French Alps.
 
 ## 🎲 Wikipedia — Random Article
-**Giovanni Cazzetta**  
-Giovanni "Johnny" Cazzetta (born 1957) is a Canadian outlaw biker and gangster who, along with his brother Salvatore Cazzetta, was a co-founder of the Rock Machine Motorcycle Club in Montreal. He was the club's second in command, and also had considerable connections with Quebec's Mafia figures.
-https://en.wikipedia.org/wiki/Giovanni_Cazzetta
+**CORE (research service)**  
+CORE (Connecting Repositories) is a global open access indexing service developed at the Knowledge Media Institute (KMi) of The Open University, United Kingdom. It indexes metadata and full text content from institutional and subject repositories, as well as open access and hybrid journals, to provide access to scholarly works.
+https://en.wikipedia.org/wiki/CORE_(research_service)
 
 ## 🌌 NASA APOD
-[Moon Corona, Halo, and Arcs over Manitoba](https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/)
+[The Rings and Moons of Uranus](https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -59,7 +59,7 @@ https://en.wikipedia.org/wiki/Giovanni_Cazzetta
 - **NPR — Technology**: ok (10 articles)
 - **ScienceNews**: ok (15 articles)
 - **ScienceDaily — Top**: ok (15 articles)
-- **Nature — Technology**: error (0 articles) — HTTPError: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/subjects/technology.rss
+- **Nature — Technology**: ok (15 articles)
 - **Google News — Northern Virginia**: ok (15 articles)
 - **Google News — Northern Virginia traffic**: ok (15 articles)
 - **Google News — Northern Virginia weather**: ok (15 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Giovanni_Cazzetta
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
