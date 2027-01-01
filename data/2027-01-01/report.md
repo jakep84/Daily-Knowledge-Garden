@@ -1,21 +1,21 @@
 # Daily Knowledge Garden — 2027-01-01
 
 ## 🧭 Daily Summary
-Global coverage includes At least 60 dead after avalanche buries Kashmir village; Actor Kiefer Sutherland facing charges in alleged assault on Uber driver; Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters. Local coverage includes Raymond Carroll Obituary (2027) - Berryville, VA - Northern Virginia Daily - Legacy | Obituary; 20 Can't-Miss January Events In Northern Virginia To Kick Off 2027 - Patch.
+Global coverage includes Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters; Powerful storm threatens second tornado near Los Angeles; Cuba says drones built at bombed military site were strictly for defense - Reuters. Local coverage includes Northern Virginia man charged after drug sale ends in deadly shooting - FOX 5 DC; Northern Virginia neighbors file class action lawsuit against data center company - NBC4 Washington.
 
 ## 🌍 Global News (cross-source)
-- [At least 60 dead after avalanche buries Kashmir village](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Actor Kiefer Sutherland facing charges in alleged assault on Uber driver](https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss) — BBC — World
-- [Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5) — Reuters — Headlines (Google News)
-- [US stocks stumble to end 2026, down for fourth straight day - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5) — Reuters — Business (Google News)
-- [Planning commission approves Trump's DC golf course project despite overwhelming public opposition - AP News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5) — AP — Politics (Google News)
+- [Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5) — Reuters — Headlines (Google News)
+- [Powerful storm threatens second tornado near Los Angeles](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss) — BBC — World
+- [Cuba says drones built at bombed military site were strictly for defense - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5) — Reuters — Headlines (Google News)
+- [A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5) — AP — Headlines (Google News)
+- [Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss) — BBC — World
 
 ## 🏙️ Local News
+- [Northern Virginia man charged after drug sale ends in deadly shooting - FOX 5 DC](https://news.google.com/rss/articles/CBMimgFBVV95cUxOUDdJU21tUEM3N0VBOU9CQll6c2RXemlQSGFGc1EwMUVaWDBPZ1BGR18wQ3I4a09taEI5T0Y2NVRfVzJKZVI4b2JmTVptbGJrNlBmNC1ic0VPZ1VZd0RFbkp4R1k5ekxFS0xLVVJLY2UzUE52Z3c0Sy1IS093V3MwWmo1MjVRaXVIa2M0VGdaNHAyQnZOS05HTTNn0gGfAUFVX3lxTFBsR1ZnZUxzZXEzNmZlQk5HOEU2NXU3V3hYYkJOM1ozZ2NoNmdKNU9aenZSNjRxUHE2a1pLM1NjMGVlOHlyWHJMQXZtTVpRaElHTkhoV3RqRnRQMDd1YkxxS1lQSHVKOTR0Wmo5azFWUmpVbXlPRV9VMklUQVEyMTY4eENoaUtmZ0t0NnRhY0ExYkVpZmd6ZG55V2t4ZVQ3bw?oc=5) — Google News — Northern Virginia
+- [Northern Virginia neighbors file class action lawsuit against data center company - NBC4 Washington](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlhIRUtYX2pWTWZIZXY4ck9ETXdPUHZIUXN3Y1NHWms3OXNNSXZxaEt4MUFNNHJQaTFhOVJqLUIySW1mS3dEdWlOWTJqYV9KcGIta1N6cWdhU0paR3JWT2JYWVNmT29VMlZ2WnBieHpoQl9ZUkRXWWhnTW9DNlFJSmprcUNPaGRxNVZSSXllbzU2T0FtUHQ3M3JaYWRiRjVCazhoNExmUkRfU3B6ekg4OTlYQTNUUFBBYk1oWHZPSTloSTdZdEFxY0pYXzkwS25uRm4w0gHbAUFVX3lxTE1WR1dkNWhrVUdqdi1JdWl0LU1Ldk5DNkFnaVozUlNnSkp3UjV4dUFNR1J3SUhiRi12STNoS0RBRWlxM1A3N1lycWY1UGVVUXYtUnpvN3Z6bFNVTEsxcHltekdTbHA2ekFvTTRJWXNPcDlHbENLZGZROUNENmRVbTlmZnlndkRuejRuVHJnV1M5QnZlbFFmTVNzcXUwMHJkTnhmbVJIQXFuS2FfSlJaa2Q4Z2ZPNFFqQ1dXQ09McUN1QUpXeTVsb2RxaWZ5LU5XUHRsU2xVVHJ0QkVmcw?oc=5) — Google News — Northern Virginia
 - [Raymond Carroll Obituary (2027) - Berryville, VA - Northern Virginia Daily - Legacy | Obituary](https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUQxZmY1OTJSSlNxNWtiVExXSnZza2g1ZmRVay1mdV96ZDhfR21uajNoOWZVQXEzM3BrLXByQWhDRllLWjRYZHRtVmtueUx4eVQwTnFjN3NIM01idUpmTmQweUtkT19sVW9OVDVQanhhbi1SR3RJN2lQTUpFeWUyY3ljN2tyQjdfQ2RfaDZIMA?oc=5) — Google News — Northern Virginia
 - [20 Can't-Miss January Events In Northern Virginia To Kick Off 2027 - Patch](https://news.google.com/rss/articles/CBMimAFBVV95cUxObzUtU1EwcE92ekIwb25KdUozYWRrX2t4YlFNX1VBandPckVtVFF6RmVabml2S3ZzRlJKaGFSdFlIR0FWaVFEdXA1Vk10MWxWQldVR0xBUDYzRXBmRnBJWm4yeEtrZlhwWDZrUDVWV2FqX2pnYTNmUHdZV2ZSUGZlTEVpNzk1TDZPWi1vREFFNm01R0pJR09ZatIBtwFBVV95cUxPdlppNEtNLV9sWGo4Tm4yaEhEajYwcUdaZnhKVGFsOHJaRTMyRXBWNS1CMWg2M3VXT2lkTjNsRm5TNnpLX3BmSm9tNXhhQ1BDUjJOdzE1YmFBdHlEdXFBODZKV0w4cUloY1FxLXE4MUFGTVNVTlRiZ2l4Tk9ManloMjI0cGpiMzh5TUVNYVVIdnhMWDdBMEJCdG90T3VjZFQ3Ql9nUF8xNzdSdjFPT0JUYkxubFBjNnM?oc=5) — Google News — Northern Virginia
-- [The Best 3 Mediterranean Restaurants in Northern Virginia - Northern Virginia Magazine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQU1qeEl1a0tyWXRfeC1YWlA5NmJGLVU5ODQzMWtZSXhLX2NPSldSck45dWVfNkFLZnYwN2NENGdNMVBNNTZCSW4yaVIxbTIzbTNJOExabHBVMU1WYTV3b1J1T3V6Ul95eWtDLVd2YTRHdGRBZlZNWVRDNTVnWEJwQmxlLVNyUmo1aUl3bTFHUDJzcENoaUdLVHF0M215RTJaN3JtZW5fZ1JBMms4VWhES25lUVI3N3dDU09ISkp3RUdrdw?oc=5) — Google News — Northern Virginia
-- [Concerns are growing over ICE activity across northern Virginia - WUSA9](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlNNR3ZUU2dsT3hlQU1oUGc4N2l4cmljY1J2aVZfSkVMcE9wYVVSMVRWaUppOXJJZVpmZ3BSREt2M2Q2cWc3N2tGVFEyMk44TkZTd0FETm5jRU9OY240TGVvaC10OVVHbGllNkhiRW9lbFJqdUVXX3RDWjZWZk1OeXU3d1JQQ0hEZFI4NjJUUU10RkkxYXk2c3R4RHpLTlYwTlRiTGF0RkRxWkw2N2FPaWFJckd0eGFKSnNvWXVlX285Y2xaTklsQ0NHb3lUTXVlT3piZzM2VURFemhxVUFacmVtU2xVUWM?oc=5) — Google News — Northern Virginia
-- [Plan to replace a Northern Virginia golf course with 100 homes falls through - Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTU4LW9WNmVFWERCLTl0S3JLdlVKSVFDZlp1RTlTbk41MzFBTFg5WnJFUGtlbTM2d3pGdHgzaktHVmtIeVVMOVk0b3lXS3V4TTRLRlRUeldPelFMTTlhR0lUamx6eG9YdmpCRUFTZU1DaURaN2NoNm01akJmQ0llbWpiZVROcWF1dDNRcG9WYw?oc=5) — Google News — Northern Virginia
+- [Texas Donuts Plans Reston and Chantilly Shops In 2027 - Patch](https://news.google.com/rss/articles/CBMihgFBVV95cUxOVm9OUVV2bE9nRDRNYk5BeVo2czlvQUd4S0M3N0Jud0ctVktDMm5FMERVQ1JtTVc3MXVMVHdtYVVzTWFRY1ZvMFMxLVZxaUpKQzZMWkVORkNrYXVQNFBWTU0wTXBtaGI5NnBuNnIwYVVsOHRGTVZ6QmFReEN2Q1B1dEZZQk5VUdIBogFBVV95cUxNbnpfc01xR1Frdnh2OGtCYVRjZWo2eFBaQWRXbFpsNnZYaWRnQjJUbXNid21FN0w4Ump4SnpxTzJsQ2lCQURvYnBkT2hhRmxOTjN2a0xyalNHV1hsRE94YUpqUFRJTGhEUURXSC1FUXNvUkZBcWhWSVl2Y2dhUTlwelJFTkI1eUxzVm9yU3EtYXdhWHQ1b2E1bktJM3V2TXhTeVE?oc=5) — Google News — Northern Virginia
 
 ## 🚀 Hacker News (Top 5)
 - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — 1309 points, 466 comments
@@ -34,12 +34,12 @@ Global coverage includes At least 60 dead after avalanche buries Kashmir village
 - **2024** — Disney's copyright protection on Steamboat Willie and the original Mickey Mouse expires as they enter the public domain.
 
 ## 🎲 Wikipedia — Random Article
-**Alan Burrough**  
-He was Chairman of James Burrough Ltd, the distiller of Beefeater Gin. Burrough married Rosemary June Bruce in November 1939.
-https://en.wikipedia.org/wiki/Alan_Burrough
+**Portrait of Gabriel Severus**  
+Portrait of Gabriel Severus is an oil painting by Thomas Bathas. His student Emmanuel Tzanfournaris also created his own portrait of Gabriel Severus.
+https://en.wikipedia.org/wiki/Portrait_of_Gabriel_Severus
 
 ## 🌌 NASA APOD
-[A Year of Launches](https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/)
+[An Atlas of the Southern Summer Sky](https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/)
 
 ## Feed Health
 - **Reuters — Headlines (Google News)**: ok (15 articles)
@@ -51,7 +51,7 @@ https://en.wikipedia.org/wiki/Alan_Burrough
 - **BBC — Science**: ok (15 articles)
 - **AP — Headlines (Google News)**: ok (15 articles)
 - **AP — Politics (Google News)**: ok (15 articles)
-- **AP — Business (Google News)**: ok (14 articles)
+- **AP — Business (Google News)**: ok (15 articles)
 - **NPR — Top Stories**: ok (10 articles)
 - **NPR — Politics**: ok (10 articles)
 - **NPR — Business**: ok (10 articles)
@@ -67,4 +67,4 @@ https://en.wikipedia.org/wiki/Alan_Burrough
 - **Wikipedia — Random**: ok (1 articles)
 - **NASA — APOD**: ok (1 articles)
 
-<sub>Runs so far today: 1</sub>
+<sub>Runs so far today: 2</sub>
