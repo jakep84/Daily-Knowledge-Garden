@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "last_updated_utc": "2027-01-02T01:53:03Z",
+  "last_updated_utc": "2027-01-02T16:04:14Z",
   "hn": {
     "items": [
       {
@@ -182,6 +182,114 @@
         "num_comments": 4,
         "created_at": "2027-01-01T16:58:18Z",
         "objectID": "51148809"
+      },
+      {
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "points": 762,
+        "author": "loganfrederick",
+        "num_comments": 136,
+        "created_at": "2027-01-02T02:42:33Z",
+        "objectID": "51155532"
+      },
+      {
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "points": 584,
+        "author": "ai_critic",
+        "num_comments": 218,
+        "created_at": "2027-01-02T05:49:21Z",
+        "objectID": "51156787"
+      },
+      {
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "points": 381,
+        "author": "simonw",
+        "num_comments": 189,
+        "created_at": "2027-01-02T01:14:47Z",
+        "objectID": "51154827"
+      },
+      {
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "url": "https://spacexsi.com/legal/terms-of-service",
+        "points": 366,
+        "author": "cwal37",
+        "num_comments": 72,
+        "created_at": "2027-01-01T21:44:14Z",
+        "objectID": "51152617"
+      },
+      {
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "points": 280,
+        "author": "virgilvox",
+        "num_comments": 89,
+        "created_at": "2027-01-02T04:13:42Z",
+        "objectID": "51156201"
+      },
+      {
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+        "points": 232,
+        "author": "_____k",
+        "num_comments": 111,
+        "created_at": "2026-12-30T18:55:50Z",
+        "objectID": "51122560"
+      },
+      {
+        "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+        "url": "https://42-decks.vercel.app/",
+        "points": 222,
+        "author": "NKosmatos",
+        "num_comments": 76,
+        "created_at": "2027-01-02T12:08:03Z",
+        "objectID": "51159201"
+      },
+      {
+        "title": "My 250-kilowatt home radar system",
+        "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+        "points": 211,
+        "author": "beala",
+        "num_comments": 33,
+        "created_at": "2026-12-30T23:56:19Z",
+        "objectID": "51126426"
+      },
+      {
+        "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "url": "https://font.subf.dev/?v=8",
+        "points": 187,
+        "author": "gpessia",
+        "num_comments": 56,
+        "created_at": "2027-01-02T08:15:53Z",
+        "objectID": "51157653"
+      },
+      {
+        "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+        "url": "https://data.pewdiepie.com/",
+        "points": 157,
+        "author": "wiradikusuma",
+        "num_comments": 131,
+        "created_at": "2027-01-02T11:58:16Z",
+        "objectID": "51159124"
+      },
+      {
+        "title": "CoMaps release 2026.12.27 – Indoor maps",
+        "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+        "points": 154,
+        "author": "zerof1l",
+        "num_comments": 40,
+        "created_at": "2027-01-02T13:29:44Z",
+        "objectID": "51159838"
+      },
+      {
+        "title": "Greece becomes first EU country to ban social media for children under 15",
+        "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+        "points": 134,
+        "author": "muhuhuhaha",
+        "num_comments": 109,
+        "created_at": "2027-01-02T13:19:07Z",
+        "objectID": "51159760"
       }
     ]
   },
@@ -194,6 +302,16 @@
           "2024 Haneda Airport runway collision",
           "Haneda Airport",
           "Tokyo"
+        ]
+      },
+      {
+        "year": 2024,
+        "text": "South Korean opposition leader Lee Jae Myung is stabbed in the neck in Gadeokdo, Busan.",
+        "pages": [
+          "Lee Jae Myung",
+          "Attempted assassination of Lee Jae Myung",
+          "Gadeokdo",
+          "Busan"
         ]
       },
       {
@@ -272,23 +390,14 @@
           "Republic of Ireland",
           "Socialist Federal Republic of Yugoslavia"
         ]
-      },
-      {
-        "year": 1975,
-        "text": "At the opening of a new railway line, a bomb blast at Samastipur, Bihar, India, fatally wounds Lalit Narayan Mishra, Minister of Railways.",
-        "pages": [
-          "Samastipur",
-          "Lalit Narayan Mishra",
-          "Ministry of Railways (India)"
-        ]
       }
     ],
     "random": {
-      "title": "Marianas Trench discography",
-      "extract": "Canadian pop rock band Marianas Trench has released six studio albums, three extended plays, 27 singles and 25 music videos.\nThe band recorded and released their self-titled debut EP in 2002. On October 3, 2006, the band released their debut album, Fix Me. Its first single, \"Say Anything\" peaked at number three in the Canadian Singles Chart. It was followed by another two singles, \"Decided to Break It\" and \"Shake Tramp\".\nOn February 24, 2009, they released their second studio album, Masterpiece Theatre. The album debuted at number four on the Canadian Albums Chart and was certified platinum in Canada. The album released five singles, including the highest peaked single of the album, \"All to Myself\", which peaked at number 11. The song as well as \"Cross My Heart\" were both certified 2× platinum.\nThe band's third studio album, Ever After, was released on November 21, 2011. The album peaked at number 8 in Canada but also charted in the US in Heatseekers Albums with a peak of number 5 and in Independent Albums with number 48. Its first single, \"Haven't Had Enough\", peaked at number 9 in Canada. Ever After also released another three singles, \"Fallout\", \"Desperate Measures\" and \"Stutter\".\nThe band released their fourth studio album, Astoria, on October 23, 2015. Its release was preceded by the promotion of two buzz singles – \"Pop 101\" and \"Here's to the Zeros\" – from their extended play, Something Old / Something New. The album's lead single, \"One Love\", was released September 14, 2015.\nThe group released their fifth studio album, Phantoms, on March 1, 2019. They released four singles in promotion of the album: \"I Knew You When\", \"Only the Lonely Survive\", \"Glimmer\" and \"Don't Miss Me?\".\nThe band released their sixth studio album, Haven, on August 30, 2024. They released four singles in promotion of the album, \"A Normal Life\", \"Lightning and Thunder\", \"I'm Not Getting Better\" and \"Down to You\".",
-      "content_urls": "https://en.wikipedia.org/wiki/Marianas_Trench_discography"
+      "title": "Kyra Tirana Barry",
+      "extract": "Kyra Tirana Barry (born 1966) is the Team Leader for United States Women's National wrestling team.",
+      "content_urls": "https://en.wikipedia.org/wiki/Kyra_Tirana_Barry"
     },
-    "fetched_at": "2027-01-02T01:52:55.254231+00:00",
+    "fetched_at": "2027-01-02T16:04:06.785651+00:00",
     "status": [
       {
         "source": "Wikipedia — On This Day",
@@ -303,13 +412,13 @@
     ]
   },
   "apod": {
-    "fetched_at": "2027-01-02T01:52:56.572391+00:00",
+    "fetched_at": "2027-01-02T16:04:07.060105+00:00",
     "entry": {
-      "title": "An Atlas of the Southern Summer Sky",
-      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip",
-      "summary": "<strong>Explanation:</strong> If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, the <a href=\"https://science.nasa.gov/svs/milky-way-anatomy/\">Milky Way</a> arches across the sky, mapping many of the <a href=\"https://www.timeanddate.com/geography/southern-northern-hemisphere.html\">Southern Hemisphere</a>’s most iconic summer deep-sky objects, from the <a href=\"https://science.nasa.gov/image-article/apod-2026-march-2-the-dusty-surroundings-of-orion-and-the-pleiades/\">Eridanus Loop</a> and <a href=\"https://science.nasa.gov/image-article/apod/apod-2026-july-28-barnards-loop-over-twin-volcanoes/\">Barnard’s Loop</a> to the immense <a href=\"https://science.nasa.gov/image-article/apod-2022-november-29-the-gum-nebula-supernova-remnant/\">Gum Nebula</a>, the <a href=\"https://science.nasa.gov/image-article/apod-2023-may-29-milky-way-over-a-turquoise-wonderland/\">Carina Nebula</a>, and both <a href=\"https://science.nasa.gov/image-article/apod-2024-may-4-3-ats/\">Magellanic Clouds</a>. This image was taken over the rocky coastline of <a href=\"https://en.wikipedia.org/wiki/Te_%C4%80rai\">Te Arai</a>, in <a href=\"https://science.nasa.gov/earth/earth-observatory/new-zealand-3101/\">New Zealand</a>, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, the <a href=\"https://science.nasa.gov/image-article/apod-2025-june-11-25-brightest-stars-in-the-night-sky/\">brightest star</a> in the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6 <a href=\"https://science.nasa.gov/exoplanets/what-is-a-light-year/\">light-years</a> away. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many \"countries\" in this \"atlas\" may be too far to <a href=\"https://images.unsplash.com/photo-1619468129361-605ebea04b44\">visit</a>, but luckily they are not too far to observe, gracing the night sky with beauty. <br><br><strong>Tomorrow's picture:</strong> galaxies in space",
-      "published": "2027-01-01",
+      "title": "Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=1024&h=682&fit=clip",
+      "summary": "<strong>Explanation:</strong> The luminous band of starlight along the plane of our Milky Way <a href=\"http://science.nasa.gov/apod/?date=151107\">galaxy extends beyond</a> the limb of planet Earth in this <a href=\"https://www.nasa.gov/blogs/spacestation/2025/03/05/crew-works-vein-scans-and-muscle-stimulation-prior-to-upcoming-departure/\">space age snapshot</a> captured by astronaut Don Pettit. <a href=\"https://earthsky.org/todays-image/earth-and-the-milky-way-don-pettit-photo/\">His camera</a>, with low light and long exposure settings, was pointed <a href=\"https://www.flickr.com/photos/nasa2explore/54342367145/in/album-72177720312887519/\">out the window</a> of a Dragon crew spacecraft docked with the International Space Station on 2025, January 29. The orbital outpost was at an altitude of about 400 kilometers above the Pacific Ocean at the time. Motion blurs the Earth below, while the gorgeous view from low Earth orbit includes the Milky Way's prominent satellite galaxies, known as the Large and Small Magellanic Clouds, toward the upper left in the frame. Fans of <a href=\"https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/\">southern skies</a> can also spot the Southern Cross. The <a href=\"https://science.nasa.gov/apod/?date=080707\">four brightest stars</a> of the famous southern constellation Crux are near picture center, just beyond the edge of the bright horizon and shining through Earth's orange tinted atmospheric glow.<br><br><strong>Tomorrow's picture:</strong> <a href=\"///Users/jtbonnel/Desktop/apodT/ap270103.html\">snowy night</a>",
+      "published": "2027-01-02",
       "media_type": "image"
     },
     "status": [
@@ -1605,6 +1714,360 @@
         "link": "https://www.nature.com/articles/s44220-026-00762-x",
         "published": "Wed, 2 Dec 2026 00:00:00 +0000",
         "source": "Nature — Technology"
+      },
+      {
+        "title": "How many people have been killed in the renewed Iran war? - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmpFa3g2d0FXTGx5dlBfSFExcnZfdFgyU0VRTThxc21iZ1ltU2MxU2xCNUk4MENUbEpqMlU2eDk4cmFqWXlnVkR3VnZjcnVkU1R2ek44bkxETGI0U0RLeHM1c29MX1FlSENFdjY5WlN3bHdyNlUxUElBTVdsbFJtWTRZdmZ1VFc3ZFRHQzM2SHRjbW4zQ3daSTRQRWVNNUY3TG5ya1NB?oc=5",
+        "published": "Sat, 02 Jan 2027 14:41:48 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+        "published": "Sat, 02 Jan 2027 15:17:47 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+        "published": "Sat, 02 Jan 2027 12:16:52 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "What is the MOAB, the 'mother of all bombs' the US dropped on Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMk1XYnZWQ3hxVDBRVktKYlRZUTRqT0llZVZMaHo2NGs2R3hOSVlPb25Od2pzUkJqVmlabC1COFpkY1V2YjQxMWRCUVJMdlBwckRvRFJsa3h4QXVmQmpjWjZqbFZ3dTFYcFJHODJKLS1vQ3BwenEyTWRpQUQ1UFpzRlN2VFU4LWZOQ3pMSEpzMnd5ODVvT3BONWotdHpMUDlOSXJqV2xYS0ttOUxw?oc=5",
+        "published": "Sat, 02 Jan 2027 13:54:45 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Iran's Rezaei's rise to top began on Iran-Iraq war battlefield - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2ViRUgyYWlpeXU5cXcwaDJkRUlDX3gtMGd4S05vTjlVVW5EM0d0b0tRZ0dRYXNVUzlhbDlKR0UtNVJzZ3N6LXo2bnBSSjZfcmFxX2pyM3hvZ3JOSjJia2pTbks5Qnd3M1pnVkdFRVQ1R0VJcjRJcVBack9vTHQ0VWNYOFFkcm9zcktjOTFfUDVOWjBFRm8tX1FneFZIWjM0dnJkNV9RZmxpZVFD?oc=5",
+        "published": "Sat, 02 Jan 2027 14:14:16 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+        "published": "Sat, 02 Jan 2027 11:27:37 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+        "published": "Sat, 02 Jan 2027 14:01:11 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+        "published": "Sat, 02 Jan 2027 12:34:25 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Tesla beats quarterly delivery estimates - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2VaaVVhb2NYOUdGYVhGYkJrVTFEaEtnVVhqRG4wN3FYYmMwUWMxNTZkQXNqaW1vLXd6LXlFaEJYVE5uV3dlY3IwVUdPcVBoYVByTTdKT3haNW5sZFVHOGotSnJhVmcwanFoNFpHbHRqTDNvclA0SkJ2NzhQYUllQkdOVlFhdXRSZGxNeloyZjFKcERKTm8tb0xtQ09rbzhP?oc=5",
+        "published": "Sat, 02 Jan 2027 14:22:24 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5",
+        "published": "Sat, 02 Jan 2027 10:30:53 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "US rapper Kanye West's concert in Abu Dhabi will not take place, organisers say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUm1NcUMxSW9odDFSbTBYVWxOeGZ5S1FOcTIwMlFIQzdSX1o5dlNzN0lGbUQwMW5vaGJRWjZTOWNONnQ5em5OOXJ2b05zaE5BeG80TC1hcU1YdE54QTJxWVJ6ajNtN1R2dmpiOVJfSXl5SWU5Vk1fU1hiRl9JbzNkSmdEYng0VmQtcDliZ29KZ296Q3dOdl9FM3RtYlVlTTlIRmxFY24wejFZRHVBZ1RvcVNUQmw2UXdJUlRrY282WVVGYzgtY0JR?oc=5",
+        "published": "Sat, 02 Jan 2027 11:00:09 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
+        "published": "Sat, 02 Jan 2027 09:12:07 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
+        "published": "Sat, 02 Jan 2027 08:22:12 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Air France halts Middle East flights following new Iran strikes - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM2k0cGhNQWNITVA4UlhoQTZOa3l0YmpmdnNrWmJqZzJkaHNHNXZVdUR4Ykhqd3JtMXlHb3pxa21MYXVSUUdtNTVibWJhaDJsRDJtdWdrMEFhUjFLRUJEVlpEbXpDTEJvSVl3alA2OXlLOHJTRGl6TTBzV3Q1ZEswTHpaOGZZMHo4dWE5djdoRUxXaUFNMUVZXzhLejhJSjRKOWpGR3ZMd0N4RDBiWWdfbWtzOTQ3TG5v?oc=5",
+        "published": "Sat, 02 Jan 2027 10:40:49 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "Indian federation 'deeply disappointed' by suspension - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHp0S3RhYjk2QzlFeDFMWktaaDhpOU1ZQlhSYWJUYTJpVi1tNXBoVzdpOF8tdkhZUDRXelpadF90ck9zN2dGVmY0SlIyV2lwdzlxMnpWWFA4WGJ5aFBTSlZmTFdtNUFWMVlMVGJodHowMktYd1QwMlNST3dUTnJsc3kxc2p3aDhTeGRSU0NGNng0NGxOanIyRU1pNzVJWDNZ?oc=5",
+        "published": "Sat, 02 Jan 2027 08:28:02 GMT",
+        "source": "Reuters — Headlines (Google News)"
+      },
+      {
+        "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+        "published": "Sat, 02 Jan 2027 12:35:10 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "US intelligence chiefs say Iran accelerating chemical weapons development - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+        "published": "Sat, 02 Jan 2027 07:55:38 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+        "published": "Sat, 02 Jan 2027 08:24:32 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+        "published": "Sat, 02 Jan 2027 07:58:45 GMT",
+        "source": "Reuters — World (Google News)"
+      },
+      {
+        "title": "Oil price seen surging towards $100 after US attacks on Iran - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+        "published": "Sat, 02 Jan 2027 12:22:35 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Israel says Iran assault will take time - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+        "published": "Sat, 02 Jan 2027 04:11:11 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
+        "published": "Sat, 02 Jan 2027 10:01:09 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Britain advises against travel to Middle Eastern countries - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZUJzWjZtM1Z3WTRRTC16aFNvcnlrLXpzWG9POXJfVnpLRld2VGU5VVFFTElZWVQzbTN3bFRRdnhCaVdXUXJpWU50OHRPQmtzTVREOElVdENPMmNpOWh4V25xcFRsTEJnaVhJSzBETzRkRFFzZFJQUHVVOEZ0NzhqdWpqanlSb3pmcTc0SmljZ0V4czNGUUx4cmlWbHhoT0tGTGd0YzZKOExzSXJhMkE1RkVZWjAtdXZQX3c?oc=5",
+        "published": "Sat, 02 Jan 2027 00:33:58 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "JetBlue flight lands in Florida with nose gear up - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
+        "published": "Sat, 02 Jan 2027 05:22:05 GMT",
+        "source": "Reuters — Business (Google News)"
+      },
+      {
+        "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+        "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 13:33:15 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 14:05:09 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+        "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 15:20:32 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Cuba says drones targeted in US strikes were for defensive use",
+        "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 02:33:52 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
+        "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 01 Jan 2027 19:52:32 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 06:01:22 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+        "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 01 Jan 2027 21:48:47 GMT",
+        "source": "BBC — World"
+      },
+      {
+        "title": "Middle East conflict could tip world closer to recession, economist warns",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 10:51:56 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 01:07:52 GMT",
+        "source": "BBC — Business"
+      },
+      {
+        "title": "Turbulent times for farming and environment - but what's ahead?",
+        "link": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 06:50:25 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "Four new year wildlife walks in Lincolnshire",
+        "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+        "published": "Sat, 02 Jan 2027 07:25:34 GMT",
+        "source": "BBC — Science"
+      },
+      {
+        "title": "New Year’s gunfire leads to deaths and injuries across the US - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
+        "published": "Sat, 02 Jan 2027 00:02:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again - AP News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
+        "published": "Sat, 02 Jan 2027 04:44:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba - AP News",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
+        "published": "Sat, 02 Jan 2027 02:27:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Venezuelans torn between hope and frustration a year after Maduro’s capture - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2Q2X3ZFS2p0MGtnbHBVWUd6RkRoY3VEX3JDb0g2bVVFUUw2T0o5SldLUHNINFhHUWFFeE5YUkdZa2xKRVVMU3ZSTzFhYUhDSFRvcGRScnZOaUd5UUsxc0hOZXRJUjF1Z21nV2FpX1NsOEx3RnUxak1VZlVnamdaYVhCdERkSGl6b1RacWJmdzBiQlkyQ1Q2TlFlSEZ0emNoUmJUbVNpRlNDbW8?oc=5",
+        "published": "Sat, 02 Jan 2027 10:00:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+        "published": "Sat, 02 Jan 2027 02:27:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "Japan’s emperor prays for peace and happiness in New Year greetings - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR3JXWTJpUEtfSWRQQUZKZ0haN0s2Q1dxY1JEaXlCNzRBNnc2d2dENlBGejNtMi14V1l5LU1ETXhxenFDM3RySEVMSWwzUmtVemJQUW5lWkowS2k4bklYM3AyRHE5bUNwSTRta3R4UXVWVlBnckw1cGh2YVd5eTVkQUtqOUdoWGFwQWZjREhxX0k2VVgyT2gtY19XUGduN1Bwblp6YWJtdHpXdw?oc=5",
+        "published": "Sat, 02 Jan 2027 08:28:00 GMT",
+        "source": "AP — Headlines (Google News)"
+      },
+      {
+        "title": "White House says US has not yet confirmed fate of Iranian supreme leader after Israeli strike - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+        "published": "Sat, 02 Jan 2027 15:50:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5",
+        "published": "Sat, 02 Jan 2027 04:29:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+        "published": "Sat, 02 Jan 2027 12:05:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+        "published": "Sat, 02 Jan 2027 13:32:14 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Families of the 67 people who died in 2025 midair collision become lobbyists for bill Trump signed - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzRyOXpCUWJROFpRMzNHUV9iQ1JkdUZpa2hXajJHT1Fqc0RoajczX0s1M0RqaElfRjlyVGZFNnMydHRRTjJMbW91TktXUmZoM2o5ZjVOdnowQ1Q5SzRIeXVkVnJNTk04VEJxVHFRRF9VbWxtYTY5LVhNZkxrX3RmTXB5VjU1bmxWM2VZazhhVEVQT0E?oc=5",
+        "published": "Thu, 31 Dec 2026 23:22:00 GMT",
+        "source": "AP — Politics (Google News)"
+      },
+      {
+        "title": "Trump says Iran war will continue despite Democrats’ vows to end it - AP News",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+        "published": "Sat, 02 Jan 2027 14:49:00 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election - AP News",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
+        "published": "Fri, 01 Jan 2027 22:42:00 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "Congress is getting younger after Democratic victories, AP analysis shows - AP News",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckVPWU11alNCUzVyaFdZVVQxM2hwOEZmeTVwTG93SjlVVFNFZ1AwRElBTmxZbVpIbC1UYmhQNC1RUWpSVWhDUUVNcHNEblBhMjZkdjZ2LVBpZGt4SzgybUxGNkdnc0tOV3Rwc0Y0c3hmSy1XU25KVjQwMG1NM1dPTkRFN2MtbGQ3WEc1Z2FURS1iVVFEZVREb0R3?oc=5",
+        "published": "Sat, 02 Jan 2027 05:15:00 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "Trump says Iran ‘misbehaving’, comments on Cuba and Canada tariffs - AP News",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn?oc=5",
+        "published": "Fri, 01 Jan 2027 05:29:00 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "CHRISTOPHER RUGABER - AP News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Qk9xaEs5QzhMQ2h3dFYweTJjZ2RLdUpfVU5EWWdCQ0RyazRLaHI0al9faS1CQm9ZajhxX2l3Rmo0YlNtZ2RtYlRLQ2M2dnFrM3J2OHkta2o?oc=5",
+        "published": "Fri, 01 Jan 2027 01:53:31 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "Jobs and housing construction data dominate the first week of 2026 in business - AP News",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDd3blEyWE9FbmFkUi0ySmVUelZ4TW1qY2QtUWJsbWdNakx2bm52UW5OakdFNmFMLTdENHN6MktsTmlCT0J2Zm1GT1ljSklpNFAza1VxOWZ5Q0Nkc2x1MGl3LXI5RnBpenJHY2ZJY1EzMmtkX09ZMDhUZmxqd3FISjVZZFJDelBpRmJKcmFfYmlGUlF1MFlwUWFST09yMUc1RlBzZg?oc=5",
+        "published": "Sat, 02 Jan 2027 14:00:00 GMT",
+        "source": "AP — Business (Google News)"
+      },
+      {
+        "title": "Photos: See the aftermath of U.S.-Israel strikes",
+        "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+        "published": "Sat, 02 Jan 2027 10:07:59 -0500",
+        "source": "NPR — Top Stories"
+      },
+      {
+        "title": "Trump holds news conference on renewed attacks on Iran",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+        "published": "Sat, 02 Jan 2027 08:06:16 -0500",
+        "source": "NPR — Top Stories"
+      },
+      {
+        "title": "What to do if you're having trouble getting your estrogen patch",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+        "published": "Sat, 02 Jan 2027 05:00:00 -0500",
+        "source": "NPR — Top Stories"
+      },
+      {
+        "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+        "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+        "published": "Sat, 02 Jan 2027 05:00:00 -0500",
+        "source": "NPR — Top Stories"
+      },
+      {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "published": "Fri, 01 Jan 2027 22:38:24 -0500",
+        "source": "NPR — Top Stories"
+      },
+      {
+        "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+        "published": "Sat, 02 Jan 2027 10:37:19 EST",
+        "source": "ScienceDaily — Top"
       }
     ],
     "local": [
@@ -1865,6 +2328,54 @@
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHF2WmdsUVY0dFBDTm1SU0NyQVhzME9PUGY3TXFsaFg3YVpIdnRZNXRDaVJJb1NFWnA3NU8wazktRnNTS0NFQXh1V0xURzNqemNZQWJ6b0wzZGpPVXV0ZTRKaU1XRTE0LW04ZUlyTTRmVGFGZVZNOUZEaEhNcFNyN1lqcFpZc2hoSVZSRHh4NHlnR3lEWHRjSXFna3ZSU3EtRVp3N2lQd0hVUlFTVWc?oc=5",
         "published": "Tue, 24 Nov 2026 08:00:00 GMT",
         "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "HHS Boys Varsity Basketball @ NVHS - MaxPreps",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDVWNUx1TU9pWmo4WTlmUXJFcDJYTjZESXY3UktmQXVHamhtUVRCdUNUOTV3emY0WUhNdUotMzRhWngxZnNIQjhDWGE1WTdnNkZ0T3lBODZldkVtMUxDTDVpUWE0OVRlTjhrb0J5NTZXMXZZNVJzWmNUelJfTmFVTzAxOGlGVGdXbHdQTEVac2tTZEFfUHVHSGpKSEVrelFkVEQwcXNlMnpaUGNvTDVmc0pLV0pWUExjN0tIQVhjNEVXbWNyTnE3QU1xLThONXZpMmR1aHFycVJaZFF3czdUdlVXbE9pdHRzSkVjV1Jn?oc=5",
+        "published": "Sat, 02 Jan 2027 15:24:44 GMT",
+        "source": "Google News — Northern Virginia"
+      },
+      {
+        "title": "Chesley: Pact among Virginia, DC and Maryland would put teeth into traffic camera enforcement - Loudoun Times-Mirror",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNbEh3eTlDYjgzcmVCdm45RmZKT2pEOTl2UFdkYkEzRnpheDZIZEFfUTUteGRySEt5emRlblFjRV9oNzU5MHVqZGtTLUd0dFg4RExWUzZueU8tTTN3Q3A1M2lsQ3JLOGU4NUpZZDZwaXhuYUV3YlY2WHhaSkVGSy1EcEdMb2lwQndQN0ZNRWt3THRadnRzWW9HdTRvRGNfR190ZXN1M0V1MGRkUXBGR0FTX0tkX0dEV3dULTZRVWdqcG54QlAxSzUyaXJZbjNqNDZoMEJSWTZxaWx3bG5mTTlveXU2OTVyS2RWZ0w1cmdZYVRncjY5YlgzaHBhY0tmeERvTWZKSmp4Qm55UVhQN2ZVRHJ0cWN0NTZDRDRfeDJ3UQ?oc=5",
+        "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "Metro Transit launches two new express bus routes in Northern Virginia on Monday - WUSA9",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNG1FT2s2YTlzcG1pQ19KMVhHRWM0TDFHWVZzT2hJNFZBQVNTZE9nUXU2dVdFcWVzZ29fRk1oQjU2MGdsOVBQQUNPeGJrZ3FEZ2Z4MXZwX3BkbDlzWHlTekdENTg2Y2lWNlU4Mm5ySUtBR1drcjk3aVVHY2lUcUlHWThweWRLRnV6d2tvTTZPN05wdXNudlZ0LVBSSHpRek9UbjJla2dIdWdSR3V3eXVqTE1fUWN6eURTTURlUWo4d1FjRmZHNURNbEJtTmN5YmlyZXpjbXQ2VENJYW05N3VRX0xCbzdickNFZ0xSNm1mN1RHaWFFeU9fc203ekwzbkE?oc=5",
+        "published": "Mon, 14 Dec 2026 12:24:00 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "POLL: Did You Stick to Your 2026 New Year’s Resolutions? - Northern Virginia Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONG5wNHZjd2VTUmh3Y2ljY2FfRndoVzJhRjJpa0xLQ0p5RjFjUDZodVlISDNLSHpZSV85dzlLWnFPWTZoR3BSVnJCVjBsaWlEcXpaam1xeTFfLTdIc2ZuWjFZdmR4dDhlSVJqMXRBSjRBc2hjeC1jQmhaQjZ0MkdoeXBB?oc=5",
+        "published": "Tue, 29 Dec 2026 15:46:15 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "New Route 123 northbound left turn to I-95 southbound in Woodbridge opens Nov. 12 - Virginia Department of Transportation (.gov)",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQnJjTVlRM2pvNEQyYjdnbmhJRkZobWo2T2FrMGl4aWJvN2JueW1VREdHZldEYUMyazJJaFpCcTljNW9ncmY1S3M3TXI2UkpaNHRLcFRPZFR0WFd3Y054c3M2bDlzQ05rSG9kZURjRzZLdk04bEZQSW5ldkpqTHN1MUlPRUNqR20tQXZFSEE5V2cyejg0UUZtVGJJYmVEaVNfNmQ4dUZNeWZRYzYxRGljbHhGVkk0VW9RUkprYnBYQ3dPS0ZnYUswZkc5S1k0VkR3YWN3UFhtQjR2M29iWi01SDRpVERzdHgwcFE?oc=5",
+        "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia traffic"
+      },
+      {
+        "title": "Winter storm warnings: Up to 15 inches of snow and 60 mph gusts threaten Virginia - AgroLatam",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUNodS04T1BNaDdyeGdXN1FHS1lLX3NwZTJ4MVFmZjNxM0RwbjhfZTExU041Zm5XWEhWN2s4YWNmbU11X2hFOXJEVExjVkFDV193N2tveGtJbE1qQ1Nyc1Zfd1Zzd2gwU1B3MEhvQnhhOWs5VURQOVNGWUtpUW1FNFFLREZDTTRhUDRFMzdOSUZDdmg3anpWZm5fc0FtZGQyakhNQk5BQnVIRWFxRmt6NnNOdEF3eUpsSFg4?oc=5",
+        "published": "Sun, 27 Dec 2026 15:37:39 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Winter weather advisory in effect tonight; snow and freezing rain expected - culpepertimes.com",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR2JUc0RSVWlOZnNpR0l4dWNYTGpOSVJwbl9XN0NoMmZQV19EMGVQTUR6R2VNVGxnbnBwU3hsMDhkcWRHVGdxUGhHOWpKLS12MDI0TG9tSFdwa2hrRTJQcFpyY3ZUS3NMd3dULVZUTHdhSXRlLURVbTBGX1RXdDM4WWNpUUYwOEk4aHZUazB4eFlKZUlPSmYwYzJoUGF5ZXd0NzhsM1ZEeUo0Q1VETFhKc0Fxa1FzZWs3?oc=5",
+        "published": "Tue, 03 Nov 2026 09:00:42 GMT",
+        "source": "Google News — Northern Virginia weather"
+      },
+      {
+        "title": "Wind, flood advisories issued for Fairfax ahead of Thanksgiving storm - FFXnow",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWFVLTJjNG5meEh3MnJFcWxmMXdOUGRzVl9QSFZ0ek1BNGNWTDlfRmhqOWE2dG9NU21JRXdiaFJrY0dsMDQ5eTVaeDRJcjNrUDBESjR1UUozVjRYQWFkbGF0TjJpNV9TSHV4SUFJelJhR2FKZ3B3R0hkb1NxSUFjQW4xckZJblFBWm9BODliVlpENXhNVTA1c0F4bHpERUh3ZVIzck1xb3M?oc=5",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "source": "Google News — Northern Virginia weather"
       }
     ]
   },
@@ -1874,147 +2385,147 @@
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:57.781994+00:00"
+      "checked_at_utc": "2027-01-02T16:04:08.247414+00:00"
     },
     {
       "source": "Reuters — World (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fworld+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:58.349756+00:00"
+      "checked_at_utc": "2027-01-02T16:04:08.738611+00:00"
     },
     {
       "source": "Reuters — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%2Fbusiness+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:58.721431+00:00"
+      "checked_at_utc": "2027-01-02T16:04:09.103944+00:00"
     },
     {
       "source": "BBC — World",
       "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:58.954256+00:00"
+      "checked_at_utc": "2027-01-02T16:04:09.373987+00:00"
     },
     {
       "source": "BBC — Tech",
       "url": "http://feeds.bbci.co.uk/news/technology/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:59.128116+00:00"
+      "checked_at_utc": "2027-01-02T16:04:09.521923+00:00"
     },
     {
       "source": "BBC — Business",
       "url": "http://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:59.261469+00:00"
+      "checked_at_utc": "2027-01-02T16:04:09.660323+00:00"
     },
     {
       "source": "BBC — Science",
       "url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:59.413666+00:00"
+      "checked_at_utc": "2027-01-02T16:04:09.850181+00:00"
     },
     {
       "source": "AP — Headlines (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:52:59.603378+00:00"
+      "checked_at_utc": "2027-01-02T16:04:10.044972+00:00"
     },
     {
       "source": "AP — Politics (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+politics+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:00.111793+00:00"
+      "checked_at_utc": "2027-01-02T16:04:10.611260+00:00"
     },
     {
       "source": "AP — Business (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Aapnews.com+business+economy+when%3A2d&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:00.631104+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.075961+00:00"
     },
     {
       "source": "NPR — Top Stories",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2027-01-02T01:53:00.903876+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.398072+00:00"
     },
     {
       "source": "NPR — Politics",
       "url": "https://feeds.npr.org/1019/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2027-01-02T01:53:01.017406+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.521360+00:00"
     },
     {
       "source": "NPR — Business",
       "url": "https://feeds.npr.org/1007/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2027-01-02T01:53:01.051684+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.556283+00:00"
     },
     {
       "source": "NPR — Science",
       "url": "https://feeds.npr.org/1008/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2027-01-02T01:53:01.115000+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.583366+00:00"
     },
     {
       "source": "NPR — Technology",
       "url": "https://feeds.npr.org/1013/rss.xml",
       "status": "ok",
       "count": 10,
-      "checked_at_utc": "2027-01-02T01:53:01.149626+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.611450+00:00"
     },
     {
       "source": "ScienceNews",
       "url": "https://www.sciencenews.org/feed",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:01.180412+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.676401+00:00"
     },
     {
       "source": "ScienceDaily — Top",
       "url": "https://www.sciencedaily.com/rss/top/science.xml",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:01.270762+00:00"
+      "checked_at_utc": "2027-01-02T16:04:11.813311+00:00"
     },
     {
       "source": "Nature — Technology",
       "url": "https://www.nature.com/subjects/technology.rss",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:01.577367+00:00"
+      "checked_at_utc": "2027-01-02T16:04:12.073141+00:00"
     },
     {
       "source": "Google News — Northern Virginia",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:01.729678+00:00"
+      "checked_at_utc": "2027-01-02T16:04:12.217444+00:00"
     },
     {
       "source": "Google News — Northern Virginia traffic",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+traffic+OR+transit&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:02.285127+00:00"
+      "checked_at_utc": "2027-01-02T16:04:12.755840+00:00"
     },
     {
       "source": "Google News — Northern Virginia weather",
       "url": "https://news.google.com/rss/search?q=Northern+Virginia+weather+warning+OR+advisory&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
       "count": 15,
-      "checked_at_utc": "2027-01-02T01:53:03.015024+00:00"
+      "checked_at_utc": "2027-01-02T16:04:13.610139+00:00"
     },
     {
       "source": "Wikipedia — On This Day",
@@ -2033,6 +2544,7 @@
     }
   ],
   "runs": [
-    "2027-01-02T01:53:03Z"
+    "2027-01-02T01:53:03Z",
+    "2027-01-02T16:04:14Z"
   ]
 }
